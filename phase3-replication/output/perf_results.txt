@@ -1,0 +1,22 @@
+HW5 Trading Post — Performance Results
+Generated: 2026-05-03 17:01:21
+
+B1 — Throughput
+  cacheless : shipped=553 (36.86/s)  trader_buy_attempts=3095 (206/s)  wh_attempts=2818 (188/s)
+  cache     : shipped=595 (39.66/s)  trader_buy_attempts=121055 (8068/s)  wh_attempts=486 (32/s)
+  goods/s ratio (cache/cacheless): 1.08x
+  warehouse offload (cacheless WH RPCs / cache WH RPCs): 5.8x
+
+B2 — Over-selling vs buyer:seller ratio (cache mode)
+  ratio   nb  ns  wh_attempts oversold  oversell%
+   0.20   2  10          845      268   31.72%
+   0.50   4   8          734      259   35.29%
+   1.00   6   6         1292      905   70.05%
+   2.00   8   4          294       18    6.12%
+   5.00  10   2          137        5    3.65%
+  11.00  11   1           77        8   10.39%
+
+B3 — Throughput around trader failure
+  pre  : 320 shipped in 8.0s = 39.97/s
+  post : 320 shipped in 8.0s = 40.00/s
+  delta: +0.1%

@@ -1,0 +1,495 @@
+2026-05-03 15:24:25 [warehouse] Listening on 127.0.0.1:11000 (state=/Users/teja/Desktop/hw5_cs677/trading_post/state/warehouse_inventory.json)
+2026-05-03 15:24:25 [trader 0] Listening on 127.0.0.1:11002 mode=cache
+2026-05-03 15:24:25 [trader 1] Listening on 127.0.0.1:11003 mode=cache
+[launcher] All processes up. mode=cache traders=2 buyers=4 sellers=4
+[launcher] Will kill trader 0 after 4.0s
+2026-05-03 15:24:25 [warehouse] Trader 0 subscribed at 127.0.0.1:11002
+2026-05-03 15:24:25 [warehouse] Trader 1 subscribed at 127.0.0.1:11003
+2026-05-03 15:24:25 [trader 0] Subscribed to warehouse cache invalidations
+2026-05-03 15:24:25 [trader 1] Subscribed to warehouse cache invalidations
+2026-05-03 15:24:26 [peer 5 seller] SELL sell-5-1-5637c792 saltx5 via trader 1 → ok
+2026-05-03 15:24:26 [peer 4 seller] SELL sell-4-1-f72bc93e fishx5 via trader 1 → ok
+2026-05-03 15:24:26 [peer 7 seller] SELL sell-7-1-f1b72d74 fishx5 via trader 0 → ok
+2026-05-03 15:24:26 [peer 6 seller] SELL sell-6-1-9cb3518c boarx5 via trader 0 → ok
+2026-05-03 15:24:26 [peer 5 seller] SELL sell-5-2-cc1d111e saltx5 via trader 0 → ok
+2026-05-03 15:24:26 [peer 4 seller] SELL sell-4-2-6951c80f fishx5 via trader 1 → ok
+2026-05-03 15:24:26 [peer 7 seller] SELL sell-7-2-9e1472ec fishx5 via trader 0 → ok
+2026-05-03 15:24:26 [peer 6 seller] SELL sell-6-2-1c6d1b13 boarx5 via trader 1 → ok
+2026-05-03 15:24:26 [peer 5 seller] SELL sell-5-3-6a323683 saltx5 via trader 0 → ok
+2026-05-03 15:24:26 [peer 6 seller] SELL sell-6-3-e74c2879 boarx5 via trader 0 → ok
+2026-05-03 15:24:26 [peer 7 seller] SELL sell-7-3-100642c1 fishx5 via trader 1 → ok
+2026-05-03 15:24:26 [peer 4 seller] SELL sell-4-3-77969faa fishx5 via trader 0 → ok
+2026-05-03 15:24:27 [peer 1 buyer] BUY buy-1-1-f07928e6 fishx2 via trader 1 → ok
+2026-05-03 15:24:27 [peer 2 buyer] BUY buy-2-1-21362f37 saltx2 via trader 1 → ok
+2026-05-03 15:24:27 [peer 0 buyer] BUY buy-0-1-eedce5a6 fishx2 via trader 1 → ok
+2026-05-03 15:24:27 [peer 3 buyer] BUY buy-3-1-95c4f983 saltx1 via trader 1 → ok
+2026-05-03 15:24:27 [peer 1 buyer] BUY buy-1-2-090c718f saltx2 via trader 1 → ok
+2026-05-03 15:24:27 [peer 3 buyer] BUY buy-3-2-be60a7c0 saltx2 via trader 1 → ok
+2026-05-03 15:24:27 [peer 2 buyer] BUY buy-2-2-a3815a98 boarx3 via trader 1 → ok
+2026-05-03 15:24:27 [peer 0 buyer] BUY buy-0-2-a9252db2 fishx1 via trader 1 → ok
+2026-05-03 15:24:27 [peer 4 seller] SELL sell-4-4-30976749 fishx5 via trader 0 → ok
+2026-05-03 15:24:27 [peer 6 seller] SELL sell-6-4-4233fc64 boarx5 via trader 1 → ok
+2026-05-03 15:24:27 [peer 5 seller] SELL sell-5-4-af343ed2 saltx5 via trader 0 → ok
+2026-05-03 15:24:27 [peer 7 seller] SELL sell-7-4-a50aab02 fishx5 via trader 0 → ok
+2026-05-03 15:24:27 [peer 3 buyer] BUY buy-3-3-b6bb218d fishx2 via trader 0 → ok
+2026-05-03 15:24:27 [peer 0 buyer] BUY buy-0-3-1dd40769 saltx2 via trader 1 → ok
+2026-05-03 15:24:27 [peer 2 buyer] BUY buy-2-3-529bde5c boarx1 via trader 1 → ok
+2026-05-03 15:24:27 [peer 1 buyer] BUY buy-1-3-d609a957 boarx2 via trader 0 → ok
+2026-05-03 15:24:27 [peer 0 buyer] BUY buy-0-4-70dc64a9 fishx3 via trader 0 → ok
+2026-05-03 15:24:27 [peer 3 buyer] BUY buy-3-4-fb010ef4 saltx1 via trader 0 → ok
+2026-05-03 15:24:27 [peer 1 buyer] BUY buy-1-4-90670ca0 fishx2 via trader 0 → ok
+2026-05-03 15:24:27 [peer 2 buyer] BUY buy-2-4-1184e798 saltx3 via trader 0 → ok
+2026-05-03 15:24:27 [peer 3 buyer] BUY buy-3-5-c3351239 boarx1 via trader 0 → ok
+2026-05-03 15:24:27 [peer 0 buyer] BUY buy-0-5-8081f35e boarx2 via trader 1 → ok
+2026-05-03 15:24:27 [peer 2 buyer] BUY buy-2-5-285b825e fishx2 via trader 0 → ok
+2026-05-03 15:24:27 [peer 1 buyer] BUY buy-1-5-512106be boarx2 via trader 0 → ok
+2026-05-03 15:24:27 [peer 3 buyer] BUY buy-3-6-51ae68b1 saltx2 via trader 0 → ok
+2026-05-03 15:24:27 [peer 2 buyer] BUY buy-2-6-5d55834f saltx2 via trader 0 → ok
+2026-05-03 15:24:27 [peer 0 buyer] BUY buy-0-6-7850790e saltx2 via trader 1 → ok
+2026-05-03 15:24:27 [peer 1 buyer] BUY buy-1-6-5e83d4e0 fishx2 via trader 1 → ok
+2026-05-03 15:24:27 [trader 1] Buy buy-3-7-2e699a59 rejected on cache (have 1, need 3)
+2026-05-03 15:24:27 [peer 3 buyer] BUY buy-3-7-2e699a59 saltx3 via trader 1 → denied_cache
+2026-05-03 15:24:27 [trader 1] Buy buy-1-7-8bc005d8 rejected on cache (have 1, need 2)
+2026-05-03 15:24:27 [peer 1 buyer] BUY buy-1-7-8bc005d8 saltx2 via trader 1 → denied_cache
+2026-05-03 15:24:27 [peer 0 buyer] BUY buy-0-7-46813318 boarx3 via trader 0 → ok
+2026-05-03 15:24:27 [peer 2 buyer] BUY buy-2-7-cdd2d4fc fishx2 via trader 1 → ok
+2026-05-03 15:24:27 [peer 6 seller] SELL sell-6-5-58bb396c boarx5 via trader 1 → ok
+2026-05-03 15:24:27 [peer 7 seller] SELL sell-7-5-feffe97e fishx5 via trader 1 → ok
+2026-05-03 15:24:27 [peer 4 seller] SELL sell-4-5-f9efa86a fishx5 via trader 1 → ok
+2026-05-03 15:24:27 [peer 5 seller] SELL sell-5-5-ead669d3 saltx5 via trader 1 → ok
+2026-05-03 15:24:27 [peer 3 buyer] BUY buy-3-8-a3a756c3 boarx3 via trader 1 → ok
+2026-05-03 15:24:27 [peer 1 buyer] BUY buy-1-8-35e5e3af fishx1 via trader 1 → ok
+2026-05-03 15:24:27 [peer 0 buyer] BUY buy-0-8-bda700a3 saltx3 via trader 1 → ok
+2026-05-03 15:24:27 [peer 2 buyer] BUY buy-2-8-1578898d boarx1 via trader 1 → ok
+2026-05-03 15:24:27 [peer 0 buyer] BUY buy-0-9-e5d2ef78 saltx1 via trader 1 → ok
+2026-05-03 15:24:27 [peer 3 buyer] BUY buy-3-9-ef35136b fishx3 via trader 1 → ok
+2026-05-03 15:24:27 [peer 1 buyer] BUY buy-1-9-fd25fd4a saltx1 via trader 1 → ok
+2026-05-03 15:24:27 [peer 2 buyer] BUY buy-2-9-7798a8cd fishx1 via trader 0 → ok
+2026-05-03 15:24:27 [trader 0] Buy buy-2-10-8090aa30 rejected on cache (have 1, need 2)
+2026-05-03 15:24:27 [peer 0 buyer] BUY buy-0-10-18e7f8eb fishx1 via trader 0 → ok
+2026-05-03 15:24:27 [peer 2 buyer] BUY buy-2-10-8090aa30 saltx2 via trader 0 → denied_cache
+2026-05-03 15:24:27 [peer 3 buyer] BUY buy-3-10-37f8395e boarx1 via trader 0 → ok
+2026-05-03 15:24:27 [peer 1 buyer] BUY buy-1-10-c40c69c1 boarx3 via trader 1 → ok
+2026-05-03 15:24:27 [trader 1] Buy buy-0-11-ab90c71c rejected on cache (have 1, need 2)
+2026-05-03 15:24:27 [peer 0 buyer] BUY buy-0-11-ab90c71c saltx2 via trader 1 → denied_cache
+2026-05-03 15:24:27 [trader 0] Buy buy-2-11-07df1102 rejected on cache (have 1, need 2)
+2026-05-03 15:24:27 [peer 2 buyer] BUY buy-2-11-07df1102 saltx2 via trader 0 → denied_cache
+2026-05-03 15:24:27 [trader 0] Buy buy-1-11-6cee33e2 rejected on cache (have 1, need 3)
+2026-05-03 15:24:27 [peer 1 buyer] BUY buy-1-11-6cee33e2 saltx3 via trader 0 → denied_cache
+2026-05-03 15:24:27 [peer 3 buyer] BUY buy-3-11-bf9c5cb7 fishx2 via trader 0 → ok
+2026-05-03 15:24:28 [peer 6 seller] SELL sell-6-6-3dc60cc3 boarx5 via trader 0 → ok
+2026-05-03 15:24:28 [peer 7 seller] SELL sell-7-6-20c0b7f5 fishx5 via trader 1 → ok
+2026-05-03 15:24:28 [peer 5 seller] SELL sell-5-6-b11d5ec5 saltx5 via trader 1 → ok
+2026-05-03 15:24:28 [peer 4 seller] SELL sell-4-6-ddb860d5 fishx5 via trader 1 → ok
+2026-05-03 15:24:28 [peer 2 buyer] BUY buy-2-12-57246e8f fishx2 via trader 0 → ok
+2026-05-03 15:24:28 [peer 3 buyer] BUY buy-3-12-989c3cf9 saltx2 via trader 0 → ok
+2026-05-03 15:24:28 [peer 0 buyer] BUY buy-0-12-c762e731 fishx2 via trader 1 → ok
+2026-05-03 15:24:28 [peer 1 buyer] BUY buy-1-12-3cd84e49 fishx2 via trader 0 → ok
+2026-05-03 15:24:28 [peer 1 buyer] BUY buy-1-13-c2450717 saltx1 via trader 0 → ok
+2026-05-03 15:24:28 [peer 2 buyer] BUY buy-2-13-1a45abeb boarx1 via trader 1 → ok
+2026-05-03 15:24:28 [peer 3 buyer] BUY buy-3-13-ef77849d fishx3 via trader 0 → ok
+2026-05-03 15:24:28 [peer 0 buyer] BUY buy-0-13-4e9399f8 saltx1 via trader 1 → ok
+2026-05-03 15:24:28 [peer 3 buyer] BUY buy-3-14-fc9d9f51 fishx3 via trader 0 → ok
+2026-05-03 15:24:28 [trader 1] Buy buy-0-14-1047ec7f rejected on cache (have 2, need 3)
+2026-05-03 15:24:28 [peer 1 buyer] BUY buy-1-14-a1cc394b boarx2 via trader 0 → ok
+2026-05-03 15:24:28 [peer 0 buyer] BUY buy-0-14-1047ec7f saltx3 via trader 1 → denied_cache
+2026-05-03 15:24:28 [peer 2 buyer] BUY buy-2-14-5bda1418 fishx2 via trader 0 → ok
+2026-05-03 15:24:28 [trader 0] Buy buy-3-15-2c0517ad rejected on cache (have 0, need 3)
+2026-05-03 15:24:28 [peer 3 buyer] BUY buy-3-15-2c0517ad saltx3 via trader 0 → denied_cache
+2026-05-03 15:24:28 [trader 0] Oversell: cache said yes, WH said no for buy-1-15-be8d0d12 (product=salt qty=2)
+2026-05-03 15:24:28 [peer 2 buyer] BUY buy-2-15-f6e814fe saltx1 via trader 1 → ok
+2026-05-03 15:24:28 [peer 1 buyer] BUY buy-1-15-be8d0d12 saltx2 via trader 0 → oversold
+2026-05-03 15:24:28 [peer 0 buyer] BUY buy-0-15-6e289c0c fishx2 via trader 0 → ok
+2026-05-03 15:24:28 [trader 1] Buy buy-3-16-f4b83e1b rejected on cache (have 1, need 2)
+2026-05-03 15:24:28 [peer 3 buyer] BUY buy-3-16-f4b83e1b saltx2 via trader 1 → denied_cache
+2026-05-03 15:24:28 [trader 0] Buy buy-2-16-ad64c750 rejected on cache (have 1, need 3)
+2026-05-03 15:24:28 [peer 2 buyer] BUY buy-2-16-ad64c750 saltx3 via trader 0 → denied_cache
+2026-05-03 15:24:28 [peer 1 buyer] BUY buy-1-16-a38bc439 fishx2 via trader 1 → ok
+2026-05-03 15:24:28 [peer 0 buyer] BUY buy-0-16-b3fc6f4a boarx1 via trader 0 → ok
+2026-05-03 15:24:28 [peer 6 seller] SELL sell-6-7-5ca70966 boarx5 via trader 1 → ok
+2026-05-03 15:24:28 [peer 7 seller] SELL sell-7-7-b47a2704 fishx5 via trader 1 → ok
+2026-05-03 15:24:28 [peer 5 seller] SELL sell-5-7-c4e027c7 saltx5 via trader 1 → ok
+2026-05-03 15:24:28 [peer 4 seller] SELL sell-4-7-7f73d210 fishx5 via trader 1 → ok
+2026-05-03 15:24:28 [peer 1 buyer] BUY buy-1-17-8af2a725 boarx2 via trader 1 → ok
+2026-05-03 15:24:28 [peer 2 buyer] BUY buy-2-17-a9573231 saltx2 via trader 0 → ok
+2026-05-03 15:24:28 [peer 3 buyer] BUY buy-3-17-3f7420d9 saltx3 via trader 1 → ok
+2026-05-03 15:24:28 [peer 0 buyer] BUY buy-0-17-656e88e9 fishx2 via trader 0 → ok
+2026-05-03 15:24:28 [peer 1 buyer] BUY buy-1-18-10c586f0 saltx1 via trader 0 → ok
+2026-05-03 15:24:28 [peer 3 buyer] BUY buy-3-18-96980669 boarx2 via trader 0 → ok
+2026-05-03 15:24:28 [trader 1] Buy buy-2-18-171d9225 rejected on cache (have 0, need 3)
+2026-05-03 15:24:28 [peer 2 buyer] BUY buy-2-18-171d9225 saltx3 via trader 1 → denied_cache
+2026-05-03 15:24:28 [trader 1] Buy buy-0-18-fbcaa48e rejected on cache (have 0, need 2)
+2026-05-03 15:24:28 [peer 0 buyer] BUY buy-0-18-fbcaa48e saltx2 via trader 1 → denied_cache
+2026-05-03 15:24:28 [trader 1] Buy buy-3-19-0500bc9b rejected on cache (have 0, need 1)
+2026-05-03 15:24:28 [peer 3 buyer] BUY buy-3-19-0500bc9b saltx1 via trader 1 → denied_cache
+2026-05-03 15:24:28 [trader 0] Buy buy-1-19-503989d5 rejected on cache (have 0, need 1)
+2026-05-03 15:24:28 [peer 1 buyer] BUY buy-1-19-503989d5 saltx1 via trader 0 → denied_cache
+2026-05-03 15:24:28 [trader 1] Buy buy-2-19-cabdc1fc rejected on cache (have 0, need 3)
+2026-05-03 15:24:28 [peer 2 buyer] BUY buy-2-19-cabdc1fc saltx3 via trader 1 → denied_cache
+2026-05-03 15:24:28 [peer 0 buyer] BUY buy-0-19-ac709cc8 boarx1 via trader 1 → ok
+2026-05-03 15:24:28 [trader 0] Buy buy-3-20-2b1ce480 rejected on cache (have 0, need 1)
+2026-05-03 15:24:28 [peer 3 buyer] BUY buy-3-20-2b1ce480 saltx1 via trader 0 → denied_cache
+2026-05-03 15:24:28 [peer 1 buyer] BUY buy-1-20-707c733f fishx2 via trader 1 → ok
+2026-05-03 15:24:28 [trader 1] Buy buy-2-20-5e6abc57 rejected on cache (have 0, need 2)
+2026-05-03 15:24:28 [peer 2 buyer] BUY buy-2-20-5e6abc57 saltx2 via trader 1 → denied_cache
+2026-05-03 15:24:28 [peer 0 buyer] BUY buy-0-20-a7d65189 fishx2 via trader 0 → ok
+2026-05-03 15:24:28 [trader 0] Buy buy-3-21-f5512f0d rejected on cache (have 0, need 3)
+2026-05-03 15:24:28 [peer 3 buyer] BUY buy-3-21-f5512f0d saltx3 via trader 0 → denied_cache
+2026-05-03 15:24:28 [peer 1 buyer] BUY buy-1-21-dabe38d2 fishx1 via trader 1 → ok
+2026-05-03 15:24:28 [trader 1] Buy buy-2-21-7448149a rejected on cache (have 0, need 1)
+2026-05-03 15:24:28 [peer 2 buyer] BUY buy-2-21-7448149a saltx1 via trader 1 → denied_cache
+2026-05-03 15:24:28 [peer 0 buyer] BUY buy-0-21-856dbc3b fishx2 via trader 0 → ok
+2026-05-03 15:24:28 [peer 6 seller] SELL sell-6-8-86de48bd boarx5 via trader 1 → ok
+2026-05-03 15:24:28 [peer 4 seller] SELL sell-4-8-85a860fe fishx5 via trader 0 → ok
+2026-05-03 15:24:28 [peer 5 seller] SELL sell-5-8-ccb88fa7 saltx5 via trader 1 → ok
+2026-05-03 15:24:28 [peer 7 seller] SELL sell-7-8-ad8d16d9 fishx5 via trader 0 → ok
+2026-05-03 15:24:28 [peer 3 buyer] BUY buy-3-22-98decadd boarx1 via trader 1 → ok
+2026-05-03 15:24:28 [peer 2 buyer] BUY buy-2-22-15c20094 saltx2 via trader 0 → ok
+2026-05-03 15:24:28 [peer 1 buyer] BUY buy-1-22-54f3ddf9 fishx2 via trader 0 → ok
+2026-05-03 15:24:28 [peer 0 buyer] BUY buy-0-22-18fd2fc2 boarx2 via trader 1 → ok
+2026-05-03 15:24:29 [peer 3 buyer] BUY buy-3-23-70c5d867 saltx1 via trader 1 → ok
+2026-05-03 15:24:29 [peer 2 buyer] BUY buy-2-23-25f40a17 boarx2 via trader 1 → ok
+2026-05-03 15:24:29 [peer 1 buyer] BUY buy-1-23-1071a127 fishx2 via trader 1 → ok
+2026-05-03 15:24:29 [peer 0 buyer] BUY buy-0-23-8342c44f fishx2 via trader 1 → ok
+2026-05-03 15:24:29 [peer 3 buyer] BUY buy-3-24-9bc14a19 fishx2 via trader 0 → ok
+2026-05-03 15:24:29 [peer 2 buyer] BUY buy-2-24-f3fd841d boarx1 via trader 1 → ok
+2026-05-03 15:24:29 [peer 1 buyer] BUY buy-1-24-62a0e907 fishx3 via trader 1 → ok
+2026-05-03 15:24:29 [peer 0 buyer] BUY buy-0-24-62e62e96 fishx2 via trader 1 → ok
+2026-05-03 15:24:29 [peer 3 buyer] BUY buy-3-25-6997616c saltx1 via trader 0 → ok
+2026-05-03 15:24:29 [peer 2 buyer] BUY buy-2-25-9dedd4df fishx1 via trader 1 → ok
+2026-05-03 15:24:29 [peer 1 buyer] BUY buy-1-25-be771816 saltx1 via trader 1 → ok
+2026-05-03 15:24:29 [peer 0 buyer] BUY buy-0-25-c7e3a8f1 fishx1 via trader 0 → ok
+2026-05-03 15:24:29 [peer 6 seller] SELL sell-6-9-9a22101d boarx5 via trader 0 → ok
+2026-05-03 15:24:29 [peer 4 seller] SELL sell-4-9-cf6ef9e6 fishx5 via trader 0 → ok
+2026-05-03 15:24:29 [peer 5 seller] SELL sell-5-9-2bae6923 saltx5 via trader 0 → ok
+2026-05-03 15:24:29 [peer 7 seller] SELL sell-7-9-9dbab6fe fishx5 via trader 1 → ok
+2026-05-03 15:24:29 [peer 3 buyer] BUY buy-3-26-d9c2c724 boarx3 via trader 1 → ok
+2026-05-03 15:24:29 [peer 1 buyer] BUY buy-1-26-cac19ba6 fishx3 via trader 1 → ok
+2026-05-03 15:24:29 [peer 2 buyer] BUY buy-2-26-0af2d05b saltx1 via trader 0 → ok
+2026-05-03 15:24:29 [peer 0 buyer] BUY buy-0-26-ed50ceb8 saltx2 via trader 0 → ok
+2026-05-03 15:24:29 [trader 1] Buy buy-3-27-34fa5ded rejected on cache (have 2, need 3)
+2026-05-03 15:24:29 [peer 3 buyer] BUY buy-3-27-34fa5ded saltx3 via trader 1 → denied_cache
+2026-05-03 15:24:29 [peer 1 buyer] BUY buy-1-27-8f2fcea2 fishx2 via trader 1 → ok
+2026-05-03 15:24:29 [peer 0 buyer] BUY buy-0-27-ddc7b206 boarx3 via trader 1 → ok
+2026-05-03 15:24:29 [peer 2 buyer] BUY buy-2-27-8b3de94e fishx1 via trader 1 → ok
+[launcher] Killed trader 0
+2026-05-03 15:24:29 [peer 3 buyer] BUY buy-3-28-8e5930be fishx3 via trader 1 → ok
+2026-05-03 15:24:29 [peer 0 buyer] BUY buy-0-28-3e99e3e1 boarx1 via trader 1 → ok
+2026-05-03 15:24:29 [peer 2 buyer] BUY buy-2-28-85c3dc38 saltx1 via trader 1 → ok
+2026-05-03 15:24:29 [trader 1] Oversell: cache said yes, WH said no for buy-2-29-b0505d21 (product=boar qty=2)
+2026-05-03 15:24:29 [peer 2 buyer] BUY buy-2-29-b0505d21 boarx2 via trader 1 → oversold
+2026-05-03 15:24:29 [trader 1] Oversell: cache said yes, WH said no for buy-2-30-552cb12c (product=salt qty=2)
+2026-05-03 15:24:29 [peer 2 buyer] BUY buy-2-30-552cb12c saltx2 via trader 1 → oversold
+2026-05-03 15:24:29 [peer 5 seller] SELL sell-5-10-ef810017 saltx5 via trader 1 → ok
+2026-05-03 15:24:29 [peer 1 buyer] Trader 0 unresponsive, dropping from local alive set
+2026-05-03 15:24:29 [peer 1 buyer] BUY buy-1-28-12147e05 fishx2 via trader 1 → ok
+2026-05-03 15:24:29 [peer 3 buyer] Trader 0 unresponsive, dropping from local alive set
+2026-05-03 15:24:29 [peer 3 buyer] BUY buy-3-29-8b00d32d fishx1 via trader 1 → ok
+2026-05-03 15:24:29 [peer 1 buyer] BUY buy-1-29-347d0e22 saltx1 via trader 1 → ok
+2026-05-03 15:24:29 [peer 0 buyer] Trader 0 unresponsive, dropping from local alive set
+2026-05-03 15:24:29 [trader 1] Oversell: cache said yes, WH said no for buy-0-29-bef87965 (product=boar qty=2)
+2026-05-03 15:24:29 [peer 0 buyer] BUY buy-0-29-bef87965 boarx2 via trader 1 → oversold
+2026-05-03 15:24:29 [peer 3 buyer] BUY buy-3-30-8b8bf956 boarx1 via trader 1 → ok
+2026-05-03 15:24:29 [peer 1 buyer] BUY buy-1-30-12815292 saltx1 via trader 1 → ok
+2026-05-03 15:24:29 [peer 0 buyer] BUY buy-0-30-798c1b1d saltx2 via trader 1 → ok
+2026-05-03 15:24:29 [peer 6 seller] Trader 0 unresponsive, dropping from local alive set
+2026-05-03 15:24:29 [peer 6 seller] SELL sell-6-10-e53a737e boarx5 via trader 1 → ok
+2026-05-03 15:24:29 [peer 7 seller] Trader 0 unresponsive, dropping from local alive set
+2026-05-03 15:24:29 [peer 7 seller] SELL sell-7-10-466439fd fishx5 via trader 1 → ok
+2026-05-03 15:24:29 [peer 4 seller] Trader 0 unresponsive, dropping from local alive set
+2026-05-03 15:24:29 [peer 4 seller] SELL sell-4-10-e58ce436 fishx5 via trader 1 → ok
+2026-05-03 15:24:30 [trader 1] Buy buy-3-31-5b299693 rejected on cache (have 2, need 3)
+2026-05-03 15:24:30 [peer 3 buyer] BUY buy-3-31-5b299693 saltx3 via trader 1 → denied_cache
+2026-05-03 15:24:30 [trader 1] Buy buy-1-31-3c4915b8 rejected on cache (have 2, need 3)
+2026-05-03 15:24:30 [peer 1 buyer] BUY buy-1-31-3c4915b8 saltx3 via trader 1 → denied_cache
+2026-05-03 15:24:30 [peer 2 buyer] Trader 0 unresponsive, dropping from local alive set
+2026-05-03 15:24:30 [peer 0 buyer] BUY buy-0-31-5e50e218 fishx2 via trader 1 → ok
+2026-05-03 15:24:30 [peer 2 buyer] BUY buy-2-31-d2684ef7 boarx2 via trader 1 → ok
+2026-05-03 15:24:30 [peer 5 seller] SELL sell-5-11-c89e8e34 saltx5 via trader 1 → ok
+2026-05-03 15:24:30 [trader 1] Buy buy-3-32-8a330183 rejected on cache (have 2, need 3)
+2026-05-03 15:24:30 [peer 3 buyer] BUY buy-3-32-8a330183 saltx3 via trader 1 → denied_cache
+2026-05-03 15:24:30 [trader 1] Buy buy-1-32-b2c84bab rejected on cache (have 2, need 3)
+2026-05-03 15:24:30 [peer 1 buyer] BUY buy-1-32-b2c84bab saltx3 via trader 1 → denied_cache
+2026-05-03 15:24:30 [trader 1] Buy buy-0-32-9a66ffe7 rejected on cache (have 2, need 3)
+2026-05-03 15:24:30 [peer 0 buyer] BUY buy-0-32-9a66ffe7 saltx3 via trader 1 → denied_cache
+2026-05-03 15:24:30 [trader 1] Buy buy-2-32-f24417bd rejected on cache (have 1, need 2)
+2026-05-03 15:24:30 [peer 2 buyer] BUY buy-2-32-f24417bd boarx2 via trader 1 → denied_cache
+2026-05-03 15:24:30 [trader 1] Buy buy-1-33-485f0f53 rejected on cache (have 1, need 2)
+2026-05-03 15:24:30 [peer 1 buyer] BUY buy-1-33-485f0f53 boarx2 via trader 1 → denied_cache
+2026-05-03 15:24:30 [peer 3 buyer] BUY buy-3-33-c3333ebb fishx2 via trader 1 → ok
+2026-05-03 15:24:30 [trader 1] Buy buy-0-33-efe1ebb3 rejected on cache (have 1, need 3)
+2026-05-03 15:24:30 [peer 0 buyer] BUY buy-0-33-efe1ebb3 boarx3 via trader 1 → denied_cache
+2026-05-03 15:24:30 [peer 2 buyer] BUY buy-2-33-791a833c fishx2 via trader 1 → ok
+2026-05-03 15:24:30 [peer 3 buyer] BUY buy-3-34-518a7d77 saltx1 via trader 1 → ok
+2026-05-03 15:24:30 [peer 1 buyer] BUY buy-1-34-8149edf5 fishx3 via trader 1 → ok
+2026-05-03 15:24:30 [trader 1] Buy buy-0-34-772e66bc rejected on cache (have 2, need 3)
+2026-05-03 15:24:30 [peer 0 buyer] BUY buy-0-34-772e66bc saltx3 via trader 1 → denied_cache
+2026-05-03 15:24:30 [peer 2 buyer] BUY buy-2-34-38e672b9 boarx1 via trader 1 → ok
+2026-05-03 15:24:30 [peer 3 buyer] BUY buy-3-35-9ecc5b62 fishx3 via trader 1 → ok
+2026-05-03 15:24:30 [peer 1 buyer] BUY buy-1-35-331dab0b boarx1 via trader 1 → ok
+2026-05-03 15:24:30 [trader 1] Buy buy-0-35-10a6ae10 rejected on cache (have 2, need 3)
+2026-05-03 15:24:30 [peer 0 buyer] BUY buy-0-35-10a6ae10 saltx3 via trader 1 → denied_cache
+2026-05-03 15:24:30 [peer 2 buyer] BUY buy-2-35-24e2da70 fishx1 via trader 1 → ok
+2026-05-03 15:24:30 [peer 7 seller] SELL sell-7-11-cabfe1d4 fishx5 via trader 1 → ok
+2026-05-03 15:24:30 [peer 6 seller] SELL sell-6-11-285976ed boarx5 via trader 1 → ok
+2026-05-03 15:24:30 [peer 4 seller] SELL sell-4-11-eabfa60b fishx5 via trader 1 → ok
+2026-05-03 15:24:30 [peer 3 buyer] BUY buy-3-36-849c2a59 fishx3 via trader 1 → ok
+2026-05-03 15:24:30 [peer 1 buyer] BUY buy-1-36-e3b2fa2c saltx1 via trader 1 → ok
+2026-05-03 15:24:30 [peer 0 buyer] BUY buy-0-36-c120ccd1 fishx2 via trader 1 → ok
+2026-05-03 15:24:30 [peer 2 buyer] BUY buy-2-36-830e9c50 fishx3 via trader 1 → ok
+2026-05-03 15:24:30 [peer 5 seller] SELL sell-5-12-4751804c saltx5 via trader 1 → ok
+2026-05-03 15:24:30 [peer 3 buyer] BUY buy-3-37-b4460888 boarx1 via trader 1 → ok
+2026-05-03 15:24:30 [peer 1 buyer] BUY buy-1-37-326f2feb saltx1 via trader 1 → ok
+2026-05-03 15:24:30 [peer 0 buyer] BUY buy-0-37-8cce1b47 boarx1 via trader 1 → ok
+2026-05-03 15:24:30 [peer 2 buyer] BUY buy-2-37-d2b4d1a2 fishx3 via trader 1 → ok
+2026-05-03 15:24:30 [peer 3 buyer] BUY buy-3-38-a0d333c8 fishx1 via trader 1 → ok
+2026-05-03 15:24:30 [trader 1] Buy buy-1-38-20386db5 rejected on cache (have 1, need 3)
+2026-05-03 15:24:30 [peer 1 buyer] BUY buy-1-38-20386db5 boarx3 via trader 1 → denied_cache
+2026-05-03 15:24:30 [trader 1] Buy buy-0-38-f9c32070 rejected on cache (have 1, need 3)
+2026-05-03 15:24:30 [peer 0 buyer] BUY buy-0-38-f9c32070 boarx3 via trader 1 → denied_cache
+2026-05-03 15:24:30 [trader 1] Buy buy-2-38-11dfa44e rejected on cache (have 1, need 2)
+2026-05-03 15:24:30 [peer 2 buyer] BUY buy-2-38-11dfa44e saltx2 via trader 1 → denied_cache
+2026-05-03 15:24:30 [peer 3 buyer] BUY buy-3-39-d8210b06 fishx2 via trader 1 → ok
+2026-05-03 15:24:30 [peer 1 buyer] BUY buy-1-39-457109e8 fishx2 via trader 1 → ok
+2026-05-03 15:24:30 [peer 0 buyer] BUY buy-0-39-6bd58d7a fishx1 via trader 1 → ok
+2026-05-03 15:24:30 [trader 1] Oversell: cache said yes, WH said no for buy-2-39-4ab8d798 (product=fish qty=2)
+2026-05-03 15:24:30 [peer 2 buyer] BUY buy-2-39-4ab8d798 fishx2 via trader 1 → oversold
+2026-05-03 15:24:30 [trader 1] Buy buy-1-40-e12a96bb rejected on cache (have 0, need 3)
+2026-05-03 15:24:30 [peer 1 buyer] BUY buy-1-40-e12a96bb boarx3 via trader 1 → denied_cache
+2026-05-03 15:24:30 [peer 3 buyer] BUY buy-3-40-9a8f2ee4 boarx1 via trader 1 → ok
+2026-05-03 15:24:30 [trader 1] Oversell: cache said yes, WH said no for buy-0-40-ff97ef42 (product=fish qty=2)
+2026-05-03 15:24:30 [peer 0 buyer] BUY buy-0-40-ff97ef42 fishx2 via trader 1 → oversold
+2026-05-03 15:24:30 [trader 1] Buy buy-2-40-7717e5dc rejected on cache (have 1, need 3)
+2026-05-03 15:24:30 [peer 2 buyer] BUY buy-2-40-7717e5dc boarx3 via trader 1 → denied_cache
+2026-05-03 15:24:30 [peer 7 seller] SELL sell-7-12-12bf8b06 fishx5 via trader 1 → ok
+2026-05-03 15:24:30 [peer 6 seller] SELL sell-6-12-8b2f3305 boarx5 via trader 1 → ok
+2026-05-03 15:24:30 [peer 4 seller] SELL sell-4-12-cf030fd5 fishx5 via trader 1 → ok
+2026-05-03 15:24:30 [trader 1] Buy buy-3-41-e0b81b95 rejected on cache (have 1, need 2)
+2026-05-03 15:24:30 [peer 3 buyer] BUY buy-3-41-e0b81b95 boarx2 via trader 1 → denied_cache
+2026-05-03 15:24:30 [peer 1 buyer] BUY buy-1-41-e3958cab fishx2 via trader 1 → ok
+2026-05-03 15:24:30 [peer 0 buyer] BUY buy-0-41-c7f03f36 boarx1 via trader 1 → ok
+2026-05-03 15:24:30 [trader 1] Buy buy-2-41-e35be811 rejected on cache (have 1, need 2)
+2026-05-03 15:24:30 [peer 2 buyer] BUY buy-2-41-e35be811 boarx2 via trader 1 → denied_cache
+2026-05-03 15:24:30 [peer 3 buyer] BUY buy-3-42-fce15626 fishx2 via trader 1 → ok
+2026-05-03 15:24:30 [trader 1] Buy buy-0-42-e5f14a3b rejected on cache (have 0, need 1)
+2026-05-03 15:24:30 [peer 0 buyer] BUY buy-0-42-e5f14a3b boarx1 via trader 1 → denied_cache
+2026-05-03 15:24:30 [peer 1 buyer] BUY buy-1-42-5c297939 boarx1 via trader 1 → ok
+2026-05-03 15:24:30 [peer 2 buyer] BUY buy-2-42-7badb71b saltx1 via trader 1 → ok
+2026-05-03 15:24:31 [trader 1] Buy buy-3-43-99e5ee8c rejected on cache (have 1, need 2)
+2026-05-03 15:24:31 [peer 3 buyer] BUY buy-3-43-99e5ee8c boarx2 via trader 1 → denied_cache
+2026-05-03 15:24:31 [peer 0 buyer] BUY buy-0-43-b96f60d7 saltx1 via trader 1 → ok
+2026-05-03 15:24:31 [peer 1 buyer] BUY buy-1-43-9b4b630d boarx1 via trader 1 → ok
+2026-05-03 15:24:31 [peer 2 buyer] BUY buy-2-43-9bb26627 boarx1 via trader 1 → ok
+2026-05-03 15:24:31 [trader 1] Buy buy-1-44-08419463 rejected on cache (have 1, need 2)
+2026-05-03 15:24:31 [peer 1 buyer] BUY buy-1-44-08419463 boarx2 via trader 1 → denied_cache
+2026-05-03 15:24:31 [peer 3 buyer] BUY buy-3-44-1c5bfd89 saltx2 via trader 1 → ok
+2026-05-03 15:24:31 [peer 0 buyer] BUY buy-0-44-85fbbf56 fishx3 via trader 1 → ok
+2026-05-03 15:24:31 [peer 2 buyer] BUY buy-2-44-2201e429 fishx3 via trader 1 → ok
+2026-05-03 15:24:31 [peer 7 seller] SELL sell-7-13-9fd26514 fishx5 via trader 1 → ok
+2026-05-03 15:24:31 [peer 6 seller] SELL sell-6-13-05af9e19 boarx5 via trader 1 → ok
+2026-05-03 15:24:31 [peer 4 seller] SELL sell-4-13-22dd105f fishx5 via trader 1 → ok
+2026-05-03 15:24:31 [peer 5 seller] Trader 0 unresponsive, dropping from local alive set
+2026-05-03 15:24:31 [peer 5 seller] SELL sell-5-13-ed602479 saltx5 via trader 1 → ok
+2026-05-03 15:24:31 [trader 1] Buy buy-1-45-bf1fd1d7 rejected on cache (have 1, need 3)
+2026-05-03 15:24:31 [peer 1 buyer] BUY buy-1-45-bf1fd1d7 boarx3 via trader 1 → denied_cache
+2026-05-03 15:24:31 [peer 3 buyer] BUY buy-3-45-71451ce8 saltx3 via trader 1 → ok
+2026-05-03 15:24:31 [peer 0 buyer] BUY buy-0-45-15bcd0a9 saltx3 via trader 1 → ok
+2026-05-03 15:24:31 [peer 2 buyer] BUY buy-2-45-922aa3b9 fishx2 via trader 1 → ok
+2026-05-03 15:24:31 [trader 1] Buy buy-1-46-6dc101f9 rejected on cache (have 1, need 2)
+2026-05-03 15:24:31 [peer 1 buyer] BUY buy-1-46-6dc101f9 boarx2 via trader 1 → denied_cache
+2026-05-03 15:24:31 [peer 3 buyer] BUY buy-3-46-abfe97b4 saltx2 via trader 1 → ok
+2026-05-03 15:24:31 [peer 0 buyer] BUY buy-0-46-33a7f6d5 fishx3 via trader 1 → ok
+2026-05-03 15:24:31 [peer 2 buyer] BUY buy-2-46-889d7a9f fishx3 via trader 1 → ok
+2026-05-03 15:24:31 [trader 1] Buy buy-3-47-c563e502 rejected on cache (have 1, need 2)
+2026-05-03 15:24:31 [peer 3 buyer] BUY buy-3-47-c563e502 boarx2 via trader 1 → denied_cache
+2026-05-03 15:24:31 [peer 1 buyer] BUY buy-1-47-ef8c476a boarx1 via trader 1 → ok
+2026-05-03 15:24:31 [trader 1] Oversell: cache said yes, WH said no for buy-0-47-3952337f (product=fish qty=3)
+2026-05-03 15:24:31 [peer 0 buyer] BUY buy-0-47-3952337f fishx3 via trader 1 → oversold
+2026-05-03 15:24:31 [peer 2 buyer] BUY buy-2-47-3ecaf58c saltx2 via trader 1 → ok
+2026-05-03 15:24:31 [peer 3 buyer] BUY buy-3-48-537627b5 fishx1 via trader 1 → ok
+2026-05-03 15:24:31 [peer 1 buyer] BUY buy-1-48-9cbb035a fishx1 via trader 1 → ok
+2026-05-03 15:24:31 [trader 1] Oversell: cache said yes, WH said no for buy-0-48-a91b1f28 (product=salt qty=2)
+2026-05-03 15:24:31 [peer 0 buyer] BUY buy-0-48-a91b1f28 saltx2 via trader 1 → oversold
+2026-05-03 15:24:31 [peer 2 buyer] BUY buy-2-48-b0e16a7c boarx1 via trader 1 → ok
+2026-05-03 15:24:31 [trader 1] Trader 0 appears dead (missed 3 heartbeats); declaring myself sole/alive in [1]
+2026-05-03 15:24:31 [peer 0 buyer] SOLE_TRADER notice: keeping [1] (dropped [])
+2026-05-03 15:24:31 [peer 1 buyer] SOLE_TRADER notice: keeping [1] (dropped [])
+2026-05-03 15:24:31 [peer 2 buyer] SOLE_TRADER notice: keeping [1] (dropped [])
+2026-05-03 15:24:31 [peer 3 buyer] SOLE_TRADER notice: keeping [1] (dropped [])
+2026-05-03 15:24:31 [peer 4 seller] SOLE_TRADER notice: keeping [1] (dropped [])
+2026-05-03 15:24:31 [peer 5 seller] SOLE_TRADER notice: keeping [1] (dropped [])
+2026-05-03 15:24:31 [peer 6 seller] SOLE_TRADER notice: keeping [1] (dropped [])
+2026-05-03 15:24:31 [peer 7 seller] SOLE_TRADER notice: keeping [1] (dropped [])
+2026-05-03 15:24:31 [trader 1] Buy buy-3-49-80f0b205 rejected on cache (have 1, need 2)
+2026-05-03 15:24:31 [peer 3 buyer] BUY buy-3-49-80f0b205 boarx2 via trader 1 → denied_cache
+2026-05-03 15:24:31 [trader 1] Oversell: cache said yes, WH said no for buy-1-49-2d6d823b (product=salt qty=1)
+2026-05-03 15:24:31 [peer 1 buyer] BUY buy-1-49-2d6d823b saltx1 via trader 1 → oversold
+2026-05-03 15:24:31 [peer 0 buyer] BUY buy-0-49-52d2b8fe boarx1 via trader 1 → ok
+2026-05-03 15:24:31 [trader 1] Oversell: cache said yes, WH said no for buy-2-49-a23f187a (product=salt qty=2)
+2026-05-03 15:24:31 [peer 2 buyer] BUY buy-2-49-a23f187a saltx2 via trader 1 → oversold
+2026-05-03 15:24:31 [peer 4 seller] SELL sell-4-14-cbfc93db fishx5 via trader 1 → ok
+2026-05-03 15:24:31 [peer 5 seller] SELL sell-5-14-6d6c618e saltx5 via trader 1 → ok
+2026-05-03 15:24:31 [peer 6 seller] SELL sell-6-14-2e12cfd4 boarx5 via trader 1 → ok
+2026-05-03 15:24:31 [peer 7 seller] SELL sell-7-14-b82eeae9 fishx5 via trader 1 → ok
+2026-05-03 15:24:31 [trader 1] Buy buy-1-50-5f5e3cbe rejected on cache (have 0, need 3)
+2026-05-03 15:24:31 [peer 1 buyer] BUY buy-1-50-5f5e3cbe boarx3 via trader 1 → denied_cache
+2026-05-03 15:24:31 [peer 3 buyer] BUY buy-3-50-46dd7c20 boarx1 via trader 1 → ok
+2026-05-03 15:24:31 [trader 1] Buy buy-2-50-f1e49ffe rejected on cache (have 1, need 3)
+2026-05-03 15:24:31 [peer 2 buyer] BUY buy-2-50-f1e49ffe boarx3 via trader 1 → denied_cache
+2026-05-03 15:24:31 [peer 0 buyer] BUY buy-0-50-4747a942 saltx2 via trader 1 → ok
+2026-05-03 15:24:31 [trader 1] Buy buy-1-51-24c4476d rejected on cache (have 1, need 3)
+2026-05-03 15:24:31 [peer 1 buyer] BUY buy-1-51-24c4476d boarx3 via trader 1 → denied_cache
+2026-05-03 15:24:31 [peer 0 buyer] BUY buy-0-51-7a9fbe73 fishx3 via trader 1 → ok
+2026-05-03 15:24:31 [trader 1] Oversell: cache said yes, WH said no for buy-2-51-71168d4f (product=salt qty=3)
+2026-05-03 15:24:31 [peer 3 buyer] BUY buy-3-51-1b883b03 saltx1 via trader 1 → ok
+2026-05-03 15:24:31 [peer 2 buyer] BUY buy-2-51-71168d4f saltx3 via trader 1 → oversold
+2026-05-03 15:24:31 [trader 1] Oversell: cache said yes, WH said no for buy-0-52-91ea3c12 (product=salt qty=2)
+2026-05-03 15:24:31 [peer 1 buyer] BUY buy-1-52-41882c99 saltx2 via trader 1 → ok
+2026-05-03 15:24:31 [peer 0 buyer] BUY buy-0-52-91ea3c12 saltx2 via trader 1 → oversold
+2026-05-03 15:24:31 [peer 2 buyer] BUY buy-2-52-b49fabfc boarx1 via trader 1 → ok
+2026-05-03 15:24:31 [peer 3 buyer] BUY buy-3-52-b4c8b1aa fishx2 via trader 1 → ok
+2026-05-03 15:24:31 [trader 1] Buy buy-2-53-ca2c4ba3 rejected on cache (have 1, need 3)
+2026-05-03 15:24:31 [trader 1] Buy buy-0-53-c1af01a4 rejected on cache (have 1, need 3)
+2026-05-03 15:24:31 [peer 2 buyer] BUY buy-2-53-ca2c4ba3 boarx3 via trader 1 → denied_cache
+2026-05-03 15:24:31 [trader 1] Buy buy-3-53-7b92ce8c rejected on cache (have 1, need 2)
+2026-05-03 15:24:31 [peer 0 buyer] BUY buy-0-53-c1af01a4 boarx3 via trader 1 → denied_cache
+2026-05-03 15:24:31 [trader 1] Oversell: cache said yes, WH said no for buy-1-53-34a0563d (product=salt qty=1)
+2026-05-03 15:24:31 [peer 3 buyer] BUY buy-3-53-7b92ce8c boarx2 via trader 1 → denied_cache
+2026-05-03 15:24:31 [peer 1 buyer] BUY buy-1-53-34a0563d saltx1 via trader 1 → oversold
+2026-05-03 15:24:31 [trader 1] Oversell: cache said yes, WH said no for buy-3-54-d122a664 (product=salt qty=1)
+2026-05-03 15:24:31 [trader 1] Oversell: cache said yes, WH said no for buy-2-54-22839693 (product=salt qty=2)
+2026-05-03 15:24:31 [peer 3 buyer] BUY buy-3-54-d122a664 saltx1 via trader 1 → oversold
+2026-05-03 15:24:31 [peer 2 buyer] BUY buy-2-54-22839693 saltx2 via trader 1 → oversold
+2026-05-03 15:24:31 [trader 1] Oversell: cache said yes, WH said no for buy-1-54-41d875df (product=salt qty=2)
+2026-05-03 15:24:31 [peer 1 buyer] BUY buy-1-54-41d875df saltx2 via trader 1 → oversold
+2026-05-03 15:24:31 [peer 0 buyer] BUY buy-0-54-6a5bca11 fishx3 via trader 1 → ok
+2026-05-03 15:24:32 [peer 4 seller] SELL sell-4-15-4d4c3985 fishx5 via trader 1 → ok
+2026-05-03 15:24:32 [peer 5 seller] SELL sell-5-15-d7e676a8 saltx5 via trader 1 → ok
+2026-05-03 15:24:32 [peer 6 seller] SELL sell-6-15-efea910c boarx5 via trader 1 → ok
+2026-05-03 15:24:32 [peer 7 seller] SELL sell-7-15-caf2fe3d fishx5 via trader 1 → ok
+2026-05-03 15:24:32 [trader 1] Buy buy-0-55-ebc67bcd rejected on cache (have 0, need 3)
+2026-05-03 15:24:32 [peer 0 buyer] BUY buy-0-55-ebc67bcd boarx3 via trader 1 → denied_cache
+2026-05-03 15:24:32 [trader 1] Buy buy-3-55-22766200 rejected on cache (have 0, need 2)
+2026-05-03 15:24:32 [trader 1] Buy buy-2-55-afeae208 rejected on cache (have 0, need 3)
+2026-05-03 15:24:32 [peer 3 buyer] BUY buy-3-55-22766200 boarx2 via trader 1 → denied_cache
+2026-05-03 15:24:32 [peer 2 buyer] BUY buy-2-55-afeae208 boarx3 via trader 1 → denied_cache
+2026-05-03 15:24:32 [peer 1 buyer] BUY buy-1-55-dfdae30c saltx3 via trader 1 → ok
+2026-05-03 15:24:32 [peer 0 buyer] BUY buy-0-56-b9f6b64d fishx1 via trader 1 → ok
+2026-05-03 15:24:32 [peer 3 buyer] BUY buy-3-56-04b77e95 fishx1 via trader 1 → ok
+2026-05-03 15:24:32 [trader 1] Buy buy-2-56-2f55c9a4 rejected on cache (have 0, need 2)
+2026-05-03 15:24:32 [peer 2 buyer] BUY buy-2-56-2f55c9a4 boarx2 via trader 1 → denied_cache
+2026-05-03 15:24:32 [trader 1] Buy buy-1-56-bfd19754 rejected on cache (have 0, need 2)
+2026-05-03 15:24:32 [peer 1 buyer] BUY buy-1-56-bfd19754 boarx2 via trader 1 → denied_cache
+2026-05-03 15:24:32 [trader 1] Oversell: cache said yes, WH said no for buy-0-57-17cc1945 (product=salt qty=3)
+2026-05-03 15:24:32 [peer 0 buyer] BUY buy-0-57-17cc1945 saltx3 via trader 1 → oversold
+2026-05-03 15:24:32 [trader 1] Buy buy-2-57-00c4b35b rejected on cache (have 0, need 2)
+2026-05-03 15:24:32 [peer 2 buyer] BUY buy-2-57-00c4b35b boarx2 via trader 1 → denied_cache
+2026-05-03 15:24:32 [peer 3 buyer] BUY buy-3-57-947fc29f saltx2 via trader 1 → ok
+2026-05-03 15:24:32 [peer 1 buyer] BUY buy-1-57-53b1a2fb fishx2 via trader 1 → ok
+2026-05-03 15:24:32 [trader 1] Buy buy-0-58-dbc1b3af rejected on cache (have 0, need 3)
+2026-05-03 15:24:32 [peer 0 buyer] BUY buy-0-58-dbc1b3af boarx3 via trader 1 → denied_cache
+2026-05-03 15:24:32 [trader 1] Oversell: cache said yes, WH said no for buy-3-58-27df0a01 (product=salt qty=3)
+2026-05-03 15:24:32 [peer 2 buyer] BUY buy-2-58-21279863 fishx3 via trader 1 → ok
+2026-05-03 15:24:32 [peer 3 buyer] BUY buy-3-58-27df0a01 saltx3 via trader 1 → oversold
+2026-05-03 15:24:32 [peer 1 buyer] BUY buy-1-58-2448b876 fishx1 via trader 1 → ok
+2026-05-03 15:24:32 [trader 1] Buy buy-0-59-46a685fc rejected on cache (have 0, need 3)
+2026-05-03 15:24:32 [peer 0 buyer] BUY buy-0-59-46a685fc boarx3 via trader 1 → denied_cache
+2026-05-03 15:24:32 [peer 4 seller] SELL sell-4-16-45e82a7c fishx5 via trader 1 → ok
+2026-05-03 15:24:32 [peer 6 seller] SELL sell-6-16-3b23d16b boarx5 via trader 1 → ok
+2026-05-03 15:24:32 [peer 5 seller] SELL sell-5-16-295e08a7 saltx5 via trader 1 → ok
+2026-05-03 15:24:32 [peer 7 seller] SELL sell-7-16-b7043e56 fishx5 via trader 1 → ok
+2026-05-03 15:24:32 [peer 3 buyer] BUY buy-3-59-577c2b9e saltx2 via trader 1 → ok
+2026-05-03 15:24:32 [peer 2 buyer] BUY buy-2-59-b06b5fb1 fishx1 via trader 1 → ok
+2026-05-03 15:24:32 [peer 1 buyer] BUY buy-1-59-ecd6fd3b fishx3 via trader 1 → ok
+2026-05-03 15:24:32 [peer 0 buyer] BUY buy-0-60-100f14f5 saltx1 via trader 1 → ok
+2026-05-03 15:24:32 [trader 1] Buy buy-2-60-39201cf6 rejected on cache (have 1, need 2)
+2026-05-03 15:24:32 [peer 2 buyer] BUY buy-2-60-39201cf6 saltx2 via trader 1 → denied_cache
+2026-05-03 15:24:32 [trader 1] Oversell: cache said yes, WH said no for buy-3-60-4ef016ce (product=salt qty=2)
+2026-05-03 15:24:32 [peer 1 buyer] BUY buy-1-60-3f28c870 saltx1 via trader 1 → ok
+2026-05-03 15:24:32 [peer 3 buyer] BUY buy-3-60-4ef016ce saltx2 via trader 1 → oversold
+2026-05-03 15:24:32 [peer 0 buyer] Buyer loop done after 60 attempts
+2026-05-03 15:24:32 [peer 2 buyer] Buyer loop done after 60 attempts
+2026-05-03 15:24:32 [peer 1 buyer] Buyer loop done after 60 attempts
+2026-05-03 15:24:32 [peer 3 buyer] Buyer loop done after 60 attempts
+2026-05-03 15:24:32 [peer 6 seller] SELL sell-6-17-119b1402 boarx5 via trader 1 → ok
+2026-05-03 15:24:32 [peer 4 seller] SELL sell-4-17-e033c6e0 fishx5 via trader 1 → ok
+2026-05-03 15:24:32 [peer 5 seller] SELL sell-5-17-daaaea80 saltx5 via trader 1 → ok
+2026-05-03 15:24:32 [peer 7 seller] SELL sell-7-17-eef7f5e8 fishx5 via trader 1 → ok
+2026-05-03 15:24:33 [peer 4 seller] SELL sell-4-18-ffaa695b fishx5 via trader 1 → ok
+2026-05-03 15:24:33 [peer 6 seller] SELL sell-6-18-6e3ba73f boarx5 via trader 1 → ok
+2026-05-03 15:24:33 [peer 5 seller] SELL sell-5-18-3f5ab473 saltx5 via trader 1 → ok
+2026-05-03 15:24:33 [peer 7 seller] SELL sell-7-18-c6c4c6f2 fishx5 via trader 1 → ok
+2026-05-03 15:24:33 [peer 6 seller] SELL sell-6-19-face5b46 boarx5 via trader 1 → ok
+2026-05-03 15:24:33 [peer 4 seller] SELL sell-4-19-b1e97f18 fishx5 via trader 1 → ok
+2026-05-03 15:24:33 [peer 7 seller] SELL sell-7-19-647cb20c fishx5 via trader 1 → ok
+2026-05-03 15:24:33 [peer 5 seller] SELL sell-5-19-7b0b2217 saltx5 via trader 1 → ok
+2026-05-03 15:24:34 [peer 6 seller] SELL sell-6-20-fc276eef boarx5 via trader 1 → ok
+2026-05-03 15:24:34 [peer 4 seller] SELL sell-4-20-cd84bee1 fishx5 via trader 1 → ok
+2026-05-03 15:24:34 [peer 7 seller] SELL sell-7-20-ef790c84 fishx5 via trader 1 → ok
+2026-05-03 15:24:34 [peer 5 seller] SELL sell-5-20-617ceb86 saltx5 via trader 1 → ok
+2026-05-03 15:24:34 [peer 6 seller] SELL sell-6-21-f6a31501 boarx5 via trader 1 → ok
+2026-05-03 15:24:34 [peer 4 seller] SELL sell-4-21-3ddf550a fishx5 via trader 1 → ok
+2026-05-03 15:24:34 [peer 7 seller] SELL sell-7-21-69421eb4 fishx5 via trader 1 → ok
+2026-05-03 15:24:34 [peer 5 seller] SELL sell-5-21-51020b72 saltx5 via trader 1 → ok
+2026-05-03 15:24:34 [peer 6 seller] SELL sell-6-22-f6d5e196 boarx5 via trader 1 → ok
+2026-05-03 15:24:34 [peer 4 seller] SELL sell-4-22-b3a1f77f fishx5 via trader 1 → ok
+2026-05-03 15:24:34 [peer 5 seller] SELL sell-5-22-4f97b415 saltx5 via trader 1 → ok
+2026-05-03 15:24:34 [peer 7 seller] SELL sell-7-22-7706ae57 fishx5 via trader 1 → ok
+2026-05-03 15:24:35 [peer 7 seller] SELL sell-7-23-3624da03 fishx5 via trader 1 → ok
+2026-05-03 15:24:35 [peer 6 seller] SELL sell-6-23-e13bbe9e boarx5 via trader 1 → ok
+2026-05-03 15:24:35 [peer 5 seller] SELL sell-5-23-416b563c saltx5 via trader 1 → ok
+2026-05-03 15:24:35 [peer 4 seller] SELL sell-4-23-6e21ad39 fishx5 via trader 1 → ok
+2026-05-03 15:24:35 [peer 7 seller] SELL sell-7-24-5ea32df7 fishx5 via trader 1 → ok
+2026-05-03 15:24:35 [peer 5 seller] SELL sell-5-24-fb4dabbf saltx5 via trader 1 → ok
+2026-05-03 15:24:35 [peer 6 seller] SELL sell-6-24-96c5225f boarx5 via trader 1 → ok
+2026-05-03 15:24:35 [peer 4 seller] SELL sell-4-24-6ea07ea2 fishx5 via trader 1 → ok
+2026-05-03 15:24:36 [peer 5 seller] SELL sell-5-25-ee1e1b00 saltx5 via trader 1 → ok
+2026-05-03 15:24:36 [peer 4 seller] SELL sell-4-25-56641382 fishx5 via trader 1 → ok
+2026-05-03 15:24:36 [peer 6 seller] SELL sell-6-25-82767a9d boarx5 via trader 1 → ok
+2026-05-03 15:24:36 [peer 7 seller] SELL sell-7-25-2ce555eb fishx5 via trader 1 → ok
+2026-05-03 15:24:36 [peer 7 seller] SELL sell-7-26-f8c33a8b fishx5 via trader 1 → ok
+2026-05-03 15:24:36 [peer 5 seller] SELL sell-5-26-00b15748 saltx5 via trader 1 → ok
+2026-05-03 15:24:36 [peer 4 seller] SELL sell-4-26-fe7aba94 fishx5 via trader 1 → ok
+2026-05-03 15:24:36 [peer 6 seller] SELL sell-6-26-048603e1 boarx5 via trader 1 → ok
+2026-05-03 15:24:36 [peer 7 seller] SELL sell-7-27-7c02edc5 fishx5 via trader 1 → ok
+2026-05-03 15:24:36 [peer 6 seller] SELL sell-6-27-54a38a8b boarx5 via trader 1 → ok
+2026-05-03 15:24:36 [peer 5 seller] SELL sell-5-27-2b409bdd saltx5 via trader 1 → ok
+2026-05-03 15:24:36 [peer 4 seller] SELL sell-4-27-93644f38 fishx5 via trader 1 → ok
+2026-05-03 15:24:37 [peer 7 seller] SELL sell-7-28-854b29c4 fishx5 via trader 1 → ok
+2026-05-03 15:24:37 [peer 4 seller] SELL sell-4-28-6c4d5b61 fishx5 via trader 1 → ok
+2026-05-03 15:24:37 [peer 6 seller] SELL sell-6-28-9cea9ad2 boarx5 via trader 1 → ok
+2026-05-03 15:24:37 [peer 5 seller] SELL sell-5-28-71190cca saltx5 via trader 1 → ok
+2026-05-03 15:24:37 [peer 6 seller] SELL sell-6-29-522dcddc boarx5 via trader 1 → ok
+2026-05-03 15:24:37 [peer 7 seller] SELL sell-7-29-10cd3ac0 fishx5 via trader 1 → ok
+2026-05-03 15:24:37 [peer 5 seller] SELL sell-5-29-bf9e21fe saltx5 via trader 1 → ok
+2026-05-03 15:24:37 [peer 4 seller] SELL sell-4-29-c632478c fishx5 via trader 1 → ok
+2026-05-03 15:24:38 [peer 5 seller] SELL sell-5-30-f419d674 saltx5 via trader 1 → ok
+2026-05-03 15:24:38 [peer 6 seller] SELL sell-6-30-075509dd boarx5 via trader 1 → ok
+2026-05-03 15:24:38 [peer 7 seller] SELL sell-7-30-bd937572 fishx5 via trader 1 → ok
+2026-05-03 15:24:38 [peer 4 seller] SELL sell-4-30-5341c03a fishx5 via trader 1 → ok
+2026-05-03 15:24:38 [peer 5 seller] SELL sell-5-31-900faa5d saltx5 via trader 1 → ok
+2026-05-03 15:24:38 [peer 4 seller] SELL sell-4-31-b98e6d20 fishx5 via trader 1 → ok
+2026-05-03 15:24:38 [peer 6 seller] SELL sell-6-31-711a8352 boarx5 via trader 1 → ok
+2026-05-03 15:24:38 [peer 7 seller] SELL sell-7-31-42abc6b4 fishx5 via trader 1 → ok
+2026-05-03 15:24:38 [peer 7 seller] SELL sell-7-32-7ce545b1 fishx5 via trader 1 → ok
+2026-05-03 15:24:38 [peer 5 seller] SELL sell-5-32-298ffa56 saltx5 via trader 1 → ok
+2026-05-03 15:24:38 [peer 6 seller] SELL sell-6-32-00c5ca36 boarx5 via trader 1 → ok
+2026-05-03 15:24:38 [peer 4 seller] SELL sell-4-32-89be6d19 fishx5 via trader 1 → ok
+2026-05-03 15:24:39 [peer 7 seller] SELL sell-7-33-664d1af1 fishx5 via trader 1 → ok
+2026-05-03 15:24:39 [peer 5 seller] SELL sell-5-33-d6933394 saltx5 via trader 1 → ok
+2026-05-03 15:24:39 [peer 6 seller] SELL sell-6-33-d8b2ffdb boarx5 via trader 1 → ok
+2026-05-03 15:24:39 [peer 4 seller] SELL sell-4-33-db20a974 fishx5 via trader 1 → ok
+2026-05-03 15:24:39 [peer 0 buyer] handler error: [Errno 32] Broken pipe
+2026-05-03 15:24:39 [peer 1 buyer] handler error: [Errno 32] Broken pipe
+2026-05-03 15:24:39 [peer 2 buyer] handler error: [Errno 32] Broken pipe
+2026-05-03 15:24:39 [peer 3 buyer] handler error: [Errno 32] Broken pipe
+2026-05-03 15:24:39 [peer 4 seller] handler error: [Errno 32] Broken pipe
+2026-05-03 15:24:39 [peer 5 seller] handler error: [Errno 32] Broken pipe
+2026-05-03 15:24:39 [peer 6 seller] handler error: [Errno 32] Broken pipe
+2026-05-03 15:24:39 [peer 7 seller] handler error: [Errno 32] Broken pipe
+2026-05-03 15:24:39 [trader 1] handler error: [Errno 32] Broken pipe
+2026-05-03 15:24:39 [warehouse] handler error: [Errno 32] Broken pipe
+2026-05-03 15:24:39 [peer 4 seller] SELL sell-4-34-23bab0f0 fishx5 via trader 1 → ok
+2026-05-03 15:24:39 [peer 7 seller] SELL sell-7-34-f212cb43 fishx5 via trader 1 → ok
+2026-05-03 15:24:39 [peer 6 seller] SELL sell-6-34-b5eda601 boarx5 via trader 1 → ok
+2026-05-03 15:24:39 [peer 5 seller] SELL sell-5-34-7087c7c6 saltx5 via trader 1 → ok

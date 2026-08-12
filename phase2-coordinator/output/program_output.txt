@@ -1,0 +1,1567 @@
+2026-04-21 23:29:47.783  [peer 2]  Peer 2 starting — roles={'buyer': False, 'seller': True} neighbours=[0, 1, 3]
+2026-04-21 23:29:47.783  [peer 1]  Peer 1 starting — roles={'buyer': False, 'seller': False} neighbours=[0, 2]
+2026-04-21 23:29:47.784  [peer 2]  Listening on 127.0.0.1:9002
+2026-04-21 23:29:47.784  [peer 1]  Listening on 127.0.0.1:9001
+2026-04-21 23:29:47.784  [peer 4]  Peer 4 starting — roles={'buyer': False, 'seller': True} neighbours=[3, 5]
+2026-04-21 23:29:47.784  [peer 0]  Peer 0 starting — roles={'buyer': False, 'seller': False} neighbours=[1, 2, 5]
+2026-04-21 23:29:47.785  [peer 4]  Listening on 127.0.0.1:9004
+2026-04-21 23:29:47.785  [peer 0]  Listening on 127.0.0.1:9000
+2026-04-21 23:29:47.786  [peer 5]  Peer 5 starting — roles={'buyer': False, 'seller': True} neighbours=[0, 3, 4]
+2026-04-21 23:29:47.786  [peer 5]  Listening on 127.0.0.1:9005
+2026-04-21 23:29:47.786  [peer 3]  Peer 3 starting — roles={'buyer': True, 'seller': True} neighbours=[2, 4, 5]
+2026-04-21 23:29:47.787  [peer 3]  Listening on 127.0.0.1:9003
+2026-04-21 23:29:48.085  [peer 2]  Starting election (startup)
+2026-04-21 23:29:48.088  [peer 1]  Starting election (startup)
+2026-04-21 23:29:48.090  [peer 0]  Starting election (startup)
+2026-04-21 23:29:48.090  [peer 3]  Starting election (startup)
+2026-04-21 23:29:48.090  [peer 4]  Starting election (startup)
+2026-04-21 23:29:48.092  [peer 5]  Starting election (startup)
+2026-04-21 23:29:48.698  [peer 5]  Becoming coordinator (epoch=1)
+2026-04-21 23:29:48.701  [peer 0]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=1)
+2026-04-21 23:29:48.701  [peer 1]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=1)
+2026-04-21 23:29:48.701  [peer 2]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=1)
+2026-04-21 23:29:48.701  [peer 3]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=1)
+2026-04-21 23:29:48.701  [peer 4]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=1)
+2026-04-21 23:29:48.702  [peer 3]  Deposited 2 boar with trader 5
+2026-04-21 23:29:48.707  [peer 5]  Deposit accepted: seller=3 product=boar qty=2
+2026-04-21 23:29:48.708  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=3 status=ok
+2026-04-21 23:29:48.708  [peer 2]  Credited 28.50 for sale buy-3-1776828588705-0-0:1. Balance=28.50
+TIMING peer=3 req=buy-3-1776828588705-0-0 product=fish buy_ms=1.266 filled=3 status=ok epoch=1
+2026-04-21 23:29:48.721  [peer 3]  2026-04-21 23:29:48.721 bought fish x3/3 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=0 product=fish qty=3 client_ms=15.543 status=ok epoch=1
+2026-04-21 23:29:48.723  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=2 status=ok
+2026-04-21 23:29:48.723  [peer 4]  Credited 19.00 for sale buy-3-1776828588721-1-1:1. Balance=19.00
+TIMING peer=3 req=buy-3-1776828588721-1-1 product=fish buy_ms=1.061 filled=2 status=ok epoch=1
+2026-04-21 23:29:48.725  [peer 3]  2026-04-21 23:29:48.725 bought fish x2/2 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=1 product=fish qty=2 client_ms=4.081 status=ok epoch=1
+2026-04-21 23:29:48.726  [peer 1]  Credited 38.00 for sale buy-3-1776828588725-2-2:1. Balance=38.00
+2026-04-21 23:29:48.727  [peer 5]  Processed buy_request buyer=3 product=boar qty=2 filled=2 status=ok
+TIMING peer=3 req=buy-3-1776828588725-2-2 product=boar buy_ms=1.552 filled=2 status=ok epoch=1
+2026-04-21 23:29:48.729  [peer 3]  2026-04-21 23:29:48.729 bought boar x2/2 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=2 product=boar qty=2 client_ms=3.947 status=ok epoch=1
+2026-04-21 23:29:48.731  [peer 5]  Processed buy_request buyer=3 product=fish qty=1 filled=1 status=ok
+2026-04-21 23:29:48.731  [peer 4]  Credited 9.50 for sale buy-3-1776828588729-3-3:1. Balance=28.50
+TIMING peer=3 req=buy-3-1776828588729-3-3 product=fish buy_ms=0.807 filled=1 status=ok epoch=1
+2026-04-21 23:29:48.733  [peer 3]  2026-04-21 23:29:48.733 bought fish x1/1 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=3 product=fish qty=1 client_ms=3.648 status=ok epoch=1
+2026-04-21 23:29:48.734  [peer 4]  Credited 9.50 for sale buy-3-1776828588733-4-4:1. Balance=38.00
+2026-04-21 23:29:48.734  [peer 5]  Processed buy_request buyer=3 product=fish qty=1 filled=1 status=ok
+TIMING peer=3 req=buy-3-1776828588733-4-4 product=fish buy_ms=1.434 filled=1 status=ok epoch=1
+2026-04-21 23:29:48.736  [peer 3]  2026-04-21 23:29:48.736 bought fish x1/1 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=4 product=fish qty=1 client_ms=3.443 status=ok epoch=1
+2026-04-21 23:29:48.738  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=3 status=ok
+2026-04-21 23:29:48.738  [peer 3]  Credited 57.00 for sale buy-3-1776828588736-5-5:1. Balance=57.00
+TIMING peer=3 req=buy-3-1776828588736-5-5 product=boar buy_ms=0.882 filled=3 status=ok epoch=1
+2026-04-21 23:29:48.751  [peer 3]  2026-04-21 23:29:48.751 bought boar x3/3 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=5 product=boar qty=3 client_ms=14.270 status=ok epoch=1
+2026-04-21 23:29:48.753  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=3 status=ok
+TIMING peer=3 req=buy-3-1776828588751-6-6 product=salt buy_ms=1.018 filled=3 status=ok epoch=1
+2026-04-21 23:29:48.753  [peer 2]  Credited 14.25 for sale buy-3-1776828588751-6-6:1. Balance=42.75
+2026-04-21 23:29:48.765  [peer 3]  2026-04-21 23:29:48.765 bought salt x3/3 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=6 product=salt qty=3 client_ms=14.648 status=ok epoch=1
+2026-04-21 23:29:48.766  [peer 1]  Credited 19.00 for sale buy-3-1776828588765-7-7:1. Balance=57.00
+2026-04-21 23:29:48.767  [peer 5]  Processed buy_request buyer=3 product=boar qty=2 filled=2 status=ok
+2026-04-21 23:29:48.767  [peer 1]  Credited 19.00 for sale buy-3-1776828588765-7-7:2. Balance=76.00
+TIMING peer=3 req=buy-3-1776828588765-7-7 product=boar buy_ms=1.520 filled=2 status=ok epoch=1
+2026-04-21 23:29:48.769  [peer 3]  2026-04-21 23:29:48.769 bought boar x2/2 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=7 product=boar qty=2 client_ms=3.711 status=ok epoch=1
+2026-04-21 23:29:48.770  [peer 2]  Credited 9.50 for sale buy-3-1776828588769-8-8:1. Balance=52.25
+2026-04-21 23:29:48.771  [peer 5]  Credited 4.75 for sale buy-3-1776828588769-8-8:2. Balance=4.75
+2026-04-21 23:29:48.771  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=3 status=ok
+TIMING peer=3 req=buy-3-1776828588769-8-8 product=salt buy_ms=1.685 filled=3 status=ok epoch=1
+2026-04-21 23:29:48.773  [peer 3]  2026-04-21 23:29:48.773 bought salt x3/3 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=8 product=salt qty=3 client_ms=3.640 status=ok epoch=1
+2026-04-21 23:29:48.775  [peer 5]  Credited 9.50 for sale buy-3-1776828588773-9-9:1. Balance=14.25
+2026-04-21 23:29:48.775  [peer 5]  Processed buy_request buyer=3 product=salt qty=2 filled=2 status=ok
+TIMING peer=3 req=buy-3-1776828588773-9-9 product=salt buy_ms=0.957 filled=2 status=ok epoch=1
+2026-04-21 23:29:48.787  [peer 3]  2026-04-21 23:29:48.787 bought salt x2/2 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=9 product=salt qty=2 client_ms=14.421 status=ok epoch=1
+2026-04-21 23:29:48.788  [peer 3]  Credited 38.00 for sale buy-3-1776828588787-10-10:1. Balance=95.00
+2026-04-21 23:29:48.789  [peer 4]  Credited 19.00 for sale buy-3-1776828588787-10-10:2. Balance=57.00
+2026-04-21 23:29:48.789  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=3 status=ok
+TIMING peer=3 req=buy-3-1776828588787-10-10 product=boar buy_ms=1.493 filled=3 status=ok epoch=1
+2026-04-21 23:29:48.791  [peer 3]  2026-04-21 23:29:48.791 bought boar x3/3 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=10 product=boar qty=3 client_ms=3.413 status=ok epoch=1
+2026-04-21 23:29:48.793  [peer 2]  Credited 19.00 for sale buy-3-1776828588791-11-11:1. Balance=71.25
+2026-04-21 23:29:48.793  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=3 status=ok
+2026-04-21 23:29:48.793  [peer 3]  Credited 38.00 for sale buy-3-1776828588791-11-11:2. Balance=133.00
+TIMING peer=3 req=buy-3-1776828588791-11-11 product=boar buy_ms=0.919 filled=3 status=ok epoch=1
+2026-04-21 23:29:48.805  [peer 3]  2026-04-21 23:29:48.805 bought boar x3/3 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=11 product=boar qty=3 client_ms=14.369 status=ok epoch=1
+2026-04-21 23:29:48.807  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=1 status=ok
+2026-04-21 23:29:48.807  [peer 3]  Credited 19.00 for sale buy-3-1776828588805-12-12:1. Balance=152.00
+TIMING peer=3 req=buy-3-1776828588805-12-12 product=boar buy_ms=1.521 filled=1 status=ok epoch=1
+2026-04-21 23:29:48.809  [peer 3]  2026-04-21 23:29:48.809 bought boar x1/1 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=12 product=boar qty=1 client_ms=3.654 status=ok epoch=1
+2026-04-21 23:29:48.811  [peer 5]  Processed buy_request buyer=3 product=fish qty=1 filled=1 status=ok
+2026-04-21 23:29:48.811  [peer 4]  Credited 9.50 for sale buy-3-1776828588809-13-13:1. Balance=66.50
+TIMING peer=3 req=buy-3-1776828588809-13-13 product=fish buy_ms=1.363 filled=1 status=ok epoch=1
+2026-04-21 23:29:48.813  [peer 3]  2026-04-21 23:29:48.813 bought fish x1/1 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=13 product=fish qty=1 client_ms=3.397 status=ok epoch=1
+2026-04-21 23:29:48.814  [peer 3]  Credited 19.00 for sale buy-3-1776828588813-14-14:1. Balance=171.00
+2026-04-21 23:29:48.814  [peer 5]  Processed buy_request buyer=3 product=boar qty=2 filled=2 status=ok
+TIMING peer=3 req=buy-3-1776828588813-14-14 product=boar buy_ms=0.877 filled=2 status=ok epoch=1
+2026-04-21 23:29:48.814  [peer 2]  Credited 19.00 for sale buy-3-1776828588813-14-14:2. Balance=90.25
+2026-04-21 23:29:48.816  [peer 3]  2026-04-21 23:29:48.816 bought boar x2/2 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=14 product=boar qty=2 client_ms=3.226 status=ok epoch=1
+2026-04-21 23:29:48.817  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=1 status=ok
+2026-04-21 23:29:48.817  [peer 2]  Credited 19.00 for sale buy-3-1776828588816-15-15:1. Balance=109.25
+TIMING peer=3 req=buy-3-1776828588816-15-15 product=boar buy_ms=0.756 filled=1 status=ok epoch=1
+2026-04-21 23:29:48.819  [peer 3]  2026-04-21 23:29:48.819 bought boar x1/1 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=15 product=boar qty=1 client_ms=3.045 status=ok epoch=1
+2026-04-21 23:29:48.821  [peer 5]  Credited 19.00 for sale buy-3-1776828588819-16-16:1. Balance=33.25
+2026-04-21 23:29:48.821  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=2 status=ok
+TIMING peer=3 req=buy-3-1776828588819-16-16 product=fish buy_ms=1.347 filled=2 status=ok epoch=1
+2026-04-21 23:29:48.834  [peer 3]  2026-04-21 23:29:48.834 bought fish x2/2 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=16 product=fish qty=2 client_ms=14.445 status=ok epoch=1
+2026-04-21 23:29:48.835  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=3 status=ok
+2026-04-21 23:29:48.835  [peer 2]  Credited 38.00 for sale buy-3-1776828588834-17-17:1. Balance=147.25
+TIMING peer=3 req=buy-3-1776828588834-17-17 product=boar buy_ms=0.939 filled=3 status=ok epoch=1
+2026-04-21 23:29:48.835  [peer 2]  Credited 19.00 for sale buy-3-1776828588834-17-17:2. Balance=166.25
+2026-04-21 23:29:48.848  [peer 3]  2026-04-21 23:29:48.848 bought boar x3/3 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=17 product=boar qty=3 client_ms=14.210 status=ok epoch=1
+2026-04-21 23:29:48.849  [peer 5]  Credited 4.75 for sale buy-3-1776828588848-18-18:1. Balance=38.00
+2026-04-21 23:29:48.849  [peer 5]  Processed buy_request buyer=3 product=salt qty=1 filled=1 status=ok
+TIMING peer=3 req=buy-3-1776828588848-18-18 product=salt buy_ms=0.823 filled=1 status=ok epoch=1
+2026-04-21 23:29:48.852  [peer 3]  2026-04-21 23:29:48.852 bought salt x1/1 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=18 product=salt qty=1 client_ms=3.574 status=ok epoch=1
+2026-04-21 23:29:48.853  [peer 5]  Processed buy_request buyer=3 product=salt qty=2 filled=2 status=ok
+2026-04-21 23:29:48.853  [peer 4]  Credited 9.50 for sale buy-3-1776828588852-19-19:1. Balance=76.00
+TIMING peer=3 req=buy-3-1776828588852-19-19 product=salt buy_ms=0.699 filled=2 status=ok epoch=1
+2026-04-21 23:29:48.855  [peer 3]  2026-04-21 23:29:48.855 bought salt x2/2 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=19 product=salt qty=2 client_ms=3.346 status=ok epoch=1
+2026-04-21 23:29:48.857  [peer 5]  Processed buy_request buyer=3 product=boar qty=2 filled=2 status=ok
+2026-04-21 23:29:48.857  [peer 2]  Credited 38.00 for sale buy-3-1776828588855-20-20:1. Balance=204.25
+TIMING peer=3 req=buy-3-1776828588855-20-20 product=boar buy_ms=1.301 filled=2 status=ok epoch=1
+2026-04-21 23:29:48.858  [peer 3]  2026-04-21 23:29:48.858 bought boar x2/2 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=20 product=boar qty=2 client_ms=3.186 status=ok epoch=1
+2026-04-21 23:29:48.860  [peer 5]  Processed buy_request buyer=3 product=salt qty=1 filled=1 status=ok
+2026-04-21 23:29:48.860  [peer 5]  Credited 4.75 for sale buy-3-1776828588858-21-21:1. Balance=42.75
+TIMING peer=3 req=buy-3-1776828588858-21-21 product=salt buy_ms=1.317 filled=1 status=ok epoch=1
+2026-04-21 23:29:48.862  [peer 3]  2026-04-21 23:29:48.862 bought salt x1/1 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=21 product=salt qty=1 client_ms=3.230 status=ok epoch=1
+2026-04-21 23:29:48.863  [peer 5]  Credited 9.50 for sale buy-3-1776828588862-22-22:1. Balance=52.25
+2026-04-21 23:29:48.863  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=3 status=ok
+2026-04-21 23:29:48.863  [peer 1]  Credited 19.00 for sale buy-3-1776828588862-22-22:2. Balance=95.00
+TIMING peer=3 req=buy-3-1776828588862-22-22 product=fish buy_ms=1.509 filled=3 status=ok epoch=1
+2026-04-21 23:29:48.876  [peer 3]  2026-04-21 23:29:48.876 bought fish x3/3 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=22 product=fish qty=3 client_ms=14.359 status=ok epoch=1
+2026-04-21 23:29:48.878  [peer 5]  Processed buy_request buyer=3 product=salt qty=1 filled=1 status=ok
+2026-04-21 23:29:48.878  [peer 5]  Credited 4.75 for sale buy-3-1776828588876-23-23:1. Balance=57.00
+TIMING peer=3 req=buy-3-1776828588876-23-23 product=salt buy_ms=1.441 filled=1 status=ok epoch=1
+2026-04-21 23:29:48.880  [peer 3]  2026-04-21 23:29:48.880 bought salt x1/1 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=23 product=salt qty=1 client_ms=3.335 status=ok epoch=1
+2026-04-21 23:29:48.881  [peer 2]  Credited 38.00 for sale buy-3-1776828588880-24-24:1. Balance=242.25
+2026-04-21 23:29:48.881  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=3 status=ok
+2026-04-21 23:29:48.881  [peer 3]  Credited 19.00 for sale buy-3-1776828588880-24-24:2. Balance=190.00
+TIMING peer=3 req=buy-3-1776828588880-24-24 product=boar buy_ms=1.480 filled=3 status=ok epoch=1
+2026-04-21 23:29:48.894  [peer 3]  2026-04-21 23:29:48.894 bought boar x3/3 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=24 product=boar qty=3 client_ms=14.301 status=ok epoch=1
+2026-04-21 23:29:48.896  [peer 5]  Processed buy_request buyer=3 product=fish qty=1 filled=1 status=ok
+2026-04-21 23:29:48.896  [peer 1]  Credited 9.50 for sale buy-3-1776828588894-25-25:1. Balance=104.50
+TIMING peer=3 req=buy-3-1776828588894-25-25 product=fish buy_ms=1.357 filled=1 status=ok epoch=1
+2026-04-21 23:29:48.898  [peer 3]  2026-04-21 23:29:48.898 bought fish x1/1 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=25 product=fish qty=1 client_ms=3.524 status=ok epoch=1
+2026-04-21 23:29:48.899  [peer 5]  Processed buy_request buyer=3 product=salt qty=1 filled=1 status=ok
+2026-04-21 23:29:48.899  [peer 5]  Credited 4.75 for sale buy-3-1776828588898-26-26:1. Balance=61.75
+TIMING peer=3 req=buy-3-1776828588898-26-26 product=salt buy_ms=0.830 filled=1 status=ok epoch=1
+2026-04-21 23:29:48.900  [peer 4]  Deposited 3 salt with trader 5
+2026-04-21 23:29:48.902  [peer 5]  Deposit accepted: seller=4 product=salt qty=3
+2026-04-21 23:29:48.902  [peer 2]  Deposited 2 boar with trader 5
+2026-04-21 23:29:48.904  [peer 5]  Deposit accepted: seller=2 product=boar qty=2
+2026-04-21 23:29:48.912  [peer 3]  2026-04-21 23:29:48.912 bought salt x1/1 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=26 product=salt qty=1 client_ms=14.122 status=ok epoch=1
+2026-04-21 23:29:48.913  [peer 1]  Credited 9.50 for sale buy-3-1776828588912-27-27:1. Balance=114.00
+2026-04-21 23:29:48.913  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=3 status=ok
+2026-04-21 23:29:48.913  [peer 5]  Credited 19.00 for sale buy-3-1776828588912-27-27:2. Balance=80.75
+TIMING peer=3 req=buy-3-1776828588912-27-27 product=fish buy_ms=1.440 filled=3 status=ok epoch=1
+2026-04-21 23:29:48.915  [peer 3]  2026-04-21 23:29:48.915 bought fish x3/3 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=27 product=fish qty=3 client_ms=3.224 status=ok epoch=1
+2026-04-21 23:29:48.916  [peer 3]  Credited 19.00 for sale buy-3-1776828588915-28-28:1. Balance=209.00
+2026-04-21 23:29:48.917  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=3 status=ok
+TIMING peer=3 req=buy-3-1776828588915-28-28 product=boar buy_ms=1.316 filled=3 status=ok epoch=1
+2026-04-21 23:29:48.917  [peer 2]  Credited 38.00 for sale buy-3-1776828588915-28-28:2. Balance=280.25
+2026-04-21 23:29:48.927  [peer 3]  2026-04-21 23:29:48.927 bought boar x3/3 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=28 product=boar qty=3 client_ms=12.045 status=ok epoch=1
+2026-04-21 23:29:48.928  [peer 5]  Processed buy_request buyer=3 product=boar qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828588928-29-29 product=boar buy_ms=0.068 filled=0 status=fail epoch=1
+2026-04-21 23:29:48.932  [peer 3]  2026-04-21 23:29:48.931 bought boar x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=29 product=boar qty=2 client_ms=3.799 status=fail epoch=1
+2026-04-21 23:29:48.932  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828588932-30-30 product=boar buy_ms=0.077 filled=0 status=fail epoch=1
+2026-04-21 23:29:48.935  [peer 3]  2026-04-21 23:29:48.935 bought boar x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=30 product=boar qty=1 client_ms=2.990 status=fail epoch=1
+2026-04-21 23:29:48.936  [peer 5]  Processed buy_request buyer=3 product=fish qty=1 filled=1 status=ok
+2026-04-21 23:29:48.936  [peer 5]  Credited 9.50 for sale buy-3-1776828588935-31-31:1. Balance=90.25
+TIMING peer=3 req=buy-3-1776828588935-31-31 product=fish buy_ms=0.959 filled=1 status=ok epoch=1
+2026-04-21 23:29:48.938  [peer 3]  2026-04-21 23:29:48.938 bought fish x1/1 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=31 product=fish qty=1 client_ms=3.205 status=ok epoch=1
+2026-04-21 23:29:48.938  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828588938-32-32 product=boar buy_ms=0.073 filled=0 status=fail epoch=1
+2026-04-21 23:29:48.941  [peer 3]  2026-04-21 23:29:48.941 bought boar x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=32 product=boar qty=1 client_ms=2.954 status=fail epoch=1
+2026-04-21 23:29:48.941  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828588941-33-33 product=boar buy_ms=0.064 filled=0 status=fail epoch=1
+2026-04-21 23:29:48.944  [peer 3]  2026-04-21 23:29:48.944 bought boar x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=33 product=boar qty=1 client_ms=3.048 status=fail epoch=1
+2026-04-21 23:29:48.945  [peer 2]  Credited 4.75 for sale buy-3-1776828588944-34-34:1. Balance=285.00
+2026-04-21 23:29:48.946  [peer 5]  Processed buy_request buyer=3 product=salt qty=1 filled=1 status=ok
+TIMING peer=3 req=buy-3-1776828588944-34-34 product=salt buy_ms=1.248 filled=1 status=ok epoch=1
+2026-04-21 23:29:48.948  [peer 3]  2026-04-21 23:29:48.948 bought salt x1/1 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=34 product=salt qty=1 client_ms=3.802 status=ok epoch=1
+2026-04-21 23:29:48.948  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828588948-35-35 product=boar buy_ms=0.055 filled=0 status=fail epoch=1
+2026-04-21 23:29:48.951  [peer 3]  2026-04-21 23:29:48.951 bought boar x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=35 product=boar qty=3 client_ms=2.927 status=fail epoch=1
+2026-04-21 23:29:48.953  [peer 5]  Credited 19.00 for sale buy-3-1776828588951-36-36:1. Balance=109.25
+2026-04-21 23:29:48.953  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=3 status=ok
+2026-04-21 23:29:48.953  [peer 1]  Credited 9.50 for sale buy-3-1776828588951-36-36:2. Balance=123.50
+TIMING peer=3 req=buy-3-1776828588951-36-36 product=fish buy_ms=1.621 filled=3 status=ok epoch=1
+2026-04-21 23:29:48.965  [peer 3]  2026-04-21 23:29:48.965 bought fish x3/3 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=36 product=fish qty=3 client_ms=14.439 status=ok epoch=1
+2026-04-21 23:29:48.967  [peer 5]  Processed buy_request buyer=3 product=salt qty=1 filled=1 status=ok
+TIMING peer=3 req=buy-3-1776828588966-37-37 product=salt buy_ms=0.765 filled=1 status=ok epoch=1
+2026-04-21 23:29:48.967  [peer 2]  Credited 4.75 for sale buy-3-1776828588966-37-37:1. Balance=289.75
+2026-04-21 23:29:48.980  [peer 3]  2026-04-21 23:29:48.980 bought salt x1/1 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=37 product=salt qty=1 client_ms=14.248 status=ok epoch=1
+2026-04-21 23:29:48.982  [peer 3]  Credited 9.50 for sale buy-3-1776828588980-38-38:1. Balance=218.50
+2026-04-21 23:29:48.982  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=3 status=ok
+TIMING peer=3 req=buy-3-1776828588980-38-38 product=fish buy_ms=0.879 filled=3 status=ok epoch=1
+2026-04-21 23:29:48.982  [peer 4]  Credited 19.00 for sale buy-3-1776828588980-38-38:2. Balance=95.00
+2026-04-21 23:29:48.994  [peer 3]  2026-04-21 23:29:48.994 bought fish x3/3 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=38 product=fish qty=3 client_ms=14.182 status=ok epoch=1
+2026-04-21 23:29:48.996  [peer 4]  Credited 19.00 for sale buy-3-1776828588994-39-39:1. Balance=114.00
+2026-04-21 23:29:48.996  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=3 status=ok
+2026-04-21 23:29:48.996  [peer 5]  Credited 9.50 for sale buy-3-1776828588994-39-39:2. Balance=118.75
+TIMING peer=3 req=buy-3-1776828588994-39-39 product=fish buy_ms=0.951 filled=3 status=ok epoch=1
+2026-04-21 23:29:49.009  [peer 3]  2026-04-21 23:29:49.009 bought fish x3/3 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=39 product=fish qty=3 client_ms=14.329 status=ok epoch=1
+2026-04-21 23:29:49.010  [peer 5]  Processed buy_request buyer=3 product=boar qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589009-40-40 product=boar buy_ms=0.673 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.012  [peer 3]  2026-04-21 23:29:49.012 bought boar x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=40 product=boar qty=2 client_ms=3.409 status=fail epoch=1
+2026-04-21 23:29:49.014  [peer 5]  Credited 19.00 for sale buy-3-1776828589012-41-41:1. Balance=137.75
+2026-04-21 23:29:49.014  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=2 status=partial
+TIMING peer=3 req=buy-3-1776828589012-41-41 product=fish buy_ms=0.836 filled=2 status=partial epoch=1
+2026-04-21 23:29:49.015  [peer 3]  2026-04-21 23:29:49.015 bought fish x2/3 via trader 5 status=partial
+CLIENT_TIMING peer=3 i=41 product=fish qty=3 client_ms=3.203 status=partial epoch=1
+2026-04-21 23:29:49.017  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=3 status=ok
+TIMING peer=3 req=buy-3-1776828589015-42-42 product=salt buy_ms=0.775 filled=3 status=ok epoch=1
+2026-04-21 23:29:49.017  [peer 2]  Credited 14.25 for sale buy-3-1776828589015-42-42:1. Balance=304.00
+2026-04-21 23:29:49.030  [peer 3]  2026-04-21 23:29:49.030 bought salt x3/3 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=42 product=salt qty=3 client_ms=14.173 status=ok epoch=1
+2026-04-21 23:29:49.031  [peer 5]  Processed buy_request buyer=3 product=salt qty=2 filled=2 status=ok
+TIMING peer=3 req=buy-3-1776828589030-43-43 product=salt buy_ms=0.819 filled=2 status=ok epoch=1
+2026-04-21 23:29:49.031  [peer 2]  Credited 9.50 for sale buy-3-1776828589030-43-43:1. Balance=313.50
+2026-04-21 23:29:49.044  [peer 3]  2026-04-21 23:29:49.044 bought salt x2/2 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=43 product=salt qty=2 client_ms=14.057 status=ok epoch=1
+2026-04-21 23:29:49.045  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589044-44-44 product=boar buy_ms=0.679 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.047  [peer 3]  2026-04-21 23:29:49.047 bought boar x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=44 product=boar qty=3 client_ms=3.148 status=fail epoch=1
+2026-04-21 23:29:49.048  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589047-45-45 product=fish buy_ms=0.632 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.050  [peer 3]  2026-04-21 23:29:49.050 bought fish x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=45 product=fish qty=2 client_ms=3.069 status=fail epoch=1
+2026-04-21 23:29:49.050  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589050-46-46 product=fish buy_ms=0.064 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.053  [peer 3]  2026-04-21 23:29:49.053 bought fish x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=46 product=fish qty=3 client_ms=3.205 status=fail epoch=1
+2026-04-21 23:29:49.055  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589053-47-47 product=boar buy_ms=0.738 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.056  [peer 3]  2026-04-21 23:29:49.056 bought boar x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=47 product=boar qty=3 client_ms=3.059 status=fail epoch=1
+2026-04-21 23:29:49.058  [peer 5]  Processed buy_request buyer=3 product=salt qty=2 filled=2 status=ok
+2026-04-21 23:29:49.058  [peer 3]  Credited 9.50 for sale buy-3-1776828589057-48-48:1. Balance=228.00
+TIMING peer=3 req=buy-3-1776828589057-48-48 product=salt buy_ms=1.250 filled=2 status=ok epoch=1
+2026-04-21 23:29:49.060  [peer 3]  2026-04-21 23:29:49.060 bought salt x2/2 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=48 product=salt qty=2 client_ms=2.989 status=ok epoch=1
+2026-04-21 23:29:49.061  [peer 3]  Credited 4.75 for sale buy-3-1776828589060-49-49:1. Balance=232.75
+2026-04-21 23:29:49.061  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=3 status=ok
+2026-04-21 23:29:49.061  [peer 5]  Credited 9.50 for sale buy-3-1776828589060-49-49:2. Balance=147.25
+TIMING peer=3 req=buy-3-1776828589060-49-49 product=salt buy_ms=1.382 filled=3 status=ok epoch=1
+2026-04-21 23:29:49.072  [peer 3]  2026-04-21 23:29:49.072 bought salt x3/3 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=49 product=salt qty=3 client_ms=12.714 status=ok epoch=1
+2026-04-21 23:29:49.074  [peer 5]  Processed buy_request buyer=3 product=fish qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589072-50-50 product=fish buy_ms=0.639 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.075  [peer 3]  2026-04-21 23:29:49.075 bought fish x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=50 product=fish qty=1 client_ms=3.019 status=fail epoch=1
+2026-04-21 23:29:49.077  [peer 5]  Credited 4.75 for sale buy-3-1776828589075-51-51:1. Balance=152.00
+2026-04-21 23:29:49.077  [peer 5]  Processed buy_request buyer=3 product=salt qty=2 filled=2 status=ok
+2026-04-21 23:29:49.077  [peer 1]  Credited 4.75 for sale buy-3-1776828589075-51-51:2. Balance=128.25
+TIMING peer=3 req=buy-3-1776828589075-51-51 product=salt buy_ms=1.476 filled=2 status=ok epoch=1
+2026-04-21 23:29:49.090  [peer 3]  2026-04-21 23:29:49.090 bought salt x2/2 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=51 product=salt qty=2 client_ms=14.181 status=ok epoch=1
+2026-04-21 23:29:49.091  [peer 5]  Processed buy_request buyer=3 product=fish qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589090-52-52 product=fish buy_ms=0.653 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.093  [peer 3]  2026-04-21 23:29:49.093 bought fish x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=52 product=fish qty=1 client_ms=3.024 status=fail epoch=1
+2026-04-21 23:29:49.094  [peer 5]  Processed buy_request buyer=3 product=fish qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589093-53-53 product=fish buy_ms=0.745 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.096  [peer 3]  2026-04-21 23:29:49.096 bought fish x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=53 product=fish qty=1 client_ms=3.079 status=fail epoch=1
+2026-04-21 23:29:49.097  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589096-54-54 product=fish buy_ms=0.662 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.099  [peer 3]  2026-04-21 23:29:49.099 bought fish x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=54 product=fish qty=2 client_ms=2.958 status=fail epoch=1
+2026-04-21 23:29:49.099  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589099-55-55 product=boar buy_ms=0.053 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.102  [peer 3]  2026-04-21 23:29:49.102 bought boar x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=55 product=boar qty=1 client_ms=2.863 status=fail epoch=1
+2026-04-21 23:29:49.103  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589102-56-56 product=boar buy_ms=0.621 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.105  [peer 3]  2026-04-21 23:29:49.105 bought boar x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=56 product=boar qty=1 client_ms=2.920 status=fail epoch=1
+2026-04-21 23:29:49.105  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589105-57-57 product=fish buy_ms=0.057 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.108  [peer 3]  2026-04-21 23:29:49.108 bought fish x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=57 product=fish qty=3 client_ms=2.960 status=fail epoch=1
+2026-04-21 23:29:49.108  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589108-58-58 product=fish buy_ms=0.071 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.111  [peer 3]  2026-04-21 23:29:49.111 bought fish x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=58 product=fish qty=3 client_ms=2.960 status=fail epoch=1
+2026-04-21 23:29:49.111  [peer 5]  Processed buy_request buyer=3 product=fish qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589111-59-59 product=fish buy_ms=0.050 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.114  [peer 3]  2026-04-21 23:29:49.114 bought fish x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=59 product=fish qty=1 client_ms=2.943 status=fail epoch=1
+2026-04-21 23:29:49.114  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589114-60-60 product=boar buy_ms=0.058 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.117  [peer 3]  2026-04-21 23:29:49.117 bought boar x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=60 product=boar qty=1 client_ms=2.902 status=fail epoch=1
+2026-04-21 23:29:49.117  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589117-61-61 product=fish buy_ms=0.062 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.120  [peer 3]  2026-04-21 23:29:49.120 bought fish x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=61 product=fish qty=3 client_ms=2.870 status=fail epoch=1
+2026-04-21 23:29:49.120  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589120-62-62 product=boar buy_ms=0.062 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.123  [peer 3]  2026-04-21 23:29:49.123 bought boar x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=62 product=boar qty=3 client_ms=2.926 status=fail epoch=1
+2026-04-21 23:29:49.123  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589123-63-63 product=fish buy_ms=0.081 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.126  [peer 3]  2026-04-21 23:29:49.126 bought fish x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=63 product=fish qty=2 client_ms=2.961 status=fail epoch=1
+2026-04-21 23:29:49.127  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=3 status=ok
+2026-04-21 23:29:49.127  [peer 1]  Credited 14.25 for sale buy-3-1776828589126-64-64:1. Balance=142.50
+TIMING peer=3 req=buy-3-1776828589126-64-64 product=salt buy_ms=0.620 filled=3 status=ok epoch=1
+2026-04-21 23:29:49.129  [peer 3]  2026-04-21 23:29:49.129 bought salt x3/3 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=64 product=salt qty=3 client_ms=3.373 status=ok epoch=1
+2026-04-21 23:29:49.129  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589129-65-65 product=fish buy_ms=0.069 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.132  [peer 3]  2026-04-21 23:29:49.132 bought fish x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=65 product=fish qty=2 client_ms=2.919 status=fail epoch=1
+2026-04-21 23:29:49.132  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589132-66-66 product=boar buy_ms=0.067 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.135  [peer 3]  2026-04-21 23:29:49.135 bought boar x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=66 product=boar qty=3 client_ms=2.874 status=fail epoch=1
+2026-04-21 23:29:49.136  [peer 5]  Processed buy_request buyer=3 product=salt qty=2 filled=2 status=ok
+2026-04-21 23:29:49.136  [peer 1]  Credited 9.50 for sale buy-3-1776828589135-67-67:1. Balance=152.00
+TIMING peer=3 req=buy-3-1776828589135-67-67 product=salt buy_ms=0.662 filled=2 status=ok epoch=1
+2026-04-21 23:29:49.138  [peer 3]  2026-04-21 23:29:49.138 bought salt x2/2 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=67 product=salt qty=2 client_ms=3.021 status=ok epoch=1
+2026-04-21 23:29:49.140  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=3 status=ok
+2026-04-21 23:29:49.140  [peer 5]  Credited 14.25 for sale buy-3-1776828589138-68-68:1. Balance=166.25
+TIMING peer=3 req=buy-3-1776828589138-68-68 product=salt buy_ms=1.230 filled=3 status=ok epoch=1
+2026-04-21 23:29:49.141  [peer 3]  2026-04-21 23:29:49.141 bought salt x3/3 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=68 product=salt qty=3 client_ms=3.019 status=ok epoch=1
+2026-04-21 23:29:49.142  [peer 5]  Processed buy_request buyer=3 product=fish qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589141-69-69 product=fish buy_ms=0.056 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.144  [peer 3]  2026-04-21 23:29:49.144 bought fish x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=69 product=fish qty=1 client_ms=2.882 status=fail epoch=1
+2026-04-21 23:29:49.146  [peer 5]  Credited 4.75 for sale buy-3-1776828589144-70-70:1. Balance=171.00
+2026-04-21 23:29:49.146  [peer 5]  Processed buy_request buyer=3 product=salt qty=1 filled=1 status=ok
+TIMING peer=3 req=buy-3-1776828589144-70-70 product=salt buy_ms=1.322 filled=1 status=ok epoch=1
+2026-04-21 23:29:49.147  [peer 3]  2026-04-21 23:29:49.147 bought salt x1/1 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=70 product=salt qty=1 client_ms=2.934 status=ok epoch=1
+2026-04-21 23:29:49.148  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589147-71-71 product=boar buy_ms=0.049 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.150  [peer 3]  2026-04-21 23:29:49.150 bought boar x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=71 product=boar qty=3 client_ms=3.190 status=fail epoch=1
+2026-04-21 23:29:49.151  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589151-72-72 product=fish buy_ms=0.057 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.154  [peer 3]  2026-04-21 23:29:49.154 bought fish x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=72 product=fish qty=3 client_ms=3.100 status=fail epoch=1
+2026-04-21 23:29:49.154  [peer 5]  Processed buy_request buyer=3 product=boar qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589154-73-73 product=boar buy_ms=0.051 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.157  [peer 3]  2026-04-21 23:29:49.157 bought boar x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=73 product=boar qty=2 client_ms=2.882 status=fail epoch=1
+2026-04-21 23:29:49.157  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589157-74-74 product=fish buy_ms=0.067 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.160  [peer 3]  2026-04-21 23:29:49.160 bought fish x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=74 product=fish qty=3 client_ms=2.890 status=fail epoch=1
+2026-04-21 23:29:49.160  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589160-75-75 product=boar buy_ms=0.055 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.162  [peer 3]  2026-04-21 23:29:49.162 bought boar x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=75 product=boar qty=1 client_ms=2.881 status=fail epoch=1
+2026-04-21 23:29:49.164  [peer 2]  Credited 9.50 for sale buy-3-1776828589163-76-76:1. Balance=323.00
+2026-04-21 23:29:49.164  [peer 5]  Processed buy_request buyer=3 product=salt qty=2 filled=2 status=ok
+TIMING peer=3 req=buy-3-1776828589163-76-76 product=salt buy_ms=1.256 filled=2 status=ok epoch=1
+2026-04-21 23:29:49.165  [peer 3]  2026-04-21 23:29:49.165 bought salt x2/2 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=76 product=salt qty=2 client_ms=2.879 status=ok epoch=1
+2026-04-21 23:29:49.167  [peer 2]  Credited 4.75 for sale buy-3-1776828589165-77-77:1. Balance=327.75
+2026-04-21 23:29:49.167  [peer 5]  Processed buy_request buyer=3 product=salt qty=1 filled=1 status=ok
+TIMING peer=3 req=buy-3-1776828589165-77-77 product=salt buy_ms=1.254 filled=1 status=ok epoch=1
+2026-04-21 23:29:49.168  [peer 3]  2026-04-21 23:29:49.168 bought salt x1/1 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=77 product=salt qty=1 client_ms=2.892 status=ok epoch=1
+2026-04-21 23:29:49.170  [peer 5]  Processed buy_request buyer=3 product=salt qty=1 filled=1 status=ok
+2026-04-21 23:29:49.170  [peer 2]  Credited 4.75 for sale buy-3-1776828589168-78-78:1. Balance=332.50
+TIMING peer=3 req=buy-3-1776828589168-78-78 product=salt buy_ms=1.168 filled=1 status=ok epoch=1
+2026-04-21 23:29:49.171  [peer 3]  2026-04-21 23:29:49.171 bought salt x1/1 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=78 product=salt qty=1 client_ms=2.923 status=ok epoch=1
+2026-04-21 23:29:49.172  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589171-79-79 product=fish buy_ms=0.046 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.174  [peer 3]  2026-04-21 23:29:49.174 bought fish x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=79 product=fish qty=2 client_ms=2.934 status=fail epoch=1
+2026-04-21 23:29:49.176  [peer 5]  Processed buy_request buyer=3 product=salt qty=2 filled=2 status=ok
+2026-04-21 23:29:49.176  [peer 4]  Credited 9.50 for sale buy-3-1776828589174-80-80:1. Balance=123.50
+TIMING peer=3 req=buy-3-1776828589174-80-80 product=salt buy_ms=1.188 filled=2 status=ok epoch=1
+2026-04-21 23:29:49.177  [peer 3]  2026-04-21 23:29:49.177 bought salt x2/2 via trader 5 status=ok
+CLIENT_TIMING peer=3 i=80 product=salt qty=2 client_ms=2.978 status=ok epoch=1
+2026-04-21 23:29:49.179  [peer 4]  Credited 4.75 for sale buy-3-1776828589177-81-81:1. Balance=128.25
+2026-04-21 23:29:49.179  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=1 status=partial
+TIMING peer=3 req=buy-3-1776828589177-81-81 product=salt buy_ms=1.287 filled=1 status=partial epoch=1
+2026-04-21 23:29:49.180  [peer 3]  2026-04-21 23:29:49.180 bought salt x1/3 via trader 5 status=partial
+CLIENT_TIMING peer=3 i=81 product=salt qty=3 client_ms=2.918 status=partial epoch=1
+2026-04-21 23:29:49.181  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589180-82-82 product=fish buy_ms=0.056 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.183  [peer 3]  2026-04-21 23:29:49.183 bought fish x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=82 product=fish qty=3 client_ms=2.877 status=fail epoch=1
+2026-04-21 23:29:49.184  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589183-83-83 product=salt buy_ms=0.060 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.186  [peer 3]  2026-04-21 23:29:49.186 bought salt x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=83 product=salt qty=3 client_ms=2.859 status=fail epoch=1
+2026-04-21 23:29:49.186  [peer 5]  Processed buy_request buyer=3 product=boar qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589186-84-84 product=boar buy_ms=0.049 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.189  [peer 3]  2026-04-21 23:29:49.189 bought boar x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=84 product=boar qty=2 client_ms=2.847 status=fail epoch=1
+2026-04-21 23:29:49.189  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589189-85-85 product=boar buy_ms=0.050 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.192  [peer 3]  2026-04-21 23:29:49.192 bought boar x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=85 product=boar qty=3 client_ms=2.812 status=fail epoch=1
+2026-04-21 23:29:49.192  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589192-86-86 product=salt buy_ms=0.051 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.195  [peer 3]  2026-04-21 23:29:49.195 bought salt x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=86 product=salt qty=3 client_ms=2.917 status=fail epoch=1
+2026-04-21 23:29:49.195  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589195-87-87 product=fish buy_ms=0.048 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.198  [peer 3]  2026-04-21 23:29:49.198 bought fish x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=87 product=fish qty=2 client_ms=2.872 status=fail epoch=1
+2026-04-21 23:29:49.198  [peer 5]  Processed buy_request buyer=3 product=salt qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589198-88-88 product=salt buy_ms=0.059 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.201  [peer 3]  2026-04-21 23:29:49.201 bought salt x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=88 product=salt qty=1 client_ms=2.848 status=fail epoch=1
+2026-04-21 23:29:49.202  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589201-89-89 product=boar buy_ms=0.052 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.204  [peer 3]  2026-04-21 23:29:49.204 bought boar x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=89 product=boar qty=3 client_ms=2.911 status=fail epoch=1
+2026-04-21 23:29:49.204  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589204-90-90 product=fish buy_ms=0.049 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.207  [peer 3]  2026-04-21 23:29:49.207 bought fish x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=90 product=fish qty=2 client_ms=2.879 status=fail epoch=1
+2026-04-21 23:29:49.207  [peer 5]  Processed buy_request buyer=3 product=boar qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589207-91-91 product=boar buy_ms=0.060 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.210  [peer 3]  2026-04-21 23:29:49.210 bought boar x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=91 product=boar qty=2 client_ms=2.873 status=fail epoch=1
+2026-04-21 23:29:49.210  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589210-92-92 product=boar buy_ms=0.056 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.213  [peer 3]  2026-04-21 23:29:49.213 bought boar x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=92 product=boar qty=1 client_ms=2.968 status=fail epoch=1
+2026-04-21 23:29:49.213  [peer 5]  Processed buy_request buyer=3 product=fish qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589213-93-93 product=fish buy_ms=0.059 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.216  [peer 3]  2026-04-21 23:29:49.216 bought fish x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=93 product=fish qty=1 client_ms=2.922 status=fail epoch=1
+2026-04-21 23:29:49.217  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589216-94-94 product=fish buy_ms=0.555 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.218  [peer 3]  2026-04-21 23:29:49.218 bought fish x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=94 product=fish qty=3 client_ms=2.790 status=fail epoch=1
+2026-04-21 23:29:49.219  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589218-95-95 product=fish buy_ms=0.059 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.221  [peer 3]  2026-04-21 23:29:49.221 bought fish x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=95 product=fish qty=2 client_ms=2.935 status=fail epoch=1
+2026-04-21 23:29:49.222  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589221-96-96 product=fish buy_ms=0.071 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.224  [peer 3]  2026-04-21 23:29:49.224 bought fish x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=96 product=fish qty=2 client_ms=2.861 status=fail epoch=1
+2026-04-21 23:29:49.225  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589224-97-97 product=boar buy_ms=0.037 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.227  [peer 3]  2026-04-21 23:29:49.227 bought boar x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=97 product=boar qty=3 client_ms=2.921 status=fail epoch=1
+2026-04-21 23:29:49.228  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589227-98-98 product=salt buy_ms=0.048 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.230  [peer 3]  2026-04-21 23:29:49.230 bought salt x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=98 product=salt qty=3 client_ms=2.825 status=fail epoch=1
+2026-04-21 23:29:49.230  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589230-99-99 product=salt buy_ms=0.065 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.233  [peer 3]  2026-04-21 23:29:49.233 bought salt x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=99 product=salt qty=3 client_ms=2.811 status=fail epoch=1
+2026-04-21 23:29:49.233  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589233-100-100 product=fish buy_ms=0.044 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.236  [peer 3]  2026-04-21 23:29:49.236 bought fish x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=100 product=fish qty=2 client_ms=2.925 status=fail epoch=1
+2026-04-21 23:29:49.236  [peer 5]  Processed buy_request buyer=3 product=boar qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589236-101-101 product=boar buy_ms=0.037 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.239  [peer 3]  2026-04-21 23:29:49.239 bought boar x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=101 product=boar qty=2 client_ms=2.881 status=fail epoch=1
+2026-04-21 23:29:49.240  [peer 5]  Processed buy_request buyer=3 product=boar qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589239-102-102 product=boar buy_ms=0.045 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.242  [peer 3]  2026-04-21 23:29:49.242 bought boar x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=102 product=boar qty=2 client_ms=2.860 status=fail epoch=1
+2026-04-21 23:29:49.243  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589242-103-103 product=boar buy_ms=0.579 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.245  [peer 3]  2026-04-21 23:29:49.245 bought boar x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=103 product=boar qty=3 client_ms=2.862 status=fail epoch=1
+2026-04-21 23:29:49.245  [peer 5]  Processed buy_request buyer=3 product=fish qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589245-104-104 product=fish buy_ms=0.050 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.248  [peer 3]  2026-04-21 23:29:49.248 bought fish x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=104 product=fish qty=1 client_ms=2.855 status=fail epoch=1
+2026-04-21 23:29:49.248  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589248-105-105 product=fish buy_ms=0.046 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.251  [peer 3]  2026-04-21 23:29:49.251 bought fish x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=105 product=fish qty=3 client_ms=3.080 status=fail epoch=1
+2026-04-21 23:29:49.251  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589251-106-106 product=fish buy_ms=0.056 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.254  [peer 3]  2026-04-21 23:29:49.254 bought fish x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=106 product=fish qty=2 client_ms=3.198 status=fail epoch=1
+2026-04-21 23:29:49.255  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589254-107-107 product=boar buy_ms=0.083 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.257  [peer 3]  2026-04-21 23:29:49.257 bought boar x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=107 product=boar qty=1 client_ms=3.213 status=fail epoch=1
+2026-04-21 23:29:49.258  [peer 5]  Processed buy_request buyer=3 product=salt qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589258-108-108 product=salt buy_ms=0.080 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.261  [peer 3]  2026-04-21 23:29:49.261 bought salt x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=108 product=salt qty=1 client_ms=2.998 status=fail epoch=1
+2026-04-21 23:29:49.261  [peer 5]  Processed buy_request buyer=3 product=salt qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589261-109-109 product=salt buy_ms=0.085 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.264  [peer 3]  2026-04-21 23:29:49.264 bought salt x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=109 product=salt qty=2 client_ms=2.992 status=fail epoch=1
+2026-04-21 23:29:49.264  [peer 5]  Processed buy_request buyer=3 product=salt qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589264-110-110 product=salt buy_ms=0.050 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.267  [peer 3]  2026-04-21 23:29:49.267 bought salt x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=110 product=salt qty=1 client_ms=2.974 status=fail epoch=1
+2026-04-21 23:29:49.267  [peer 5]  Processed buy_request buyer=3 product=boar qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589267-111-111 product=boar buy_ms=0.066 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.270  [peer 3]  2026-04-21 23:29:49.270 bought boar x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=111 product=boar qty=2 client_ms=2.883 status=fail epoch=1
+2026-04-21 23:29:49.270  [peer 5]  Processed buy_request buyer=3 product=salt qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589270-112-112 product=salt buy_ms=0.057 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.273  [peer 3]  2026-04-21 23:29:49.273 bought salt x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=112 product=salt qty=2 client_ms=2.870 status=fail epoch=1
+2026-04-21 23:29:49.273  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589273-113-113 product=fish buy_ms=0.067 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.275  [peer 3]  2026-04-21 23:29:49.275 bought fish x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=113 product=fish qty=3 client_ms=2.871 status=fail epoch=1
+2026-04-21 23:29:49.277  [peer 5]  Processed buy_request buyer=3 product=fish qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589276-114-114 product=fish buy_ms=0.559 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.278  [peer 3]  2026-04-21 23:29:49.278 bought fish x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=114 product=fish qty=1 client_ms=2.734 status=fail epoch=1
+2026-04-21 23:29:49.278  [peer 5]  Processed buy_request buyer=3 product=boar qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589278-115-115 product=boar buy_ms=0.057 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.281  [peer 3]  2026-04-21 23:29:49.281 bought boar x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=115 product=boar qty=2 client_ms=2.815 status=fail epoch=1
+2026-04-21 23:29:49.281  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589281-116-116 product=fish buy_ms=0.044 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.284  [peer 3]  2026-04-21 23:29:49.284 bought fish x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=116 product=fish qty=3 client_ms=2.834 status=fail epoch=1
+2026-04-21 23:29:49.284  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589284-117-117 product=salt buy_ms=0.055 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.287  [peer 3]  2026-04-21 23:29:49.287 bought salt x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=117 product=salt qty=3 client_ms=2.893 status=fail epoch=1
+2026-04-21 23:29:49.287  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589287-118-118 product=boar buy_ms=0.048 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.290  [peer 3]  2026-04-21 23:29:49.290 bought boar x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=118 product=boar qty=1 client_ms=2.841 status=fail epoch=1
+2026-04-21 23:29:49.290  [peer 5]  Processed buy_request buyer=3 product=fish qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589290-119-119 product=fish buy_ms=0.047 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.293  [peer 3]  2026-04-21 23:29:49.293 bought fish x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=119 product=fish qty=1 client_ms=2.854 status=fail epoch=1
+2026-04-21 23:29:49.293  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589293-120-120 product=salt buy_ms=0.058 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.296  [peer 3]  2026-04-21 23:29:49.296 bought salt x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=120 product=salt qty=3 client_ms=2.999 status=fail epoch=1
+2026-04-21 23:29:49.297  [peer 5]  Processed buy_request buyer=3 product=fish qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589296-121-121 product=fish buy_ms=0.065 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.299  [peer 3]  2026-04-21 23:29:49.299 bought fish x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=121 product=fish qty=1 client_ms=2.926 status=fail epoch=1
+2026-04-21 23:29:49.299  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589299-122-122 product=boar buy_ms=0.063 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.302  [peer 3]  2026-04-21 23:29:49.302 bought boar x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=122 product=boar qty=3 client_ms=2.874 status=fail epoch=1
+2026-04-21 23:29:49.302  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589302-123-123 product=fish buy_ms=0.051 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.305  [peer 3]  2026-04-21 23:29:49.305 bought fish x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=123 product=fish qty=2 client_ms=2.887 status=fail epoch=1
+2026-04-21 23:29:49.305  [peer 5]  Processed buy_request buyer=3 product=salt qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589305-124-124 product=salt buy_ms=0.056 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.308  [peer 3]  2026-04-21 23:29:49.308 bought salt x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=124 product=salt qty=2 client_ms=2.901 status=fail epoch=1
+2026-04-21 23:29:49.308  [peer 5]  Processed buy_request buyer=3 product=salt qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589308-125-125 product=salt buy_ms=0.049 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.311  [peer 3]  2026-04-21 23:29:49.311 bought salt x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=125 product=salt qty=1 client_ms=2.869 status=fail epoch=1
+2026-04-21 23:29:49.311  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589311-126-126 product=fish buy_ms=0.059 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.313  [peer 3]  2026-04-21 23:29:49.313 bought fish x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=126 product=fish qty=3 client_ms=2.860 status=fail epoch=1
+2026-04-21 23:29:49.314  [peer 5]  Processed buy_request buyer=3 product=boar qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589314-127-127 product=boar buy_ms=0.051 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.316  [peer 3]  2026-04-21 23:29:49.316 bought boar x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=127 product=boar qty=2 client_ms=2.878 status=fail epoch=1
+2026-04-21 23:29:49.317  [peer 5]  Processed buy_request buyer=3 product=fish qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589316-128-128 product=fish buy_ms=0.056 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.319  [peer 3]  2026-04-21 23:29:49.319 bought fish x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=128 product=fish qty=1 client_ms=2.882 status=fail epoch=1
+2026-04-21 23:29:49.320  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589319-129-129 product=fish buy_ms=0.062 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.322  [peer 3]  2026-04-21 23:29:49.322 bought fish x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=129 product=fish qty=2 client_ms=2.883 status=fail epoch=1
+2026-04-21 23:29:49.323  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589322-130-130 product=boar buy_ms=0.067 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.325  [peer 3]  2026-04-21 23:29:49.325 bought boar x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=130 product=boar qty=1 client_ms=2.845 status=fail epoch=1
+2026-04-21 23:29:49.325  [peer 5]  Processed buy_request buyer=3 product=salt qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589325-131-131 product=salt buy_ms=0.058 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.328  [peer 3]  2026-04-21 23:29:49.328 bought salt x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=131 product=salt qty=1 client_ms=2.924 status=fail epoch=1
+2026-04-21 23:29:49.328  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589328-132-132 product=boar buy_ms=0.057 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.331  [peer 3]  2026-04-21 23:29:49.331 bought boar x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=132 product=boar qty=3 client_ms=2.863 status=fail epoch=1
+2026-04-21 23:29:49.331  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589331-133-133 product=boar buy_ms=0.057 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.334  [peer 3]  2026-04-21 23:29:49.334 bought boar x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=133 product=boar qty=3 client_ms=2.893 status=fail epoch=1
+2026-04-21 23:29:49.334  [peer 5]  Processed buy_request buyer=3 product=boar qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589334-134-134 product=boar buy_ms=0.058 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.337  [peer 3]  2026-04-21 23:29:49.337 bought boar x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=134 product=boar qty=2 client_ms=2.848 status=fail epoch=1
+2026-04-21 23:29:49.337  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589337-135-135 product=fish buy_ms=0.057 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.340  [peer 3]  2026-04-21 23:29:49.340 bought fish x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=135 product=fish qty=3 client_ms=3.221 status=fail epoch=1
+2026-04-21 23:29:49.340  [peer 5]  Processed buy_request buyer=3 product=boar qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589340-136-136 product=boar buy_ms=0.052 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.343  [peer 3]  2026-04-21 23:29:49.343 bought boar x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=136 product=boar qty=2 client_ms=2.906 status=fail epoch=1
+2026-04-21 23:29:49.344  [peer 5]  Processed buy_request buyer=3 product=salt qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589343-137-137 product=salt buy_ms=0.078 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.346  [peer 3]  2026-04-21 23:29:49.346 bought salt x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=137 product=salt qty=2 client_ms=2.893 status=fail epoch=1
+2026-04-21 23:29:49.346  [peer 5]  Processed buy_request buyer=3 product=salt qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589346-138-138 product=salt buy_ms=0.057 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.349  [peer 3]  2026-04-21 23:29:49.349 bought salt x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=138 product=salt qty=1 client_ms=2.916 status=fail epoch=1
+2026-04-21 23:29:49.349  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589349-139-139 product=boar buy_ms=0.047 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.352  [peer 3]  2026-04-21 23:29:49.352 bought boar x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=139 product=boar qty=1 client_ms=2.939 status=fail epoch=1
+2026-04-21 23:29:49.352  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589352-140-140 product=fish buy_ms=0.053 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.355  [peer 3]  2026-04-21 23:29:49.355 bought fish x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=140 product=fish qty=3 client_ms=2.860 status=fail epoch=1
+2026-04-21 23:29:49.355  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589355-141-141 product=salt buy_ms=0.051 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.358  [peer 3]  2026-04-21 23:29:49.358 bought salt x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=141 product=salt qty=3 client_ms=2.921 status=fail epoch=1
+2026-04-21 23:29:49.358  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589358-142-142 product=fish buy_ms=0.068 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.361  [peer 3]  2026-04-21 23:29:49.361 bought fish x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=142 product=fish qty=3 client_ms=2.904 status=fail epoch=1
+2026-04-21 23:29:49.361  [peer 5]  Processed buy_request buyer=3 product=boar qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589361-143-143 product=boar buy_ms=0.057 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.364  [peer 3]  2026-04-21 23:29:49.364 bought boar x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=143 product=boar qty=2 client_ms=3.040 status=fail epoch=1
+2026-04-21 23:29:49.364  [peer 5]  Processed buy_request buyer=3 product=boar qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589364-144-144 product=boar buy_ms=0.046 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.367  [peer 3]  2026-04-21 23:29:49.367 bought boar x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=144 product=boar qty=2 client_ms=2.886 status=fail epoch=1
+2026-04-21 23:29:49.367  [peer 5]  Processed buy_request buyer=3 product=salt qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589367-145-145 product=salt buy_ms=0.053 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.370  [peer 3]  2026-04-21 23:29:49.370 bought salt x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=145 product=salt qty=2 client_ms=2.951 status=fail epoch=1
+2026-04-21 23:29:49.370  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589370-146-146 product=fish buy_ms=0.050 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.373  [peer 3]  2026-04-21 23:29:49.373 bought fish x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=146 product=fish qty=2 client_ms=2.880 status=fail epoch=1
+2026-04-21 23:29:49.373  [peer 5]  Processed buy_request buyer=3 product=salt qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589373-147-147 product=salt buy_ms=0.051 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.376  [peer 3]  2026-04-21 23:29:49.376 bought salt x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=147 product=salt qty=2 client_ms=2.827 status=fail epoch=1
+2026-04-21 23:29:49.376  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589376-148-148 product=boar buy_ms=0.048 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.379  [peer 3]  2026-04-21 23:29:49.379 bought boar x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=148 product=boar qty=3 client_ms=2.972 status=fail epoch=1
+2026-04-21 23:29:49.379  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589379-149-149 product=salt buy_ms=0.044 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.382  [peer 3]  2026-04-21 23:29:49.382 bought salt x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=149 product=salt qty=3 client_ms=2.918 status=fail epoch=1
+2026-04-21 23:29:49.382  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589382-150-150 product=fish buy_ms=0.056 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.385  [peer 3]  2026-04-21 23:29:49.385 bought fish x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=150 product=fish qty=2 client_ms=2.977 status=fail epoch=1
+2026-04-21 23:29:49.385  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589385-151-151 product=boar buy_ms=0.046 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.388  [peer 3]  2026-04-21 23:29:49.388 bought boar x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=151 product=boar qty=1 client_ms=2.950 status=fail epoch=1
+2026-04-21 23:29:49.389  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589388-152-152 product=boar buy_ms=0.040 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.391  [peer 3]  2026-04-21 23:29:49.391 bought boar x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=152 product=boar qty=1 client_ms=2.920 status=fail epoch=1
+2026-04-21 23:29:49.391  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589391-153-153 product=boar buy_ms=0.050 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.394  [peer 3]  2026-04-21 23:29:49.394 bought boar x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=153 product=boar qty=3 client_ms=2.909 status=fail epoch=1
+2026-04-21 23:29:49.394  [peer 5]  Processed buy_request buyer=3 product=salt qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589394-154-154 product=salt buy_ms=0.059 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.397  [peer 3]  2026-04-21 23:29:49.397 bought salt x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=154 product=salt qty=1 client_ms=2.964 status=fail epoch=1
+2026-04-21 23:29:49.397  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589397-155-155 product=boar buy_ms=0.043 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.400  [peer 3]  2026-04-21 23:29:49.400 bought boar x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=155 product=boar qty=3 client_ms=2.868 status=fail epoch=1
+2026-04-21 23:29:49.400  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589400-156-156 product=fish buy_ms=0.056 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.403  [peer 3]  2026-04-21 23:29:49.403 bought fish x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=156 product=fish qty=2 client_ms=3.083 status=fail epoch=1
+2026-04-21 23:29:49.403  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589403-157-157 product=boar buy_ms=0.048 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.406  [peer 3]  2026-04-21 23:29:49.406 bought boar x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=157 product=boar qty=3 client_ms=2.836 status=fail epoch=1
+2026-04-21 23:29:49.406  [peer 5]  Processed buy_request buyer=3 product=fish qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589406-158-158 product=fish buy_ms=0.061 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.409  [peer 3]  2026-04-21 23:29:49.409 bought fish x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=158 product=fish qty=1 client_ms=2.900 status=fail epoch=1
+2026-04-21 23:29:49.409  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589409-159-159 product=boar buy_ms=0.046 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.412  [peer 3]  2026-04-21 23:29:49.412 bought boar x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=159 product=boar qty=1 client_ms=2.913 status=fail epoch=1
+2026-04-21 23:29:49.412  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589412-160-160 product=fish buy_ms=0.055 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.415  [peer 3]  2026-04-21 23:29:49.415 bought fish x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=160 product=fish qty=2 client_ms=2.941 status=fail epoch=1
+2026-04-21 23:29:49.415  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589415-161-161 product=salt buy_ms=0.057 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.418  [peer 3]  2026-04-21 23:29:49.418 bought salt x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=161 product=salt qty=3 client_ms=2.899 status=fail epoch=1
+2026-04-21 23:29:49.418  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589418-162-162 product=boar buy_ms=0.045 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.421  [peer 3]  2026-04-21 23:29:49.421 bought boar x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=162 product=boar qty=1 client_ms=2.974 status=fail epoch=1
+2026-04-21 23:29:49.421  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589421-163-163 product=fish buy_ms=0.066 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.424  [peer 3]  2026-04-21 23:29:49.424 bought fish x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=163 product=fish qty=2 client_ms=3.017 status=fail epoch=1
+2026-04-21 23:29:49.424  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589424-164-164 product=salt buy_ms=0.053 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.427  [peer 3]  2026-04-21 23:29:49.427 bought salt x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=164 product=salt qty=3 client_ms=2.856 status=fail epoch=1
+2026-04-21 23:29:49.428  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589427-165-165 product=boar buy_ms=0.044 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.430  [peer 3]  2026-04-21 23:29:49.430 bought boar x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=165 product=boar qty=1 client_ms=3.001 status=fail epoch=1
+2026-04-21 23:29:49.430  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589430-166-166 product=salt buy_ms=0.047 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.433  [peer 3]  2026-04-21 23:29:49.433 bought salt x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=166 product=salt qty=3 client_ms=2.885 status=fail epoch=1
+2026-04-21 23:29:49.433  [peer 5]  Processed buy_request buyer=3 product=salt qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589433-167-167 product=salt buy_ms=0.045 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.436  [peer 3]  2026-04-21 23:29:49.436 bought salt x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=167 product=salt qty=1 client_ms=3.047 status=fail epoch=1
+2026-04-21 23:29:49.437  [peer 5]  Processed buy_request buyer=3 product=fish qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589436-168-168 product=fish buy_ms=0.585 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.439  [peer 3]  2026-04-21 23:29:49.439 bought fish x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=168 product=fish qty=1 client_ms=2.930 status=fail epoch=1
+2026-04-21 23:29:49.439  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589439-169-169 product=salt buy_ms=0.053 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.442  [peer 3]  2026-04-21 23:29:49.442 bought salt x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=169 product=salt qty=3 client_ms=2.976 status=fail epoch=1
+2026-04-21 23:29:49.443  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589442-170-170 product=salt buy_ms=0.563 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.445  [peer 3]  2026-04-21 23:29:49.445 bought salt x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=170 product=salt qty=3 client_ms=2.988 status=fail epoch=1
+2026-04-21 23:29:49.445  [peer 5]  Processed buy_request buyer=3 product=fish qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589445-171-171 product=fish buy_ms=0.055 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.448  [peer 3]  2026-04-21 23:29:49.448 bought fish x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=171 product=fish qty=1 client_ms=3.006 status=fail epoch=1
+2026-04-21 23:29:49.448  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589448-172-172 product=fish buy_ms=0.051 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.451  [peer 3]  2026-04-21 23:29:49.451 bought fish x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=172 product=fish qty=3 client_ms=2.944 status=fail epoch=1
+2026-04-21 23:29:49.451  [peer 5]  Processed buy_request buyer=3 product=salt qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589451-173-173 product=salt buy_ms=0.047 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.454  [peer 3]  2026-04-21 23:29:49.454 bought salt x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=173 product=salt qty=1 client_ms=2.930 status=fail epoch=1
+2026-04-21 23:29:49.454  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589454-174-174 product=fish buy_ms=0.071 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.457  [peer 3]  2026-04-21 23:29:49.457 bought fish x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=174 product=fish qty=3 client_ms=3.017 status=fail epoch=1
+2026-04-21 23:29:49.457  [peer 5]  Processed buy_request buyer=3 product=fish qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589457-175-175 product=fish buy_ms=0.058 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.460  [peer 3]  2026-04-21 23:29:49.460 bought fish x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=175 product=fish qty=1 client_ms=2.939 status=fail epoch=1
+2026-04-21 23:29:49.460  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589460-176-176 product=boar buy_ms=0.056 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.463  [peer 3]  2026-04-21 23:29:49.463 bought boar x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=176 product=boar qty=1 client_ms=2.925 status=fail epoch=1
+2026-04-21 23:29:49.463  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589463-177-177 product=boar buy_ms=0.037 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.466  [peer 3]  2026-04-21 23:29:49.466 bought boar x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=177 product=boar qty=1 client_ms=2.838 status=fail epoch=1
+2026-04-21 23:29:49.466  [peer 5]  Processed buy_request buyer=3 product=salt qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589466-178-178 product=salt buy_ms=0.060 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.469  [peer 3]  2026-04-21 23:29:49.469 bought salt x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=178 product=salt qty=2 client_ms=2.954 status=fail epoch=1
+2026-04-21 23:29:49.469  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589469-179-179 product=boar buy_ms=0.050 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.472  [peer 3]  2026-04-21 23:29:49.472 bought boar x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=179 product=boar qty=1 client_ms=2.871 status=fail epoch=1
+2026-04-21 23:29:49.472  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589472-180-180 product=fish buy_ms=0.050 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.475  [peer 3]  2026-04-21 23:29:49.475 bought fish x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=180 product=fish qty=2 client_ms=2.995 status=fail epoch=1
+2026-04-21 23:29:49.475  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589475-181-181 product=boar buy_ms=0.060 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.478  [peer 3]  2026-04-21 23:29:49.478 bought boar x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=181 product=boar qty=3 client_ms=2.927 status=fail epoch=1
+2026-04-21 23:29:49.478  [peer 5]  Processed buy_request buyer=3 product=salt qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589478-182-182 product=salt buy_ms=0.053 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.481  [peer 3]  2026-04-21 23:29:49.481 bought salt x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=182 product=salt qty=2 client_ms=3.133 status=fail epoch=1
+2026-04-21 23:29:49.481  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589481-183-183 product=boar buy_ms=0.058 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.484  [peer 3]  2026-04-21 23:29:49.484 bought boar x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=183 product=boar qty=3 client_ms=3.099 status=fail epoch=1
+2026-04-21 23:29:49.486  [peer 5]  Processed buy_request buyer=3 product=boar qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589484-184-184 product=boar buy_ms=0.597 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.487  [peer 3]  2026-04-21 23:29:49.487 bought boar x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=184 product=boar qty=3 client_ms=2.922 status=fail epoch=1
+2026-04-21 23:29:49.488  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589487-185-185 product=salt buy_ms=0.047 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.490  [peer 3]  2026-04-21 23:29:49.490 bought salt x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=185 product=salt qty=3 client_ms=3.023 status=fail epoch=1
+2026-04-21 23:29:49.491  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589490-186-186 product=salt buy_ms=0.069 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.494  [peer 3]  2026-04-21 23:29:49.494 bought salt x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=186 product=salt qty=3 client_ms=3.935 status=fail epoch=1
+2026-04-21 23:29:49.495  [peer 5]  Processed buy_request buyer=3 product=fish qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589494-187-187 product=fish buy_ms=0.062 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.497  [peer 3]  2026-04-21 23:29:49.497 bought fish x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=187 product=fish qty=3 client_ms=3.015 status=fail epoch=1
+2026-04-21 23:29:49.498  [peer 5]  Processed buy_request buyer=3 product=salt qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589498-188-188 product=salt buy_ms=0.037 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.501  [peer 3]  2026-04-21 23:29:49.501 bought salt x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=188 product=salt qty=2 client_ms=3.501 status=fail epoch=1
+2026-04-21 23:29:49.501  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589501-189-189 product=salt buy_ms=0.060 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.504  [peer 3]  2026-04-21 23:29:49.504 bought salt x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=189 product=salt qty=3 client_ms=3.150 status=fail epoch=1
+2026-04-21 23:29:49.505  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589504-190-190 product=fish buy_ms=0.051 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.507  [peer 3]  2026-04-21 23:29:49.507 bought fish x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=190 product=fish qty=2 client_ms=3.105 status=fail epoch=1
+2026-04-21 23:29:49.508  [peer 5]  Processed buy_request buyer=3 product=fish qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589508-191-191 product=fish buy_ms=0.038 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.510  [peer 3]  2026-04-21 23:29:49.510 bought fish x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=191 product=fish qty=2 client_ms=2.967 status=fail epoch=1
+2026-04-21 23:29:49.511  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589511-192-192 product=salt buy_ms=0.058 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.513  [peer 3]  2026-04-21 23:29:49.513 bought salt x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=192 product=salt qty=3 client_ms=2.924 status=fail epoch=1
+2026-04-21 23:29:49.514  [peer 5]  Processed buy_request buyer=3 product=salt qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589514-193-193 product=salt buy_ms=0.047 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.517  [peer 3]  2026-04-21 23:29:49.517 bought salt x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=193 product=salt qty=2 client_ms=3.103 status=fail epoch=1
+2026-04-21 23:29:49.517  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589517-194-194 product=boar buy_ms=0.062 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.520  [peer 3]  2026-04-21 23:29:49.520 bought boar x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=194 product=boar qty=1 client_ms=3.144 status=fail epoch=1
+2026-04-21 23:29:49.520  [peer 5]  Processed buy_request buyer=3 product=salt qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589520-195-195 product=salt buy_ms=0.052 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.523  [peer 3]  2026-04-21 23:29:49.523 bought salt x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=195 product=salt qty=2 client_ms=3.370 status=fail epoch=1
+2026-04-21 23:29:49.524  [peer 5]  Processed buy_request buyer=3 product=boar qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589523-196-196 product=boar buy_ms=0.064 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.527  [peer 3]  2026-04-21 23:29:49.527 bought boar x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=196 product=boar qty=1 client_ms=3.151 status=fail epoch=1
+2026-04-21 23:29:49.527  [peer 5]  Processed buy_request buyer=3 product=salt qty=1 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589527-197-197 product=salt buy_ms=0.057 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.530  [peer 3]  2026-04-21 23:29:49.530 bought salt x0/1 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=197 product=salt qty=1 client_ms=2.982 status=fail epoch=1
+2026-04-21 23:29:49.530  [peer 5]  Processed buy_request buyer=3 product=salt qty=3 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589530-198-198 product=salt buy_ms=0.052 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.533  [peer 3]  2026-04-21 23:29:49.533 bought salt x0/3 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=198 product=salt qty=3 client_ms=3.182 status=fail epoch=1
+2026-04-21 23:29:49.533  [peer 5]  Processed buy_request buyer=3 product=boar qty=2 filled=0 status=fail
+TIMING peer=3 req=buy-3-1776828589533-199-199 product=boar buy_ms=0.067 filled=0 status=fail epoch=1
+2026-04-21 23:29:49.536  [peer 3]  2026-04-21 23:29:49.536 bought boar x0/2 via trader 5 status=fail
+CLIENT_TIMING peer=3 i=199 product=boar qty=2 client_ms=3.109 status=fail epoch=1
+2026-04-21 23:29:50.231  [peer 4]  Deposited 4 fish with trader 5
+2026-04-21 23:29:50.234  [peer 5]  Deposit accepted: seller=4 product=fish qty=4
+2026-04-21 23:29:50.253  [peer 3]  Deposited 2 boar with trader 5
+2026-04-21 23:29:50.255  [peer 5]  Deposit accepted: seller=3 product=boar qty=2
+2026-04-21 23:29:50.705  [peer 5]  Trader resigning
+2026-04-21 23:29:50.708  [peer 0]  Trader 5 resigned; awaiting new coordinator (epoch=1)
+2026-04-21 23:29:50.708  [peer 1]  Trader 5 resigned; awaiting new coordinator (epoch=1)
+2026-04-21 23:29:50.708  [peer 2]  Trader 5 resigned; awaiting new coordinator (epoch=1)
+2026-04-21 23:29:50.708  [peer 5]  Post-resign cooldown: ineligible to become coordinator until epoch 3
+2026-04-21 23:29:50.708  [peer 3]  Trader 5 resigned; awaiting new coordinator (epoch=1)
+2026-04-21 23:29:50.708  [peer 4]  Trader 5 resigned; awaiting new coordinator (epoch=1)
+2026-04-21 23:29:50.708  [peer 5]  Starting election (trader_resigned)
+2026-04-21 23:29:51.314  [peer 5]  Would win bully election now, but I am cooling down after resignation (epoch 1 < 3); delegating election
+2026-04-21 23:29:51.315  [peer 4]  Starting election (delegated_from_cooldown)
+2026-04-21 23:29:51.922  [peer 4]  Becoming coordinator (epoch=2)
+2026-04-21 23:29:51.923  [peer 0]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=2)
+2026-04-21 23:29:51.923  [peer 1]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=2)
+2026-04-21 23:29:51.923  [peer 3]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=2)
+2026-04-21 23:29:51.923  [peer 2]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=2)
+2026-04-21 23:29:51.924  [peer 5]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=2)
+2026-04-21 23:29:51.948  [peer 5]  Deposited 3 fish with trader 4
+2026-04-21 23:29:51.950  [peer 4]  Deposit accepted: seller=5 product=fish qty=3
+2026-04-21 23:29:51.992  [peer 2]  Deposited 5 fish with trader 4
+2026-04-21 23:29:51.994  [peer 4]  Deposit accepted: seller=2 product=fish qty=5
+2026-04-21 23:29:52.083  [peer 3]  Deposited 5 boar with trader 4
+2026-04-21 23:29:52.085  [peer 4]  Deposit accepted: seller=3 product=boar qty=5
+2026-04-21 23:29:53.282  [peer 3]  Deposited 1 boar with trader 4
+2026-04-21 23:29:53.288  [peer 4]  Deposit accepted: seller=3 product=boar qty=1
+2026-04-21 23:29:53.548  [peer 5]  Deposited 1 boar with trader 4
+2026-04-21 23:29:53.554  [peer 4]  Deposit accepted: seller=5 product=boar qty=1
+2026-04-21 23:29:53.563  [peer 2]  Deposited 1 boar with trader 4
+2026-04-21 23:29:53.567  [peer 4]  Deposit accepted: seller=2 product=boar qty=1
+2026-04-21 23:29:53.928  [peer 4]  Trader resigning
+2026-04-21 23:29:53.933  [peer 0]  Trader 4 resigned; awaiting new coordinator (epoch=2)
+2026-04-21 23:29:53.933  [peer 1]  Trader 4 resigned; awaiting new coordinator (epoch=2)
+2026-04-21 23:29:53.933  [peer 2]  Trader 4 resigned; awaiting new coordinator (epoch=2)
+2026-04-21 23:29:53.934  [peer 4]  Post-resign cooldown: ineligible to become coordinator until epoch 4
+2026-04-21 23:29:53.934  [peer 3]  Trader 4 resigned; awaiting new coordinator (epoch=2)
+2026-04-21 23:29:53.934  [peer 5]  Trader 4 resigned; awaiting new coordinator (epoch=2)
+2026-04-21 23:29:53.934  [peer 4]  Starting election (trader_resigned)
+2026-04-21 23:29:54.539  [peer 4]  Would win bully election now, but I am cooling down after resignation (epoch 2 < 4); delegating election
+2026-04-21 23:29:54.540  [peer 3]  Starting election (delegated_from_cooldown)
+2026-04-21 23:29:55.146  [peer 3]  Becoming coordinator (epoch=3)
+2026-04-21 23:29:55.149  [peer 0]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=3)
+2026-04-21 23:29:55.149  [peer 1]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=3)
+2026-04-21 23:29:55.149  [peer 2]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=3)
+2026-04-21 23:29:55.150  [peer 5]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=3)
+2026-04-21 23:29:55.150  [peer 4]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=3)
+2026-04-21 23:29:55.189  [peer 5]  Deposited 3 fish with trader 3
+2026-04-21 23:29:55.194  [peer 3]  Deposit accepted: seller=5 product=fish qty=3
+2026-04-21 23:29:55.236  [peer 4]  Deposited 2 boar with trader 3
+2026-04-21 23:29:55.238  [peer 3]  Deposit accepted: seller=4 product=boar qty=2
+2026-04-21 23:29:55.440  [peer 2]  Deposited 3 salt with trader 3
+2026-04-21 23:29:55.446  [peer 3]  Deposit accepted: seller=2 product=salt qty=3
+2026-04-21 23:29:56.307  [peer 2]  Deposited 4 salt with trader 3
+2026-04-21 23:29:56.310  [peer 3]  Deposit accepted: seller=2 product=salt qty=4
+2026-04-21 23:29:56.840  [peer 4]  Deposited 1 fish with trader 3
+2026-04-21 23:29:56.842  [peer 5]  Deposited 1 salt with trader 3
+2026-04-21 23:29:56.843  [peer 3]  Deposit accepted: seller=4 product=fish qty=1
+2026-04-21 23:29:56.844  [peer 3]  Deposit accepted: seller=5 product=salt qty=1
+2026-04-21 23:29:57.149  [peer 3]  Trader resigning
+2026-04-21 23:29:57.154  [peer 0]  Trader 3 resigned; awaiting new coordinator (epoch=3)
+2026-04-21 23:29:57.154  [peer 2]  Trader 3 resigned; awaiting new coordinator (epoch=3)
+2026-04-21 23:29:57.157  [peer 1]  Trader 3 resigned; awaiting new coordinator (epoch=3)
+2026-04-21 23:29:57.158  [peer 4]  Trader 3 resigned; awaiting new coordinator (epoch=3)
+2026-04-21 23:29:57.158  [peer 3]  Post-resign cooldown: ineligible to become coordinator until epoch 5
+2026-04-21 23:29:57.158  [peer 3]  Starting election (trader_resigned)
+2026-04-21 23:29:57.158  [peer 5]  Trader 3 resigned; awaiting new coordinator (epoch=3)
+2026-04-21 23:29:57.159  [peer 5]  Starting election (received_ELECTION)
+2026-04-21 23:29:57.764  [peer 5]  Becoming coordinator (epoch=4)
+2026-04-21 23:29:57.766  [peer 0]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=4)
+2026-04-21 23:29:57.766  [peer 1]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=4)
+2026-04-21 23:29:57.767  [peer 2]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=4)
+2026-04-21 23:29:57.767  [peer 3]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=4)
+2026-04-21 23:29:57.767  [peer 4]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=4)
+2026-04-21 23:29:57.828  [peer 3]  Deposited 3 fish with trader 5
+2026-04-21 23:29:57.831  [peer 5]  Deposit accepted: seller=3 product=fish qty=3
+2026-04-21 23:29:58.221  [peer 2]  Deposited 3 boar with trader 5
+2026-04-21 23:29:58.224  [peer 5]  Deposit accepted: seller=2 product=boar qty=3
+2026-04-21 23:29:58.298  [peer 4]  Deposited 5 boar with trader 5
+2026-04-21 23:29:58.302  [peer 5]  Deposit accepted: seller=4 product=boar qty=5
+2026-04-21 23:29:59.029  [peer 2]  Deposited 5 boar with trader 5
+2026-04-21 23:29:59.036  [peer 5]  Deposit accepted: seller=2 product=boar qty=5
+2026-04-21 23:29:59.419  [peer 3]  Deposited 5 salt with trader 5
+2026-04-21 23:29:59.424  [peer 5]  Deposit accepted: seller=3 product=salt qty=5
+2026-04-21 23:29:59.771  [peer 5]  Trader resigning
+2026-04-21 23:29:59.777  [peer 0]  Trader 5 resigned; awaiting new coordinator (epoch=4)
+2026-04-21 23:29:59.777  [peer 1]  Trader 5 resigned; awaiting new coordinator (epoch=4)
+2026-04-21 23:29:59.777  [peer 5]  Post-resign cooldown: ineligible to become coordinator until epoch 6
+2026-04-21 23:29:59.777  [peer 2]  Trader 5 resigned; awaiting new coordinator (epoch=4)
+2026-04-21 23:29:59.777  [peer 3]  Trader 5 resigned; awaiting new coordinator (epoch=4)
+2026-04-21 23:29:59.777  [peer 4]  Trader 5 resigned; awaiting new coordinator (epoch=4)
+2026-04-21 23:29:59.777  [peer 5]  Starting election (trader_resigned)
+2026-04-21 23:30:00.383  [peer 5]  Would win bully election now, but I am cooling down after resignation (epoch 4 < 6); delegating election
+2026-04-21 23:30:00.385  [peer 4]  Starting election (delegated_from_cooldown)
+2026-04-21 23:30:00.990  [peer 4]  Becoming coordinator (epoch=5)
+2026-04-21 23:30:00.995  [peer 0]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=5)
+2026-04-21 23:30:00.995  [peer 1]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=5)
+2026-04-21 23:30:00.995  [peer 2]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=5)
+2026-04-21 23:30:00.995  [peer 3]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=5)
+2026-04-21 23:30:00.996  [peer 5]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=5)
+2026-04-21 23:30:01.148  [peer 5]  Deposited 4 boar with trader 4
+2026-04-21 23:30:01.152  [peer 2]  Deposited 2 fish with trader 4
+2026-04-21 23:30:01.154  [peer 4]  Deposit accepted: seller=5 product=boar qty=4
+2026-04-21 23:30:01.155  [peer 4]  Deposit accepted: seller=2 product=fish qty=2
+2026-04-21 23:30:01.158  [peer 3]  Deposited 3 salt with trader 4
+2026-04-21 23:30:01.160  [peer 4]  Deposit accepted: seller=3 product=salt qty=3
+2026-04-21 23:30:02.544  [peer 2]  Deposited 2 boar with trader 4
+2026-04-21 23:30:02.550  [peer 4]  Deposit accepted: seller=2 product=boar qty=2
+2026-04-21 23:30:02.971  [peer 5]  Deposited 2 fish with trader 4
+2026-04-21 23:30:02.975  [peer 4]  Deposit accepted: seller=5 product=fish qty=2
+2026-04-21 23:30:02.984  [peer 3]  Deposited 1 fish with trader 4
+2026-04-21 23:30:02.987  [peer 4]  Deposit accepted: seller=3 product=fish qty=1
+2026-04-21 23:30:03.000  [peer 4]  Trader resigning
+2026-04-21 23:30:03.003  [peer 0]  Trader 4 resigned; awaiting new coordinator (epoch=5)
+2026-04-21 23:30:03.003  [peer 1]  Trader 4 resigned; awaiting new coordinator (epoch=5)
+2026-04-21 23:30:03.003  [peer 2]  Trader 4 resigned; awaiting new coordinator (epoch=5)
+2026-04-21 23:30:03.003  [peer 4]  Post-resign cooldown: ineligible to become coordinator until epoch 7
+2026-04-21 23:30:03.003  [peer 3]  Trader 4 resigned; awaiting new coordinator (epoch=5)
+2026-04-21 23:30:03.003  [peer 5]  Trader 4 resigned; awaiting new coordinator (epoch=5)
+2026-04-21 23:30:03.004  [peer 4]  Starting election (trader_resigned)
+2026-04-21 23:30:03.609  [peer 4]  Would win bully election now, but I am cooling down after resignation (epoch 5 < 7); delegating election
+2026-04-21 23:30:03.611  [peer 3]  Starting election (delegated_from_cooldown)
+2026-04-21 23:30:04.215  [peer 3]  Becoming coordinator (epoch=6)
+2026-04-21 23:30:04.220  [peer 0]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=6)
+2026-04-21 23:30:04.220  [peer 1]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=6)
+2026-04-21 23:30:04.220  [peer 2]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=6)
+2026-04-21 23:30:04.220  [peer 4]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=6)
+2026-04-21 23:30:04.221  [peer 5]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=6)
+2026-04-21 23:30:04.248  [peer 5]  Deposited 3 fish with trader 3
+2026-04-21 23:30:04.253  [peer 3]  Deposit accepted: seller=5 product=fish qty=3
+2026-04-21 23:30:04.276  [peer 4]  Deposited 4 salt with trader 3
+2026-04-21 23:30:04.280  [peer 3]  Deposit accepted: seller=4 product=salt qty=4
+2026-04-21 23:30:04.356  [peer 2]  Deposited 3 boar with trader 3
+2026-04-21 23:30:04.361  [peer 3]  Deposit accepted: seller=2 product=boar qty=3
+2026-04-21 23:30:05.723  [peer 5]  Deposited 3 fish with trader 3
+2026-04-21 23:30:05.732  [peer 3]  Deposit accepted: seller=5 product=fish qty=3
+2026-04-21 23:30:05.934  [peer 2]  Deposited 3 salt with trader 3
+2026-04-21 23:30:05.941  [peer 3]  Deposit accepted: seller=2 product=salt qty=3
+2026-04-21 23:30:05.957  [peer 4]  Deposited 1 fish with trader 3
+2026-04-21 23:30:05.962  [peer 3]  Deposit accepted: seller=4 product=fish qty=1
+2026-04-21 23:30:06.224  [peer 3]  Trader resigning
+2026-04-21 23:30:06.231  [peer 0]  Trader 3 resigned; awaiting new coordinator (epoch=6)
+2026-04-21 23:30:06.232  [peer 1]  Trader 3 resigned; awaiting new coordinator (epoch=6)
+2026-04-21 23:30:06.232  [peer 2]  Trader 3 resigned; awaiting new coordinator (epoch=6)
+2026-04-21 23:30:06.232  [peer 3]  Post-resign cooldown: ineligible to become coordinator until epoch 8
+2026-04-21 23:30:06.232  [peer 4]  Trader 3 resigned; awaiting new coordinator (epoch=6)
+2026-04-21 23:30:06.232  [peer 5]  Trader 3 resigned; awaiting new coordinator (epoch=6)
+2026-04-21 23:30:06.232  [peer 3]  Starting election (trader_resigned)
+2026-04-21 23:30:06.234  [peer 5]  Starting election (received_ELECTION)
+2026-04-21 23:30:06.838  [peer 5]  Becoming coordinator (epoch=7)
+2026-04-21 23:30:06.844  [peer 0]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=7)
+2026-04-21 23:30:06.844  [peer 1]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=7)
+2026-04-21 23:30:06.844  [peer 2]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=7)
+2026-04-21 23:30:06.845  [peer 3]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=7)
+2026-04-21 23:30:06.845  [peer 4]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=7)
+2026-04-21 23:30:06.924  [peer 3]  Deposited 2 boar with trader 5
+2026-04-21 23:30:06.930  [peer 5]  Deposit accepted: seller=3 product=boar qty=2
+2026-04-21 23:30:07.231  [peer 2]  Deposited 5 boar with trader 5
+2026-04-21 23:30:07.239  [peer 5]  Deposit accepted: seller=2 product=boar qty=5
+2026-04-21 23:30:07.294  [peer 4]  Deposited 2 fish with trader 5
+2026-04-21 23:30:07.300  [peer 5]  Deposit accepted: seller=4 product=fish qty=2
+2026-04-21 23:30:08.163  [peer 2]  Deposited 5 fish with trader 5
+2026-04-21 23:30:08.171  [peer 5]  Deposit accepted: seller=2 product=fish qty=5
+2026-04-21 23:30:08.294  [peer 3]  Deposited 2 salt with trader 5
+2026-04-21 23:30:08.301  [peer 5]  Deposit accepted: seller=3 product=salt qty=2
+2026-04-21 23:30:08.731  [peer 4]  Deposited 3 boar with trader 5
+2026-04-21 23:30:08.738  [peer 5]  Deposit accepted: seller=4 product=boar qty=3
+2026-04-21 23:30:08.847  [peer 5]  Trader resigning
+2026-04-21 23:30:08.855  [peer 0]  Trader 5 resigned; awaiting new coordinator (epoch=7)
+2026-04-21 23:30:08.855  [peer 1]  Trader 5 resigned; awaiting new coordinator (epoch=7)
+2026-04-21 23:30:08.855  [peer 5]  Post-resign cooldown: ineligible to become coordinator until epoch 9
+2026-04-21 23:30:08.855  [peer 2]  Trader 5 resigned; awaiting new coordinator (epoch=7)
+2026-04-21 23:30:08.855  [peer 3]  Trader 5 resigned; awaiting new coordinator (epoch=7)
+2026-04-21 23:30:08.856  [peer 4]  Trader 5 resigned; awaiting new coordinator (epoch=7)
+2026-04-21 23:30:08.856  [peer 5]  Starting election (trader_resigned)
+2026-04-21 23:30:09.461  [peer 5]  Would win bully election now, but I am cooling down after resignation (epoch 7 < 9); delegating election
+2026-04-21 23:30:09.464  [peer 4]  Starting election (delegated_from_cooldown)
+2026-04-21 23:30:10.069  [peer 4]  Becoming coordinator (epoch=8)
+2026-04-21 23:30:10.074  [peer 0]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=8)
+2026-04-21 23:30:10.074  [peer 1]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=8)
+2026-04-21 23:30:10.074  [peer 2]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=8)
+2026-04-21 23:30:10.075  [peer 3]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=8)
+2026-04-21 23:30:10.075  [peer 5]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=8)
+2026-04-21 23:30:10.078  [peer 5]  Deposited 4 salt with trader 4
+2026-04-21 23:30:10.083  [peer 4]  Deposit accepted: seller=5 product=salt qty=4
+2026-04-21 23:30:10.157  [peer 2]  Deposited 4 boar with trader 4
+2026-04-21 23:30:10.162  [peer 4]  Deposit accepted: seller=2 product=boar qty=4
+2026-04-21 23:30:10.168  [peer 3]  Deposited 4 fish with trader 4
+2026-04-21 23:30:10.172  [peer 4]  Deposit accepted: seller=3 product=fish qty=4
+2026-04-21 23:30:11.430  [peer 2]  Deposited 3 salt with trader 4
+2026-04-21 23:30:11.439  [peer 4]  Deposit accepted: seller=2 product=salt qty=3
+2026-04-21 23:30:11.827  [peer 5]  Deposited 2 salt with trader 4
+2026-04-21 23:30:11.834  [peer 4]  Deposit accepted: seller=5 product=salt qty=2
+2026-04-21 23:30:11.910  [peer 3]  Deposited 2 boar with trader 4
+2026-04-21 23:30:11.916  [peer 4]  Deposit accepted: seller=3 product=boar qty=2
+2026-04-21 23:30:12.076  [peer 4]  Trader resigning
+2026-04-21 23:30:12.083  [peer 0]  Trader 4 resigned; awaiting new coordinator (epoch=8)
+2026-04-21 23:30:12.083  [peer 1]  Trader 4 resigned; awaiting new coordinator (epoch=8)
+2026-04-21 23:30:12.083  [peer 4]  Post-resign cooldown: ineligible to become coordinator until epoch 10
+2026-04-21 23:30:12.083  [peer 2]  Trader 4 resigned; awaiting new coordinator (epoch=8)
+2026-04-21 23:30:12.084  [peer 3]  Trader 4 resigned; awaiting new coordinator (epoch=8)
+2026-04-21 23:30:12.084  [peer 5]  Trader 4 resigned; awaiting new coordinator (epoch=8)
+2026-04-21 23:30:12.084  [peer 4]  Starting election (trader_resigned)
+2026-04-21 23:30:12.689  [peer 4]  Would win bully election now, but I am cooling down after resignation (epoch 8 < 10); delegating election
+2026-04-21 23:30:12.691  [peer 3]  Starting election (delegated_from_cooldown)
+2026-04-21 23:30:13.296  [peer 3]  Becoming coordinator (epoch=9)
+2026-04-21 23:30:13.299  [peer 0]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=9)
+2026-04-21 23:30:13.299  [peer 1]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=9)
+2026-04-21 23:30:13.300  [peer 2]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=9)
+2026-04-21 23:30:13.300  [peer 4]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=9)
+2026-04-21 23:30:13.300  [peer 5]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=9)
+2026-04-21 23:30:13.332  [peer 5]  Deposited 5 fish with trader 3
+2026-04-21 23:30:13.337  [peer 3]  Deposit accepted: seller=5 product=fish qty=5
+2026-04-21 23:30:13.380  [peer 4]  Deposited 4 fish with trader 3
+2026-04-21 23:30:13.384  [peer 3]  Deposit accepted: seller=4 product=fish qty=4
+2026-04-21 23:30:13.452  [peer 2]  Deposited 3 fish with trader 3
+2026-04-21 23:30:13.459  [peer 3]  Deposit accepted: seller=2 product=fish qty=3
+2026-04-21 23:30:14.895  [peer 2]  Deposited 1 fish with trader 3
+2026-04-21 23:30:14.901  [peer 3]  Deposit accepted: seller=2 product=fish qty=1
+2026-04-21 23:30:15.021  [peer 4]  Deposited 1 boar with trader 3
+2026-04-21 23:30:15.027  [peer 3]  Deposit accepted: seller=4 product=boar qty=1
+2026-04-21 23:30:15.277  [peer 5]  Deposited 5 salt with trader 3
+2026-04-21 23:30:15.286  [peer 3]  Deposit accepted: seller=5 product=salt qty=5
+2026-04-21 23:30:15.304  [peer 3]  Trader resigning
+2026-04-21 23:30:15.311  [peer 0]  Trader 3 resigned; awaiting new coordinator (epoch=9)
+2026-04-21 23:30:15.311  [peer 1]  Trader 3 resigned; awaiting new coordinator (epoch=9)
+2026-04-21 23:30:15.311  [peer 3]  Post-resign cooldown: ineligible to become coordinator until epoch 11
+2026-04-21 23:30:15.311  [peer 2]  Trader 3 resigned; awaiting new coordinator (epoch=9)
+2026-04-21 23:30:15.311  [peer 4]  Trader 3 resigned; awaiting new coordinator (epoch=9)
+2026-04-21 23:30:15.311  [peer 5]  Trader 3 resigned; awaiting new coordinator (epoch=9)
+2026-04-21 23:30:15.312  [peer 3]  Starting election (trader_resigned)
+2026-04-21 23:30:15.312  [peer 5]  Starting election (received_ELECTION)
+2026-04-21 23:30:15.918  [peer 5]  Becoming coordinator (epoch=10)
+2026-04-21 23:30:15.923  [peer 0]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=10)
+2026-04-21 23:30:15.923  [peer 1]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=10)
+2026-04-21 23:30:15.923  [peer 2]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=10)
+2026-04-21 23:30:15.923  [peer 3]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=10)
+2026-04-21 23:30:15.923  [peer 4]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=10)
+2026-04-21 23:30:16.084  [peer 3]  Deposited 5 salt with trader 5
+2026-04-21 23:30:16.091  [peer 5]  Deposit accepted: seller=3 product=salt qty=5
+2026-04-21 23:30:16.178  [peer 2]  Deposited 4 boar with trader 5
+2026-04-21 23:30:16.182  [peer 5]  Deposit accepted: seller=2 product=boar qty=4
+2026-04-21 23:30:16.597  [peer 4]  Deposited 2 boar with trader 5
+2026-04-21 23:30:16.605  [peer 5]  Deposit accepted: seller=4 product=boar qty=2
+2026-04-21 23:30:17.535  [peer 2]  Deposited 3 salt with trader 5
+2026-04-21 23:30:17.543  [peer 5]  Deposit accepted: seller=2 product=salt qty=3
+2026-04-21 23:30:17.787  [peer 3]  Deposited 5 boar with trader 5
+2026-04-21 23:30:17.794  [peer 5]  Deposit accepted: seller=3 product=boar qty=5
+2026-04-21 23:30:17.923  [peer 5]  Trader resigning
+2026-04-21 23:30:17.930  [peer 0]  Trader 5 resigned; awaiting new coordinator (epoch=10)
+2026-04-21 23:30:17.930  [peer 1]  Trader 5 resigned; awaiting new coordinator (epoch=10)
+2026-04-21 23:30:17.930  [peer 2]  Trader 5 resigned; awaiting new coordinator (epoch=10)
+2026-04-21 23:30:17.930  [peer 5]  Post-resign cooldown: ineligible to become coordinator until epoch 12
+2026-04-21 23:30:17.930  [peer 3]  Trader 5 resigned; awaiting new coordinator (epoch=10)
+2026-04-21 23:30:17.930  [peer 4]  Trader 5 resigned; awaiting new coordinator (epoch=10)
+2026-04-21 23:30:17.930  [peer 5]  Starting election (trader_resigned)
+2026-04-21 23:30:18.535  [peer 5]  Would win bully election now, but I am cooling down after resignation (epoch 10 < 12); delegating election
+2026-04-21 23:30:18.539  [peer 4]  Starting election (delegated_from_cooldown)
+2026-04-21 23:30:19.143  [peer 4]  Becoming coordinator (epoch=11)
+2026-04-21 23:30:19.147  [peer 0]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=11)
+2026-04-21 23:30:19.148  [peer 1]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=11)
+2026-04-21 23:30:19.148  [peer 2]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=11)
+2026-04-21 23:30:19.148  [peer 3]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=11)
+2026-04-21 23:30:19.148  [peer 5]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=11)
+2026-04-21 23:30:19.173  [peer 5]  Deposited 5 salt with trader 4
+2026-04-21 23:30:19.179  [peer 4]  Deposit accepted: seller=5 product=salt qty=5
+2026-04-21 23:30:19.255  [peer 2]  Deposited 2 fish with trader 4
+2026-04-21 23:30:19.261  [peer 4]  Deposit accepted: seller=2 product=fish qty=2
+2026-04-21 23:30:19.789  [peer 3]  Deposited 5 salt with trader 4
+2026-04-21 23:30:19.798  [peer 4]  Deposit accepted: seller=3 product=salt qty=5
+2026-04-21 23:30:20.283  [peer 5]  Deposited 2 boar with trader 4
+2026-04-21 23:30:20.291  [peer 4]  Deposit accepted: seller=5 product=boar qty=2
+2026-04-21 23:30:20.756  [peer 2]  Deposited 5 salt with trader 4
+2026-04-21 23:30:20.763  [peer 4]  Deposit accepted: seller=2 product=salt qty=5
+2026-04-21 23:30:21.130  [peer 5]  Deposited 4 fish with trader 4
+2026-04-21 23:30:21.137  [peer 4]  Deposit accepted: seller=5 product=fish qty=4
+2026-04-21 23:30:21.152  [peer 4]  Trader resigning
+2026-04-21 23:30:21.157  [peer 0]  Trader 4 resigned; awaiting new coordinator (epoch=11)
+2026-04-21 23:30:21.157  [peer 1]  Trader 4 resigned; awaiting new coordinator (epoch=11)
+2026-04-21 23:30:21.158  [peer 4]  Post-resign cooldown: ineligible to become coordinator until epoch 13
+2026-04-21 23:30:21.158  [peer 2]  Trader 4 resigned; awaiting new coordinator (epoch=11)
+2026-04-21 23:30:21.158  [peer 3]  Trader 4 resigned; awaiting new coordinator (epoch=11)
+2026-04-21 23:30:21.158  [peer 4]  Starting election (trader_resigned)
+2026-04-21 23:30:21.158  [peer 5]  Trader 4 resigned; awaiting new coordinator (epoch=11)
+2026-04-21 23:30:21.763  [peer 4]  Would win bully election now, but I am cooling down after resignation (epoch 11 < 13); delegating election
+2026-04-21 23:30:21.765  [peer 3]  Starting election (delegated_from_cooldown)
+2026-04-21 23:30:22.372  [peer 3]  Becoming coordinator (epoch=12)
+2026-04-21 23:30:22.377  [peer 0]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=12)
+2026-04-21 23:30:22.377  [peer 1]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=12)
+2026-04-21 23:30:22.377  [peer 2]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=12)
+2026-04-21 23:30:22.377  [peer 4]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=12)
+2026-04-21 23:30:22.377  [peer 5]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=12)
+2026-04-21 23:30:22.462  [peer 2]  Deposited 1 boar with trader 3
+2026-04-21 23:30:22.469  [peer 3]  Deposit accepted: seller=2 product=boar qty=1
+2026-04-21 23:30:22.497  [peer 4]  Deposited 4 fish with trader 3
+2026-04-21 23:30:22.502  [peer 3]  Deposit accepted: seller=4 product=fish qty=4
+2026-04-21 23:30:22.967  [peer 5]  Deposited 2 boar with trader 3
+2026-04-21 23:30:22.974  [peer 3]  Deposit accepted: seller=5 product=boar qty=2
+2026-04-21 23:30:23.387  [peer 2]  Deposited 1 salt with trader 3
+2026-04-21 23:30:23.395  [peer 3]  Deposit accepted: seller=2 product=salt qty=1
+2026-04-21 23:30:23.912  [peer 5]  Deposited 3 salt with trader 3
+2026-04-21 23:30:23.920  [peer 3]  Deposit accepted: seller=5 product=salt qty=3
+2026-04-21 23:30:24.165  [peer 4]  Deposited 4 boar with trader 3
+2026-04-21 23:30:24.170  [peer 3]  Deposit accepted: seller=4 product=boar qty=4
+2026-04-21 23:30:24.381  [peer 3]  Trader resigning
+2026-04-21 23:30:24.387  [peer 0]  Trader 3 resigned; awaiting new coordinator (epoch=12)
+2026-04-21 23:30:24.387  [peer 1]  Trader 3 resigned; awaiting new coordinator (epoch=12)
+2026-04-21 23:30:24.387  [peer 2]  Trader 3 resigned; awaiting new coordinator (epoch=12)
+2026-04-21 23:30:24.387  [peer 3]  Post-resign cooldown: ineligible to become coordinator until epoch 14
+2026-04-21 23:30:24.387  [peer 4]  Trader 3 resigned; awaiting new coordinator (epoch=12)
+2026-04-21 23:30:24.387  [peer 5]  Trader 3 resigned; awaiting new coordinator (epoch=12)
+2026-04-21 23:30:24.387  [peer 3]  Starting election (trader_resigned)
+2026-04-21 23:30:24.390  [peer 5]  Starting election (received_ELECTION)
+2026-04-21 23:30:24.995  [peer 5]  Becoming coordinator (epoch=13)
+2026-04-21 23:30:25.002  [peer 0]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=13)
+2026-04-21 23:30:25.002  [peer 1]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=13)
+2026-04-21 23:30:25.002  [peer 2]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=13)
+2026-04-21 23:30:25.002  [peer 3]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=13)
+2026-04-21 23:30:25.002  [peer 4]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=13)
+2026-04-21 23:30:25.148  [peer 3]  Deposited 4 salt with trader 5
+2026-04-21 23:30:25.157  [peer 5]  Deposit accepted: seller=3 product=salt qty=4
+2026-04-21 23:30:25.205  [peer 2]  Deposited 3 salt with trader 5
+2026-04-21 23:30:25.211  [peer 4]  Deposited 5 boar with trader 5
+2026-04-21 23:30:25.213  [peer 5]  Deposit accepted: seller=2 product=salt qty=3
+2026-04-21 23:30:25.216  [peer 5]  Deposit accepted: seller=4 product=boar qty=5
+2026-04-21 23:30:25.990  [peer 3]  Deposited 5 salt with trader 5
+2026-04-21 23:30:25.995  [peer 5]  Deposit accepted: seller=3 product=salt qty=5
+2026-04-21 23:30:26.180  [peer 2]  Deposited 2 salt with trader 5
+2026-04-21 23:30:26.188  [peer 5]  Deposit accepted: seller=2 product=salt qty=2
+2026-04-21 23:30:27.003  [peer 5]  Trader resigning
+2026-04-21 23:30:27.011  [peer 0]  Trader 5 resigned; awaiting new coordinator (epoch=13)
+2026-04-21 23:30:27.011  [peer 1]  Trader 5 resigned; awaiting new coordinator (epoch=13)
+2026-04-21 23:30:27.011  [peer 2]  Trader 5 resigned; awaiting new coordinator (epoch=13)
+2026-04-21 23:30:27.011  [peer 5]  Post-resign cooldown: ineligible to become coordinator until epoch 15
+2026-04-21 23:30:27.011  [peer 3]  Trader 5 resigned; awaiting new coordinator (epoch=13)
+2026-04-21 23:30:27.012  [peer 4]  Trader 5 resigned; awaiting new coordinator (epoch=13)
+2026-04-21 23:30:27.012  [peer 5]  Starting election (trader_resigned)
+2026-04-21 23:30:27.617  [peer 5]  Would win bully election now, but I am cooling down after resignation (epoch 13 < 15); delegating election
+2026-04-21 23:30:27.619  [peer 4]  Starting election (delegated_from_cooldown)
+2026-04-21 23:30:28.226  [peer 4]  Becoming coordinator (epoch=14)
+2026-04-21 23:30:28.231  [peer 0]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=14)
+2026-04-21 23:30:28.231  [peer 1]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=14)
+2026-04-21 23:30:28.231  [peer 2]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=14)
+2026-04-21 23:30:28.232  [peer 3]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=14)
+2026-04-21 23:30:28.232  [peer 5]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=14)
+2026-04-21 23:30:28.256  [peer 3]  Deposited 1 boar with trader 4
+2026-04-21 23:30:28.265  [peer 4]  Deposit accepted: seller=3 product=boar qty=1
+2026-04-21 23:30:28.372  [peer 5]  Deposited 5 fish with trader 4
+2026-04-21 23:30:28.378  [peer 4]  Deposit accepted: seller=5 product=fish qty=5
+2026-04-21 23:30:28.390  [peer 2]  Deposited 5 salt with trader 4
+2026-04-21 23:30:28.395  [peer 4]  Deposit accepted: seller=2 product=salt qty=5
+2026-04-21 23:30:29.174  [peer 3]  Deposited 3 salt with trader 4
+2026-04-21 23:30:29.181  [peer 4]  Deposit accepted: seller=3 product=salt qty=3
+2026-04-21 23:30:29.725  [peer 5]  Deposited 1 boar with trader 4
+2026-04-21 23:30:29.734  [peer 4]  Deposit accepted: seller=5 product=boar qty=1
+2026-04-21 23:30:30.085  [peer 2]  Deposited 1 salt with trader 4
+2026-04-21 23:30:30.093  [peer 4]  Deposit accepted: seller=2 product=salt qty=1
+2026-04-21 23:30:30.236  [peer 4]  Trader resigning
+2026-04-21 23:30:30.243  [peer 0]  Trader 4 resigned; awaiting new coordinator (epoch=14)
+2026-04-21 23:30:30.243  [peer 1]  Trader 4 resigned; awaiting new coordinator (epoch=14)
+2026-04-21 23:30:30.243  [peer 4]  Post-resign cooldown: ineligible to become coordinator until epoch 16
+2026-04-21 23:30:30.243  [peer 2]  Trader 4 resigned; awaiting new coordinator (epoch=14)
+2026-04-21 23:30:30.243  [peer 3]  Trader 4 resigned; awaiting new coordinator (epoch=14)
+2026-04-21 23:30:30.244  [peer 5]  Trader 4 resigned; awaiting new coordinator (epoch=14)
+2026-04-21 23:30:30.244  [peer 4]  Starting election (trader_resigned)
+2026-04-21 23:30:30.848  [peer 4]  Would win bully election now, but I am cooling down after resignation (epoch 14 < 16); delegating election
+2026-04-21 23:30:30.851  [peer 3]  Starting election (delegated_from_cooldown)
+2026-04-21 23:30:31.458  [peer 3]  Becoming coordinator (epoch=15)
+2026-04-21 23:30:31.463  [peer 0]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=15)
+2026-04-21 23:30:31.463  [peer 1]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=15)
+2026-04-21 23:30:31.463  [peer 2]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=15)
+2026-04-21 23:30:31.463  [peer 4]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=15)
+2026-04-21 23:30:31.463  [peer 5]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=15)
+2026-04-21 23:30:31.568  [peer 5]  Deposited 4 fish with trader 3
+2026-04-21 23:30:31.574  [peer 3]  Deposit accepted: seller=5 product=fish qty=4
+2026-04-21 23:30:31.655  [peer 4]  Deposited 5 fish with trader 3
+2026-04-21 23:30:31.659  [peer 3]  Deposit accepted: seller=4 product=fish qty=5
+2026-04-21 23:30:31.910  [peer 2]  Deposited 4 boar with trader 3
+2026-04-21 23:30:31.918  [peer 3]  Deposit accepted: seller=2 product=boar qty=4
+2026-04-21 23:30:32.869  [peer 5]  Deposited 4 salt with trader 3
+2026-04-21 23:30:32.877  [peer 3]  Deposit accepted: seller=5 product=salt qty=4
+2026-04-21 23:30:33.467  [peer 3]  Trader resigning
+2026-04-21 23:30:33.476  [peer 0]  Trader 3 resigned; awaiting new coordinator (epoch=15)
+2026-04-21 23:30:33.476  [peer 1]  Trader 3 resigned; awaiting new coordinator (epoch=15)
+2026-04-21 23:30:33.476  [peer 3]  Post-resign cooldown: ineligible to become coordinator until epoch 17
+2026-04-21 23:30:33.476  [peer 2]  Trader 3 resigned; awaiting new coordinator (epoch=15)
+2026-04-21 23:30:33.476  [peer 4]  Trader 3 resigned; awaiting new coordinator (epoch=15)
+2026-04-21 23:30:33.476  [peer 5]  Trader 3 resigned; awaiting new coordinator (epoch=15)
+2026-04-21 23:30:33.476  [peer 3]  Starting election (trader_resigned)
+2026-04-21 23:30:33.479  [peer 5]  Starting election (received_ELECTION)
+2026-04-21 23:30:34.080  [peer 5]  Becoming coordinator (epoch=16)
+2026-04-21 23:30:34.086  [peer 0]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=16)
+2026-04-21 23:30:34.086  [peer 1]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=16)
+2026-04-21 23:30:34.086  [peer 2]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=16)
+2026-04-21 23:30:34.087  [peer 3]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=16)
+2026-04-21 23:30:34.087  [peer 4]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=16)
+2026-04-21 23:30:34.144  [peer 4]  Deposited 1 salt with trader 5
+2026-04-21 23:30:34.153  [peer 5]  Deposit accepted: seller=4 product=salt qty=1
+2026-04-21 23:30:34.155  [peer 3]  Deposited 4 fish with trader 5
+2026-04-21 23:30:34.159  [peer 5]  Deposit accepted: seller=3 product=fish qty=4
+2026-04-21 23:30:34.194  [peer 2]  Deposited 1 boar with trader 5
+2026-04-21 23:30:34.200  [peer 5]  Deposit accepted: seller=2 product=boar qty=1
+2026-04-21 23:30:35.078  [peer 3]  Deposited 4 salt with trader 5
+2026-04-21 23:30:35.086  [peer 5]  Deposit accepted: seller=3 product=salt qty=4
+2026-04-21 23:30:35.273  [peer 4]  Deposited 5 salt with trader 5
+2026-04-21 23:30:35.279  [peer 5]  Deposit accepted: seller=4 product=salt qty=5
+2026-04-21 23:30:35.415  [peer 2]  Deposited 2 boar with trader 5
+2026-04-21 23:30:35.423  [peer 5]  Deposit accepted: seller=2 product=boar qty=2
+2026-04-21 23:30:36.031  [peer 3]  Deposited 5 boar with trader 5
+2026-04-21 23:30:36.036  [peer 5]  Deposit accepted: seller=3 product=boar qty=5
+2026-04-21 23:30:36.091  [peer 5]  Trader resigning
+2026-04-21 23:30:36.095  [peer 0]  Trader 5 resigned; awaiting new coordinator (epoch=16)
+2026-04-21 23:30:36.096  [peer 1]  Trader 5 resigned; awaiting new coordinator (epoch=16)
+2026-04-21 23:30:36.096  [peer 2]  Trader 5 resigned; awaiting new coordinator (epoch=16)
+2026-04-21 23:30:36.096  [peer 5]  Post-resign cooldown: ineligible to become coordinator until epoch 18
+2026-04-21 23:30:36.096  [peer 3]  Trader 5 resigned; awaiting new coordinator (epoch=16)
+2026-04-21 23:30:36.096  [peer 4]  Trader 5 resigned; awaiting new coordinator (epoch=16)
+2026-04-21 23:30:36.096  [peer 5]  Starting election (trader_resigned)
+2026-04-21 23:30:36.698  [peer 5]  Would win bully election now, but I am cooling down after resignation (epoch 16 < 18); delegating election
+2026-04-21 23:30:36.700  [peer 4]  Starting election (delegated_from_cooldown)
+2026-04-21 23:30:37.305  [peer 4]  Becoming coordinator (epoch=17)
+2026-04-21 23:30:37.309  [peer 0]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=17)
+2026-04-21 23:30:37.309  [peer 1]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=17)
+2026-04-21 23:30:37.309  [peer 2]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=17)
+2026-04-21 23:30:37.309  [peer 3]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=17)
+2026-04-21 23:30:37.309  [peer 5]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=17)
+2026-04-21 23:30:37.313  [peer 2]  Deposited 3 fish with trader 4
+2026-04-21 23:30:37.318  [peer 4]  Deposit accepted: seller=2 product=fish qty=3
+2026-04-21 23:30:37.349  [peer 5]  Deposited 1 boar with trader 4
+2026-04-21 23:30:37.355  [peer 4]  Deposit accepted: seller=5 product=boar qty=1
+2026-04-21 23:30:37.399  [peer 3]  Deposited 5 salt with trader 4
+2026-04-21 23:30:37.407  [peer 4]  Deposit accepted: seller=3 product=salt qty=5
+2026-04-21 23:30:38.430  [peer 2]  Deposited 1 fish with trader 4
+2026-04-21 23:30:38.438  [peer 4]  Deposit accepted: seller=2 product=fish qty=1
+2026-04-21 23:30:38.687  [peer 5]  Deposited 4 boar with trader 4
+2026-04-21 23:30:38.690  [peer 4]  Deposit accepted: seller=5 product=boar qty=4
+2026-04-21 23:30:39.308  [peer 4]  Trader resigning
+2026-04-21 23:30:39.313  [peer 0]  Trader 4 resigned; awaiting new coordinator (epoch=17)
+2026-04-21 23:30:39.313  [peer 1]  Trader 4 resigned; awaiting new coordinator (epoch=17)
+2026-04-21 23:30:39.313  [peer 2]  Trader 4 resigned; awaiting new coordinator (epoch=17)
+2026-04-21 23:30:39.313  [peer 3]  Trader 4 resigned; awaiting new coordinator (epoch=17)
+2026-04-21 23:30:39.313  [peer 4]  Post-resign cooldown: ineligible to become coordinator until epoch 19
+2026-04-21 23:30:39.313  [peer 5]  Trader 4 resigned; awaiting new coordinator (epoch=17)
+2026-04-21 23:30:39.314  [peer 4]  Starting election (trader_resigned)
+2026-04-21 23:30:39.915  [peer 4]  Would win bully election now, but I am cooling down after resignation (epoch 17 < 19); delegating election
+2026-04-21 23:30:39.917  [peer 3]  Starting election (delegated_from_cooldown)
+2026-04-21 23:30:40.523  [peer 3]  Becoming coordinator (epoch=18)
+2026-04-21 23:30:40.529  [peer 0]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=18)
+2026-04-21 23:30:40.529  [peer 1]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=18)
+2026-04-21 23:30:40.529  [peer 2]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=18)
+2026-04-21 23:30:40.530  [peer 4]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=18)
+2026-04-21 23:30:40.530  [peer 5]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=18)
+2026-04-21 23:30:40.680  [peer 2]  Deposited 3 salt with trader 3
+2026-04-21 23:30:40.682  [peer 4]  Deposited 1 salt with trader 3
+2026-04-21 23:30:40.686  [peer 3]  Deposit accepted: seller=2 product=salt qty=3
+2026-04-21 23:30:40.688  [peer 3]  Deposit accepted: seller=4 product=salt qty=1
+2026-04-21 23:30:40.705  [peer 5]  Deposited 5 boar with trader 3
+2026-04-21 23:30:40.708  [peer 3]  Deposit accepted: seller=5 product=boar qty=5
+2026-04-21 23:30:41.513  [peer 4]  Deposited 2 fish with trader 3
+2026-04-21 23:30:41.520  [peer 3]  Deposit accepted: seller=4 product=fish qty=2
+2026-04-21 23:30:41.805  [peer 5]  Deposited 5 boar with trader 3
+2026-04-21 23:30:41.813  [peer 3]  Deposit accepted: seller=5 product=boar qty=5
+2026-04-21 23:30:41.891  [peer 2]  Deposited 5 salt with trader 3
+2026-04-21 23:30:41.900  [peer 3]  Deposit accepted: seller=2 product=salt qty=5
+2026-04-21 23:30:42.369  [peer 4]  Deposited 4 boar with trader 3
+2026-04-21 23:30:42.372  [peer 3]  Deposit accepted: seller=4 product=boar qty=4
+2026-04-21 23:30:42.533  [peer 3]  Trader resigning
+2026-04-21 23:30:42.535  [peer 0]  Trader 3 resigned; awaiting new coordinator (epoch=18)
+2026-04-21 23:30:42.536  [peer 1]  Trader 3 resigned; awaiting new coordinator (epoch=18)
+2026-04-21 23:30:42.536  [peer 2]  Trader 3 resigned; awaiting new coordinator (epoch=18)
+2026-04-21 23:30:42.536  [peer 4]  Trader 3 resigned; awaiting new coordinator (epoch=18)
+2026-04-21 23:30:42.536  [peer 3]  Post-resign cooldown: ineligible to become coordinator until epoch 20
+2026-04-21 23:30:42.536  [peer 5]  Trader 3 resigned; awaiting new coordinator (epoch=18)
+2026-04-21 23:30:42.536  [peer 3]  Starting election (trader_resigned)
+2026-04-21 23:30:42.537  [peer 5]  Starting election (received_ELECTION)
+2026-04-21 23:30:43.142  [peer 5]  Becoming coordinator (epoch=19)
+2026-04-21 23:30:43.148  [peer 0]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=19)
+2026-04-21 23:30:43.148  [peer 1]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=19)
+2026-04-21 23:30:43.148  [peer 2]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=19)
+2026-04-21 23:30:43.148  [peer 3]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=19)
+2026-04-21 23:30:43.148  [peer 4]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=19)
+2026-04-21 23:30:43.203  [peer 3]  Deposited 2 salt with trader 5
+2026-04-21 23:30:43.211  [peer 5]  Deposit accepted: seller=3 product=salt qty=2
+2026-04-21 23:30:43.441  [peer 2]  Deposited 1 boar with trader 5
+2026-04-21 23:30:43.450  [peer 5]  Deposit accepted: seller=2 product=boar qty=1
+2026-04-21 23:30:43.953  [peer 4]  Deposited 1 boar with trader 5
+2026-04-21 23:30:43.961  [peer 5]  Deposit accepted: seller=4 product=boar qty=1
+2026-04-21 23:30:44.710  [peer 2]  Deposited 1 fish with trader 5
+2026-04-21 23:30:44.712  [peer 5]  Deposit accepted: seller=2 product=fish qty=1
+2026-04-21 23:30:45.134  [peer 3]  Deposited 2 boar with trader 5
+2026-04-21 23:30:45.140  [peer 5]  Deposit accepted: seller=3 product=boar qty=2
+2026-04-21 23:30:45.150  [peer 5]  Trader resigning
+2026-04-21 23:30:45.155  [peer 0]  Trader 5 resigned; awaiting new coordinator (epoch=19)
+2026-04-21 23:30:45.155  [peer 1]  Trader 5 resigned; awaiting new coordinator (epoch=19)
+2026-04-21 23:30:45.156  [peer 2]  Trader 5 resigned; awaiting new coordinator (epoch=19)
+2026-04-21 23:30:45.156  [peer 5]  Post-resign cooldown: ineligible to become coordinator until epoch 21
+2026-04-21 23:30:45.156  [peer 3]  Trader 5 resigned; awaiting new coordinator (epoch=19)
+2026-04-21 23:30:45.156  [peer 4]  Trader 5 resigned; awaiting new coordinator (epoch=19)
+2026-04-21 23:30:45.156  [peer 5]  Starting election (trader_resigned)
+2026-04-21 23:30:45.762  [peer 5]  Would win bully election now, but I am cooling down after resignation (epoch 19 < 21); delegating election
+2026-04-21 23:30:45.763  [peer 4]  Starting election (delegated_from_cooldown)
+2026-04-21 23:30:46.369  [peer 4]  Becoming coordinator (epoch=20)
+2026-04-21 23:30:46.374  [peer 0]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=20)
+2026-04-21 23:30:46.375  [peer 1]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=20)
+2026-04-21 23:30:46.375  [peer 2]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=20)
+2026-04-21 23:30:46.375  [peer 3]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=20)
+2026-04-21 23:30:46.375  [peer 5]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=20)
+2026-04-21 23:30:46.448  [peer 2]  Deposited 1 salt with trader 4
+2026-04-21 23:30:46.456  [peer 4]  Deposit accepted: seller=2 product=salt qty=1
+2026-04-21 23:30:46.487  [peer 3]  Deposited 4 boar with trader 4
+2026-04-21 23:30:46.493  [peer 4]  Deposit accepted: seller=3 product=boar qty=4
+2026-04-21 23:30:46.531  [peer 5]  Deposited 3 fish with trader 4
+2026-04-21 23:30:46.537  [peer 4]  Deposit accepted: seller=5 product=fish qty=3
+2026-04-21 23:30:47.564  [peer 2]  Deposited 2 boar with trader 4
+2026-04-21 23:30:47.574  [peer 4]  Deposit accepted: seller=2 product=boar qty=2
+2026-04-21 23:30:48.298  [peer 5]  Deposited 4 fish with trader 4
+2026-04-21 23:30:48.305  [peer 4]  Deposit accepted: seller=5 product=fish qty=4
+2026-04-21 23:30:48.375  [peer 4]  Trader resigning
+2026-04-21 23:30:48.380  [peer 0]  Trader 4 resigned; awaiting new coordinator (epoch=20)
+2026-04-21 23:30:48.380  [peer 1]  Trader 4 resigned; awaiting new coordinator (epoch=20)
+2026-04-21 23:30:48.380  [peer 2]  Trader 4 resigned; awaiting new coordinator (epoch=20)
+2026-04-21 23:30:48.381  [peer 4]  Post-resign cooldown: ineligible to become coordinator until epoch 22
+2026-04-21 23:30:48.381  [peer 3]  Trader 4 resigned; awaiting new coordinator (epoch=20)
+2026-04-21 23:30:48.381  [peer 5]  Trader 4 resigned; awaiting new coordinator (epoch=20)
+2026-04-21 23:30:48.381  [peer 4]  Starting election (trader_resigned)
+2026-04-21 23:30:48.986  [peer 4]  Would win bully election now, but I am cooling down after resignation (epoch 20 < 22); delegating election
+2026-04-21 23:30:48.990  [peer 3]  Starting election (delegated_from_cooldown)
+2026-04-21 23:30:49.597  [peer 3]  Becoming coordinator (epoch=21)
+2026-04-21 23:30:49.603  [peer 0]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=21)
+2026-04-21 23:30:49.603  [peer 1]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=21)
+2026-04-21 23:30:49.603  [peer 2]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=21)
+2026-04-21 23:30:49.603  [peer 4]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=21)
+2026-04-21 23:30:49.603  [peer 5]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=21)
+2026-04-21 23:30:49.611  [peer 2]  Deposited 5 salt with trader 3
+2026-04-21 23:30:49.616  [peer 3]  Deposit accepted: seller=2 product=salt qty=5
+2026-04-21 23:30:49.664  [peer 4]  Deposited 1 salt with trader 3
+2026-04-21 23:30:49.671  [peer 3]  Deposit accepted: seller=4 product=salt qty=1
+2026-04-21 23:30:49.749  [peer 5]  Deposited 5 salt with trader 3
+2026-04-21 23:30:49.754  [peer 3]  Deposit accepted: seller=5 product=salt qty=5
+2026-04-21 23:30:50.733  [peer 2]  Deposited 4 fish with trader 3
+2026-04-21 23:30:50.740  [peer 3]  Deposit accepted: seller=2 product=fish qty=4
+2026-04-21 23:30:51.438  [peer 5]  Deposited 5 salt with trader 3
+2026-04-21 23:30:51.446  [peer 3]  Deposit accepted: seller=5 product=salt qty=5
+2026-04-21 23:30:51.603  [peer 3]  Trader resigning
+2026-04-21 23:30:51.611  [peer 0]  Trader 3 resigned; awaiting new coordinator (epoch=21)
+2026-04-21 23:30:51.611  [peer 1]  Trader 3 resigned; awaiting new coordinator (epoch=21)
+2026-04-21 23:30:51.611  [peer 3]  Post-resign cooldown: ineligible to become coordinator until epoch 23
+2026-04-21 23:30:51.611  [peer 2]  Trader 3 resigned; awaiting new coordinator (epoch=21)
+2026-04-21 23:30:51.611  [peer 4]  Trader 3 resigned; awaiting new coordinator (epoch=21)
+2026-04-21 23:30:51.612  [peer 5]  Trader 3 resigned; awaiting new coordinator (epoch=21)
+2026-04-21 23:30:51.612  [peer 3]  Starting election (trader_resigned)
+2026-04-21 23:30:51.614  [peer 5]  Starting election (received_ELECTION)
+2026-04-21 23:30:52.215  [peer 5]  Becoming coordinator (epoch=22)
+2026-04-21 23:30:52.220  [peer 0]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=22)
+2026-04-21 23:30:52.220  [peer 1]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=22)
+2026-04-21 23:30:52.220  [peer 2]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=22)
+2026-04-21 23:30:52.221  [peer 3]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=22)
+2026-04-21 23:30:52.221  [peer 4]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=22)
+2026-04-21 23:30:52.254  [peer 3]  Deposited 4 salt with trader 5
+2026-04-21 23:30:52.262  [peer 5]  Deposit accepted: seller=3 product=salt qty=4
+2026-04-21 23:30:52.274  [peer 4]  Deposited 5 salt with trader 5
+2026-04-21 23:30:52.280  [peer 5]  Deposit accepted: seller=4 product=salt qty=5
+2026-04-21 23:30:52.286  [peer 2]  Deposited 2 fish with trader 5
+2026-04-21 23:30:52.292  [peer 5]  Deposit accepted: seller=2 product=fish qty=2
+2026-04-21 23:30:53.306  [peer 2]  Deposited 1 salt with trader 5
+2026-04-21 23:30:53.315  [peer 5]  Deposit accepted: seller=2 product=salt qty=1
+2026-04-21 23:30:53.510  [peer 4]  Deposited 4 fish with trader 5
+2026-04-21 23:30:53.518  [peer 5]  Deposit accepted: seller=4 product=fish qty=4
+2026-04-21 23:30:53.524  [peer 3]  Deposited 3 boar with trader 5
+2026-04-21 23:30:53.528  [peer 5]  Deposit accepted: seller=3 product=boar qty=3
+2026-04-21 23:30:54.222  [peer 5]  Trader resigning
+2026-04-21 23:30:54.227  [peer 0]  Trader 5 resigned; awaiting new coordinator (epoch=22)
+2026-04-21 23:30:54.227  [peer 1]  Trader 5 resigned; awaiting new coordinator (epoch=22)
+2026-04-21 23:30:54.227  [peer 2]  Trader 5 resigned; awaiting new coordinator (epoch=22)
+2026-04-21 23:30:54.227  [peer 5]  Post-resign cooldown: ineligible to become coordinator until epoch 24
+2026-04-21 23:30:54.227  [peer 3]  Trader 5 resigned; awaiting new coordinator (epoch=22)
+2026-04-21 23:30:54.227  [peer 4]  Trader 5 resigned; awaiting new coordinator (epoch=22)
+2026-04-21 23:30:54.227  [peer 5]  Starting election (trader_resigned)
+2026-04-21 23:30:54.833  [peer 5]  Would win bully election now, but I am cooling down after resignation (epoch 22 < 24); delegating election
+2026-04-21 23:30:54.833  [peer 4]  Starting election (delegated_from_cooldown)
+2026-04-21 23:30:55.439  [peer 4]  Becoming coordinator (epoch=23)
+2026-04-21 23:30:55.445  [peer 0]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=23)
+2026-04-21 23:30:55.445  [peer 1]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=23)
+2026-04-21 23:30:55.445  [peer 2]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=23)
+2026-04-21 23:30:55.445  [peer 3]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=23)
+2026-04-21 23:30:55.445  [peer 5]  Dear buyers and sellers, My ID is 4, and I am the new coordinator (epoch=23)
+2026-04-21 23:30:55.556  [peer 5]  Deposited 2 boar with trader 4
+2026-04-21 23:30:55.564  [peer 4]  Deposit accepted: seller=5 product=boar qty=2
+2026-04-21 23:30:55.586  [peer 2]  Deposited 4 fish with trader 4
+2026-04-21 23:30:55.593  [peer 4]  Deposit accepted: seller=2 product=fish qty=4
+2026-04-21 23:30:55.619  [peer 3]  Deposited 2 salt with trader 4
+2026-04-21 23:30:55.626  [peer 4]  Deposit accepted: seller=3 product=salt qty=2
+2026-04-21 23:30:56.406  [peer 2]  Deposited 3 boar with trader 4
+2026-04-21 23:30:56.413  [peer 4]  Deposit accepted: seller=2 product=boar qty=3
+2026-04-21 23:30:56.501  [peer 5]  Deposited 2 salt with trader 4
+2026-04-21 23:30:56.508  [peer 4]  Deposit accepted: seller=5 product=salt qty=2
+2026-04-21 23:30:57.267  [peer 3]  Deposited 5 boar with trader 4
+2026-04-21 23:30:57.275  [peer 4]  Deposit accepted: seller=3 product=boar qty=5
+2026-04-21 23:30:57.445  [peer 4]  Trader resigning
+2026-04-21 23:30:57.455  [peer 1]  Trader 4 resigned; awaiting new coordinator (epoch=23)
+2026-04-21 23:30:57.455  [peer 0]  Trader 4 resigned; awaiting new coordinator (epoch=23)
+2026-04-21 23:30:57.455  [peer 4]  Post-resign cooldown: ineligible to become coordinator until epoch 25
+2026-04-21 23:30:57.455  [peer 2]  Trader 4 resigned; awaiting new coordinator (epoch=23)
+2026-04-21 23:30:57.455  [peer 3]  Trader 4 resigned; awaiting new coordinator (epoch=23)
+2026-04-21 23:30:57.456  [peer 5]  Trader 4 resigned; awaiting new coordinator (epoch=23)
+2026-04-21 23:30:57.456  [peer 4]  Starting election (trader_resigned)
+2026-04-21 23:30:58.061  [peer 4]  Would win bully election now, but I am cooling down after resignation (epoch 23 < 25); delegating election
+2026-04-21 23:30:58.062  [peer 3]  Starting election (delegated_from_cooldown)
+2026-04-21 23:30:58.668  [peer 3]  Becoming coordinator (epoch=24)
+2026-04-21 23:30:58.670  [peer 0]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=24)
+2026-04-21 23:30:58.671  [peer 1]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=24)
+2026-04-21 23:30:58.671  [peer 2]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=24)
+2026-04-21 23:30:58.671  [peer 4]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=24)
+2026-04-21 23:30:58.671  [peer 5]  Dear buyers and sellers, My ID is 3, and I am the new coordinator (epoch=24)
+2026-04-21 23:30:58.716  [peer 4]  Deposited 5 boar with trader 3
+2026-04-21 23:30:58.721  [peer 3]  Deposit accepted: seller=4 product=boar qty=5
+2026-04-21 23:30:58.755  [peer 2]  Deposited 4 boar with trader 3
+2026-04-21 23:30:58.758  [peer 3]  Deposit accepted: seller=2 product=boar qty=4
+2026-04-21 23:30:58.828  [peer 5]  Deposited 3 fish with trader 3
+2026-04-21 23:30:58.831  [peer 3]  Deposit accepted: seller=5 product=fish qty=3
+2026-04-21 23:30:59.741  [peer 5]  Deposited 4 fish with trader 3
+2026-04-21 23:30:59.747  [peer 3]  Deposit accepted: seller=5 product=fish qty=4
+2026-04-21 23:30:59.946  [peer 2]  Deposited 3 boar with trader 3
+2026-04-21 23:30:59.950  [peer 3]  Deposit accepted: seller=2 product=boar qty=3
+2026-04-21 23:31:00.576  [peer 4]  Deposited 2 boar with trader 3
+2026-04-21 23:31:00.582  [peer 3]  Deposit accepted: seller=4 product=boar qty=2
+2026-04-21 23:31:00.675  [peer 3]  Trader resigning
+2026-04-21 23:31:00.680  [peer 0]  Trader 3 resigned; awaiting new coordinator (epoch=24)
+2026-04-21 23:31:00.680  [peer 1]  Trader 3 resigned; awaiting new coordinator (epoch=24)
+2026-04-21 23:31:00.681  [peer 3]  Post-resign cooldown: ineligible to become coordinator until epoch 26
+2026-04-21 23:31:00.681  [peer 2]  Trader 3 resigned; awaiting new coordinator (epoch=24)
+2026-04-21 23:31:00.681  [peer 4]  Trader 3 resigned; awaiting new coordinator (epoch=24)
+2026-04-21 23:31:00.681  [peer 3]  Starting election (trader_resigned)
+2026-04-21 23:31:00.681  [peer 5]  Trader 3 resigned; awaiting new coordinator (epoch=24)
+2026-04-21 23:31:00.684  [peer 5]  Starting election (received_ELECTION)
+2026-04-21 23:31:01.289  [peer 5]  Becoming coordinator (epoch=25)
+2026-04-21 23:31:01.296  [peer 0]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=25)
+2026-04-21 23:31:01.297  [peer 1]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=25)
+2026-04-21 23:31:01.297  [peer 2]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=25)
+2026-04-21 23:31:01.297  [peer 3]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=25)
+2026-04-21 23:31:01.297  [peer 4]  Dear buyers and sellers, My ID is 5, and I am the new coordinator (epoch=25)
+2026-04-21 23:31:01.423  [peer 3]  Deposited 1 boar with trader 5
+2026-04-21 23:31:01.430  [peer 5]  Deposit accepted: seller=3 product=boar qty=1
+2026-04-21 23:31:01.683  [peer 2]  Deposited 3 boar with trader 5
+2026-04-21 23:31:01.692  [peer 5]  Deposit accepted: seller=2 product=boar qty=3
+2026-04-21 23:31:01.725  [peer 4]  Deposited 3 boar with trader 5
+2026-04-21 23:31:01.732  [peer 5]  Deposit accepted: seller=4 product=boar qty=3
+[launcher] 6 peers | diameter=3 | hopcount=2 | base_port=9000
+  peer 0: neighbours [1, 2, 5]
+  peer 1: neighbours [0, 2]
+  peer 2: neighbours [0, 1, 3]
+  peer 3: neighbours [2, 4, 5]
+  peer 4: neighbours [3, 5]
+  peer 5: neighbours [0, 3, 4]
+[launcher] Role assignments:
+  peer 0: buyer=False seller=False (legacy=seller fish)
+  peer 1: buyer=False seller=False (legacy=seller boar)
+  peer 2: buyer=False seller=True (legacy=buyer salt)
+  peer 3: buyer=True seller=True (legacy=seller salt)
+  peer 4: buyer=False seller=True (legacy=buyer salt)
+  peer 5: buyer=False seller=True (legacy=seller boar)
+[launcher] Started peer 0 (pid=63456) role=seller product=fish
+[launcher] Started peer 1 (pid=63457) role=seller product=boar
+[launcher] Started peer 2 (pid=63458) role=buyer product=salt
+[launcher] Started peer 3 (pid=63459) role=seller product=salt
+[launcher] Started peer 4 (pid=63460) role=buyer product=salt
+[launcher] Started peer 5 (pid=63461) role=seller product=boar
+[launcher] All peers started. Press Ctrl-C to stop.
+
+
+[launcher] Shutting down...

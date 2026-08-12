@@ -1,0 +1,117 @@
+{
+  "b1": {
+    "cacheless": {
+      "shipped_per_sec": 36.855799358147095,
+      "shipped_total": 553,
+      "deposited_total": 560,
+      "trader_buy_attempts": 3095,
+      "trader_buy_attempts_per_sec": 206.2725117784182,
+      "trader_buy_ok": 346,
+      "trader_buy_undersold_at_cache": 0,
+      "buy_attempts_at_wh": 2818,
+      "wh_attempts_per_sec": 187.81128859178756,
+      "oversold_at_wh": 2513,
+      "wall_s": 15.004422903060913,
+      "trader_stats": "(omitted)"
+    },
+    "cache": {
+      "shipped_per_sec": 39.65590595203379,
+      "shipped_total": 595,
+      "deposited_total": 600,
+      "trader_buy_attempts": 121055,
+      "trader_buy_attempts_per_sec": 8068.144025249496,
+      "trader_buy_ok": 389,
+      "trader_buy_undersold_at_cache": 120522,
+      "buy_attempts_at_wh": 486,
+      "wh_attempts_per_sec": 32.39121057594693,
+      "oversold_at_wh": 142,
+      "wall_s": 15.004070281982422,
+      "trader_stats": "(omitted)"
+    },
+    "speedup": 1.0759746537221075
+  },
+  "b2": [
+    {
+      "buyer_seller_ratio": 0.2,
+      "nb": 2,
+      "ns": 10,
+      "wh_buy_attempts": 845,
+      "wh_oversold": 268,
+      "oversell_pct_of_wh_attempts": 31.715976331360945,
+      "trader_buy_attempts": 887,
+      "trader_buy_ok": 596,
+      "trader_undersold_at_cache": 22,
+      "shipped_per_sec": 92.8277856115675
+    },
+    {
+      "buyer_seller_ratio": 0.5,
+      "nb": 4,
+      "ns": 8,
+      "wh_buy_attempts": 734,
+      "wh_oversold": 259,
+      "oversell_pct_of_wh_attempts": 35.28610354223433,
+      "trader_buy_attempts": 1901,
+      "trader_buy_ok": 501,
+      "trader_undersold_at_cache": 1141,
+      "shipped_per_sec": 76.55953114145395
+    },
+    {
+      "buyer_seller_ratio": 1.0,
+      "nb": 6,
+      "ns": 6,
+      "wh_buy_attempts": 1292,
+      "wh_oversold": 905,
+      "oversell_pct_of_wh_attempts": 70.04643962848297,
+      "trader_buy_attempts": 1303,
+      "trader_buy_ok": 397,
+      "trader_undersold_at_cache": 0,
+      "shipped_per_sec": 55.560058040940895
+    },
+    {
+      "buyer_seller_ratio": 2.0,
+      "nb": 8,
+      "ns": 4,
+      "wh_buy_attempts": 294,
+      "wh_oversold": 18,
+      "oversell_pct_of_wh_attempts": 6.122448979591836,
+      "trader_buy_attempts": 3973,
+      "trader_buy_ok": 302,
+      "trader_undersold_at_cache": 3653,
+      "shipped_per_sec": 38.734941351464904
+    },
+    {
+      "buyer_seller_ratio": 5.0,
+      "nb": 10,
+      "ns": 2,
+      "wh_buy_attempts": 137,
+      "wh_oversold": 5,
+      "oversell_pct_of_wh_attempts": 3.64963503649635,
+      "trader_buy_attempts": 4993,
+      "trader_buy_ok": 141,
+      "trader_undersold_at_cache": 4846,
+      "shipped_per_sec": 19.581246499096927
+    },
+    {
+      "buyer_seller_ratio": 11.0,
+      "nb": 11,
+      "ns": 1,
+      "wh_buy_attempts": 77,
+      "wh_oversold": 8,
+      "oversell_pct_of_wh_attempts": 10.38961038961039,
+      "trader_buy_attempts": 5443,
+      "trader_buy_ok": 76,
+      "trader_undersold_at_cache": 5359,
+      "shipped_per_sec": 9.997863828587281
+    }
+  ],
+  "b3": {
+    "pre_shipped": 320,
+    "pre_wall": 8.006468057632446,
+    "pre_tput": 39.96768583807048,
+    "post_shipped": 320,
+    "post_wall": 8.00045394897461,
+    "post_tput": 39.99773038391319,
+    "delta_pct": 0.07517209268617463,
+    "settle_s": 2.0
+  }
+}

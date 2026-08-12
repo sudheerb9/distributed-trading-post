@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Runtime state (regenerated on each run)
+phase1-bazaar/logs/
+phase2-coordinator/state/*
+!phase2-coordinator/state/.gitkeep
+phase2-coordinator/logs/
+phase3-replication/state/*
+!phase3-replication/state/.gitkeep
+phase3-replication/logs/*
+!phase3-replication/logs/.gitkeep
+
+*.log

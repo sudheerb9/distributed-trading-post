@@ -1,0 +1,3 @@
+mode,shipped_per_sec,shipped_total,deposited_total,trader_buy_attempts,trader_buy_attempts_per_sec,trader_buy_ok,trader_buy_undersold_at_cache,wh_buy_attempts,wh_attempts_per_sec,oversold_at_wh,wall_s
+cacheless,36.8558,553,560,3095,206.27,346,0,2818,187.81,2513,15.004
+cache,39.6559,595,600,121055,8068.14,389,120522,486,32.39,142,15.004

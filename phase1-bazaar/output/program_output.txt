@@ -1,0 +1,94 @@
+2026-03-29 16:19:04.899  [peer 4]  Peer 4 starting — role=buyer product=salt neighbours=[3, 5]
+2026-03-29 16:19:04.899  [peer 2]  Peer 2 starting — role=seller product=boar neighbours=[0, 1, 3]
+2026-03-29 16:19:04.899  [peer 1]  Peer 1 starting — role=seller product=fish neighbours=[0, 2]
+2026-03-29 16:19:04.900  [peer 0]  Peer 0 starting — role=seller product=salt neighbours=[1, 2, 5]
+2026-03-29 16:19:04.901  [peer 5]  Peer 5 starting — role=seller product=fish neighbours=[0, 3, 4]
+2026-03-29 16:19:04.902  [peer 3]  Peer 3 starting — role=seller product=boar neighbours=[2, 4, 5]
+2026-03-29 16:19:04.902  [peer 2]  Listening on 127.0.0.1:9002
+2026-03-29 16:19:04.903  [peer 0]  Listening on 127.0.0.1:9000
+2026-03-29 16:19:04.904  [peer 1]  Listening on 127.0.0.1:9001
+2026-03-29 16:19:04.906  [peer 5]  Listening on 127.0.0.1:9005
+2026-03-29 16:19:04.906  [peer 4]  Listening on 127.0.0.1:9004
+2026-03-29 16:19:04.906  [peer 3]  Listening on 127.0.0.1:9003
+2026-03-29 16:19:05.211  [peer 4]  Looking up: salt
+TIMING peer=4 req=0 product=salt lookup_ms=63.624 found=1
+2026-03-29 16:19:05.276  [peer 4]  Found sellers [0] for salt; choosing 0
+2026-03-29 16:19:05.277  [peer 0]  SOLD salt to buyer 4 (stock remaining: 4)
+2026-03-29 16:19:05.277  [peer 4]  BOUGHT salt from peer 0
+2026-03-29 16:19:06.565  [peer 4]  Looking up: boar
+TIMING peer=4 req=1 product=boar lookup_ms=56.095 found=2
+2026-03-29 16:19:06.623  [peer 4]  Found sellers [3, 2] for boar; choosing 2
+2026-03-29 16:19:06.624  [peer 4]  BOUGHT boar from peer 2
+2026-03-29 16:19:06.624  [peer 2]  SOLD boar to buyer 4 (stock remaining: 4)
+2026-03-29 16:19:06.695  [peer 5]  Handler error: Expecting value: line 1 column 1 (char 0)
+2026-03-29 16:19:06.695  [peer 1]  Handler error: Expecting value: line 1 column 1 (char 0)
+2026-03-29 16:19:07.407  [peer 4]  Looking up: salt
+TIMING peer=4 req=2 product=salt lookup_ms=56.421 found=1
+2026-03-29 16:19:07.465  [peer 4]  Found sellers [0] for salt; choosing 0
+2026-03-29 16:19:07.467  [peer 0]  SOLD salt to buyer 4 (stock remaining: 3)
+2026-03-29 16:19:07.467  [peer 4]  BOUGHT salt from peer 0
+2026-03-29 16:19:08.095  [peer 4]  Looking up: boar
+TIMING peer=4 req=3 product=boar lookup_ms=51.962 found=2
+2026-03-29 16:19:08.149  [peer 4]  Found sellers [3, 2] for boar; choosing 2
+2026-03-29 16:19:08.150  [peer 2]  SOLD boar to buyer 4 (stock remaining: 3)
+2026-03-29 16:19:08.150  [peer 4]  BOUGHT boar from peer 2
+2026-03-29 16:19:08.785  [peer 5]  Handler error: Expecting value: line 1 column 1 (char 0)
+2026-03-29 16:19:08.785  [peer 1]  Handler error: Expecting value: line 1 column 1 (char 0)
+2026-03-29 16:19:09.175  [peer 4]  Looking up: fish
+TIMING peer=4 req=4 product=fish lookup_ms=56.054 found=1
+2026-03-29 16:19:09.233  [peer 4]  Found sellers [5] for fish; choosing 5
+2026-03-29 16:19:09.234  [peer 5]  SOLD fish to buyer 4 (stock remaining: 4)
+2026-03-29 16:19:09.234  [peer 4]  BOUGHT fish from peer 5
+2026-03-29 16:19:10.342  [peer 4]  Looking up: fish
+TIMING peer=4 req=5 product=fish lookup_ms=56.199 found=1
+2026-03-29 16:19:10.400  [peer 4]  Found sellers [5] for fish; choosing 5
+2026-03-29 16:19:10.401  [peer 5]  SOLD fish to buyer 4 (stock remaining: 3)
+2026-03-29 16:19:10.401  [peer 4]  BOUGHT fish from peer 5
+2026-03-29 16:19:10.914  [peer 4]  Looking up: boar
+TIMING peer=4 req=6 product=boar lookup_ms=54.881 found=2
+2026-03-29 16:19:10.971  [peer 4]  Found sellers [3, 2] for boar; choosing 2
+2026-03-29 16:19:10.972  [peer 2]  SOLD boar to buyer 4 (stock remaining: 2)
+2026-03-29 16:19:10.973  [peer 4]  BOUGHT boar from peer 2
+2026-03-29 16:19:11.224  [peer 5]  Handler error: Expecting value: line 1 column 1 (char 0)
+2026-03-29 16:19:11.224  [peer 1]  Handler error: Expecting value: line 1 column 1 (char 0)
+2026-03-29 16:19:12.132  [peer 4]  Looking up: fish
+TIMING peer=4 req=7 product=fish lookup_ms=54.914 found=1
+2026-03-29 16:19:12.189  [peer 4]  Found sellers [5] for fish; choosing 5
+2026-03-29 16:19:12.191  [peer 5]  SOLD fish to buyer 4 (stock remaining: 2)
+2026-03-29 16:19:12.191  [peer 4]  BOUGHT fish from peer 5
+2026-03-29 16:19:12.979  [peer 4]  Looking up: boar
+TIMING peer=4 req=8 product=boar lookup_ms=56.031 found=2
+2026-03-29 16:19:13.037  [peer 4]  Found sellers [3, 2] for boar; choosing 3
+2026-03-29 16:19:13.038  [peer 4]  BOUGHT boar from peer 3
+2026-03-29 16:19:13.038  [peer 3]  SOLD boar to buyer 4 (stock remaining: 4)
+2026-03-29 16:19:13.550  [peer 1]  Handler error: Expecting value: line 1 column 1 (char 0)
+2026-03-29 16:19:13.550  [peer 5]  Handler error: Expecting value: line 1 column 1 (char 0)
+2026-03-29 16:19:14.402  [peer 4]  Looking up: boar
+TIMING peer=4 req=9 product=boar lookup_ms=54.466 found=2
+2026-03-29 16:19:14.458  [peer 4]  Found sellers [3, 2] for boar; choosing 3
+2026-03-29 16:19:14.459  [peer 3]  SOLD boar to buyer 4 (stock remaining: 3)
+2026-03-29 16:19:14.459  [peer 4]  BOUGHT boar from peer 3
+[launcher] 6 peers | diameter=3 | hopcount=2
+  peer 0: neighbours [1, 2, 5]
+  peer 1: neighbours [0, 2]
+  peer 2: neighbours [0, 1, 3]
+  peer 3: neighbours [2, 4, 5]
+  peer 4: neighbours [3, 5]
+  peer 5: neighbours [0, 3, 4]
+[launcher] Role assignments:
+  peer 0: seller (salt)
+  peer 1: seller (fish)
+  peer 2: seller (boar)
+  peer 3: seller (boar)
+  peer 4: buyer (salt)
+  peer 5: seller (fish)
+[launcher] Started peer 0 (pid=95064) role=seller product=salt
+[launcher] Started peer 1 (pid=95065) role=seller product=fish
+[launcher] Started peer 2 (pid=95066) role=seller product=boar
+[launcher] Started peer 3 (pid=95067) role=seller product=boar
+[launcher] Started peer 4 (pid=95068) role=buyer product=salt
+[launcher] Started peer 5 (pid=95069) role=seller product=fish
+[launcher] All peers started. Press Ctrl-C to stop.
+
+
+[launcher] Shutting down...
